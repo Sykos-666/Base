@@ -1,0 +1,1344 @@
+[
+ {
+  "project": "_AirFryer - Primary Assembly.de4be469-4dcb-49fb-9e86-bade56f7d837",
+  "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+  "aspects": [
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "10D11000-A4CF-C353-38B6-7BEB6FFD736B",
+    "aspect_name": null,
+    "fields": [
+     "PrismMaterial-018_physmat_aspects_1:PhysicalMetal_124",
+     "Autodesk",
+     "Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "10D11000-A6B7-C353-909C-6B1C876FFBE6",
+    "aspect_name": "PrismMaterial-018_physmat_aspects_2:ThermalSolid-092-2",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "10D11000-A77C-C353-13A2-1779D75FFB33",
+    "aspect_name": "PrismMaterial-018_physmat_aspects:Prism-256",
+    "fields": [
+     "F",
+     "Swatch-Torus",
+     "i"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "10D11000-A958-C353-F0B2-DF0BE347FB7F",
+    "aspect_name": "PrismMaterial-018_physmat_aspects_1:PhysicalMetal_124",
+    "fields": [
+     "Autodesk",
+     "Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "10D11000-AA6A-C353-55B9-7B1D3FF7EFFD",
+    "aspect_name": "PrismMaterial-018_physmat_aspects_2:ThermalSolid-092-2",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "10D11000-AAFA-C353-45A7-5DF59DFF9CFD",
+    "aspect_name": "PrismMaterial-018_physmat_aspects:Prism-256",
+    "fields": [
+     "F",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "6A752098-7E73-4D9C-B4F9-65A13BB7F9E7",
+    "aspect_name": "PrismMaterial-018",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "10D11000-A4CF-C353-38B6-7BEB6FFD736B",
+     "10D11000-A6B7-C353-909C-6B1C876FFBE6",
+     "Autodesk.Material Classifications.Metal.Ferrous.Carbon Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "92B60A87-D6E4-4AB0-A4BE-3E833171EC54",
+    "aspect_name": "PrismMaterial-018",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "10D11000-A958-C353-F0B2-DF0BE347FB7F",
+     "10D11000-AA6A-C353-55B9-7B1D3FF7EFFD",
+     "Autodesk.Material Classifications.Metal.Ferrous.Carbon Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "DA74777F-2501-4DAF-A50C-E24E57C1C349_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.be6d91f0-0d2c-426f-9727-84137b75399c.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "F",
+    "fields": [
+     "DA74777F-2501-4DAF-A50C-E24E57C1C349_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   }
+  ]
+ },
+ {
+  "project": "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+  "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+  "aspects": [
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "036C1000-9E30-6102-1193-799A56EE1F7F",
+    "aspect_name": null,
+    "fields": [
+     "PrismMaterial-018_physmat_aspects_1:PhysicalMetal_124",
+     "Autodesk",
+     "Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "036C1000-9FF4-6102-EDBD-7115FCB7EB9F",
+    "aspect_name": "PrismMaterial-018_physmat_aspects_2:ThermalSolid-092-2",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "036C1000-A128-6102-D9BA-86B8CABFFE7F",
+    "aspect_name": "PrismMaterial-018_physmat_aspects:Prism-256",
+    "fields": [
+     "F",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "6A752098-7E73-4D9C-B4F9-65A13BB7F9E7",
+    "aspect_name": "PrismMaterial-018",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "036C1000-9E30-6102-1193-799A56EE1F7F",
+     "036C1000-9FF4-6102-EDBD-7115FCB7EB9F",
+     "Autodesk.Material Classifications.Metal.Ferrous.Carbon Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "314DE259-5443-4621-BFBD-1730C6CC9AE9",
+    "aspect_name": "CBF2EEAB-CCA6-4999-AD13-F8FBB175C80D_Post2015_Post2015",
+    "fields": [
+     "Generic",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "CBF2EEAB-CCA6-4999-AD13-F8FBB175C80D_Post2015_Post2015_Post2015",
+    "fields": [
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "F6501809-B872-49EA-889C-02C6A90D0643_Post2015_Post2015_Post2015",
+    "fields": [
+     "Generic",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "F6501809-B872-49EA-889C-02C6A90D0643_Post2015_Post2015_Post2015_Post2015",
+    "fields": [
+     "F",
+     "Swatch-Torus"
+    ]
+   }
+  ]
+ },
+ {
+  "project": "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+  "protein": "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein",
+  "aspects": [
+   {
+    "protein": "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "26DD7C9B-3735-488C-A14F-F5FF2A08F1C5",
+    "aspect_name": null,
+    "fields": [
+     "PrismMaterial-306",
+     "37F4D96F-FA9A-42A9-B954-B4E6A53A2515",
+     "F66E7D6C-3393-416C-9B28-2655923B5BAC",
+     "D9F48640-AACC-407D-82B3-AE7DDE4B5F28",
+     "Autodesk.Material Classifications.Natural.Elements"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "314DE259-5443-4621-BFBD-1730C6CC9AE9",
+    "aspect_name": "Generic",
+    "fields": [
+     "53D96D17-8567-44E7-8627-9606868C787E_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": null,
+    "aspect_name": "PrismMaterial-306_physmat_aspects:Prism-028",
+    "fields": [
+     "53D96D17-8567-44E7-8627-9606868C787E_Post2015_Post2015",
+     "Swatch-Torus",
+     "y"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "D9F48640-AACC-407D-82B3-AE7DDE4B5F28",
+    "aspect_name": "PrismMaterial-306_physmat_aspects:Prism-028",
+    "fields": [
+     "Swatch-Torus",
+     "B"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "F66E7D6C-3393-416C-9B28-2655923B5BAC",
+    "aspect_name": "PrismMaterial-306_physmat_aspects_1:StructuralMetal-031-4",
+    "fields": [
+     "Autodesk",
+     "Aluminum",
+     "XDIG"
+    ]
+   }
+  ]
+ },
+ {
+  "project": "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7",
+  "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+  "aspects": [
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "03AE892C-1C15-49DF-B902-5ABD60E21CB9_Post2015_Post2015_Post2015_Post2015_Post2015",
+    "aspect_name": null,
+    "fields": [
+     "Generic",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "03AE892C-1C15-49DF-B902-5ABD60E21CB9_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "08468BE7-7C51-4062-9235-38963D5F1948",
+    "aspect_name": "PrismMaterial-002_physmat_aspects:Prism-028",
+    "fields": [
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "08DED2F9-7D3B-4610-9D12-C06ACE8EFBCB_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "08DED2F9-7D3B-4610-9D12-C06ACE8EFBCB_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "09DFA846-A3FE-434B-92EC-6FDFB4E8C641",
+    "aspect_name": "PrismMaterial-005_physmat_aspects:Prism-050",
+    "fields": [
+     "J",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "10FDD20B-A11A-4228-9FC8-E6623B7D11CB",
+    "aspect_name": "PrismMaterial-005",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "9BE65B86-5DB5-4220-B0E1-9CA11931C219",
+     "6CDA896B-4393-43BB-8AAD-19AEDB4851FD",
+     "Autodesk.Material Classifications.Natural.Elements"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralGenericSchema",
+    "aspect_guid": "117F3B8A-DB5F-426E-8ACE-E6897B2A91FE",
+    "aspect_name": "PrismMaterial-401_physmat_aspects_1:StructuralGeneric-011",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "13AA9D65-3DDA-4C1E-ACC9-03B529F8C16B_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "13AA9D65-3DDA-4C1E-ACC9-03B529F8C16B_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "X"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "1B947FD5-B1FC-4C34-9223-24DFCAA486A5",
+    "aspect_name": "PrismMaterial-090_physmat_aspects:Prism-049",
+    "fields": [
+     "J",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "2163BA9F-4D28-43F3-99C1-232CC7823EE4",
+    "aspect_name": "PrismMaterial-005",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "C5FEB72A-711A-4A34-BE2D-85DC49890E53",
+     "E3901391-F9F7-4269-9DA3-C039AA4056B0",
+     "Autodesk.Material Classifications.Natural.Elements"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "2A923CEA-5764-4C2C-8DEC-2312A45D6B01_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": null,
+    "aspect_name": "PrismOpaque",
+    "fields": [
+     "2A923CEA-5764-4C2C-8DEC-2312A45D6B01_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "322F52AC-0455-4928-B8E9-CCC09FDBAFF7",
+    "aspect_name": "PrismMaterial-002_physmat_aspects_1:StructuralMetal-031",
+    "fields": [
+     "Autodesk",
+     "Aluminum"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "3359802B-1ECD-41C6-8144-8B57AD5BB5AC",
+    "aspect_name": "Generic",
+    "fields": [
+     "314DE259-5443-4621-BFBD-1730C6CC9AE9",
+     "Swatch-Branded"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "35A6757E-9519-47C4-941A-29ED47F540A0_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "35A6757E-9519-47C4-941A-29ED47F540A0_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "3A6611F7-1029-48DF-9FE2-32107AC18A86",
+    "aspect_name": "Generic",
+    "fields": [
+     "314DE259-5443-4621-BFBD-1730C6CC9AE9",
+     "Swatch-Branded"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "3BBBA8FB-F9BD-4290-9B8D-82D12F1B05E3_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "3BBBA8FB-F9BD-4290-9B8D-82D12F1B05E3_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "3D55C7D2-DADB-441A-9602-817E250D6832_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "3D55C7D2-DADB-441A-9602-817E250D6832_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "_"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "4252DDE4-DC5C-447B-95D1-133C044D4D7D_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "4252DDE4-DC5C-447B-95D1-133C044D4D7D_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "43688957-DCAB-41E0-8B74-D4376508ABAB",
+    "aspect_name": "PrismMaterial-090_physmat_aspects:Prism-049",
+    "fields": [
+     "J",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "44A78CF9-B1DE-42D4-A0EB-3978EAF27BF2_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus",
+     "4C39"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "44A78CF9-B1DE-42D4-A0EB-3978EAF27BF2_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "AAA7",
+     "834C9DEF-4C39-4587-A08D-A5BD1267B7B4"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "45F819BC-AF30-4DF9-B054-4754710729E0",
+    "aspect_name": "PrismMaterial-002_physmat_aspects_2:ThermalSolid-081",
+    "fields": [
+     "Autodesk",
+     "Metal",
+     "736DEAAF-2425-405E-B871-003AAB726295"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "49613206-FDBC-44E9-9A34-D3F1E416B243",
+    "aspect_name": "PrismMaterial-090_physmat_aspects_1:PhysicalMetal_111",
+    "fields": [
+     "Autodesk",
+     "Non Ferrous",
+     "8-DB",
+     "Fusion"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "49CF69D2-484F-47EB-B6FE-E1EB4EB441AB_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus",
+     "Fusion",
+     "}"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "49CF69D2-484F-47EB-B6FE-E1EB4EB441AB_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "5B3C",
+     "MSketch"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "4EBA1C35-29A6-411E-AE57-382122630585_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "4EBA1C35-29A6-411E-AE57-382122630585_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "etry"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "4FC1B2AD-EE7A-48D8-AD73-826C1B521585",
+    "aspect_name": "PrismMaterial-090_physmat_aspects_1:PhysicalMetal_111",
+    "fields": [
+     "Autodesk",
+     "Non Ferrous",
+     "FD-4"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "50A605A7-C57D-41D9-8A82-31D3379C1421",
+    "aspect_name": "PrismMaterial-090",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "49613206-FDBC-44E9-9A34-D3F1E416B243",
+     "F46A294C-8AF6-4B33-80C3-87BD3219446B",
+     "Autodesk.Material Classifications.Metal.Non Ferrous.Copper Alloy"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "553BF03F-35D2-493F-9DB7-F99310B0E684",
+    "aspect_name": "PrismMaterial-018_physmat_aspects_2:ThermalSolid-092-2",
+    "fields": [
+     "Autodesk",
+     "Metal",
+     "7B79"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "5729BDA8-9A05-46E1-A4A2-CDD7E7E866AC",
+    "aspect_name": "PrismMaterial-005",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "09DFA846-A3FE-434B-92EC-6FDFB4E8C641",
+     "BC7C8F37-52EE-43B5-B2D9-2A89E3DB76B7",
+     "Autodesk.Material Classifications.Natural.Elements",
+     "585-"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "588B3CFC-4062-4349-9694-6A3167BD4A8D_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "588B3CFC-4062-4349-9694-6A3167BD4A8D_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "606BF5C3-4C4A-43CC-A0E6-425F564C6F5B_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "J",
+    "fields": [
+     "606BF5C3-4C4A-43CC-A0E6-425F564C6F5B_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "60968D6F-271D-4A21-BD15-6831F240EE89_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Prism-116",
+    "fields": [
+     "60968D6F-271D-4A21-BD15-6831F240EE89_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "6CDA896B-4393-43BB-8AAD-19AEDB4851FD",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_1:StructuralMetal-043",
+    "fields": [
+     "Autodesk",
+     "Non Ferrous"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "314DE259-5443-4621-BFBD-1730C6CC9AE9",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "77494724-EB25-40A2-AFDE-552AD7FF5F1E_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "PrismOpaque",
+    "fields": [
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "81C84938-E406-4D6E-8A09-81340E206F93",
+    "aspect_name": "PrismMaterial-005",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "CC470E7D-D419-4940-8050-E027EF5D89B5",
+     "F5DF2FB4-1187-4FA4-ADFA-E9401878988E",
+     "Autodesk.Material Classifications.Natural.Elements"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "84EB5FBF-39DE-4774-A701-0C154A52EF46_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "84EB5FBF-39DE-4774-A701-0C154A52EF46_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "8A4FAE4F-F5DB-4D77-9C3F-2623E1099680",
+    "aspect_name": "PrismMaterial-401_physmat_aspects:Prism-3001",
+    "fields": [
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "8B161331-66DB-48B7-B788-71AE6EF5E16D_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": null,
+    "aspect_name": "PrismOpaque",
+    "fields": [
+     "8B161331-66DB-48B7-B788-71AE6EF5E16D_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "8B949C23-C50E-4D42-8476-60100782CB5B_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "8B949C23-C50E-4D42-8476-60100782CB5B_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "8D62A9F3-05DC-4D6A-9988-AA2203272C5F_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "8D62A9F3-05DC-4D6A-9988-AA2203272C5F_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "314DE259-5443-4621-BFBD-1730C6CC9AE9",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "8D8EDC1F-D7FF-476F-8551-F23F0547A0B4_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "PrismOpaque",
+    "fields": [
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "8EA6A431-E8E8-481D-A32C-93DF8307B749_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "8EA6A431-E8E8-481D-A32C-93DF8307B749_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "954C4872-F834-49AC-8550-C42C73BCC4D7",
+    "aspect_name": "PrismMaterial-401",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "117F3B8A-DB5F-426E-8ACE-E6897B2A91FE",
+     "8A4FAE4F-F5DB-4D77-9C3F-2623E1099680"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "9AE8E1F0-CD47-4E25-AA07-3D787FED167D_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "9AE8E1F0-CD47-4E25-AA07-3D787FED167D_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "9BE65B86-5DB5-4220-B0E1-9CA11931C219",
+    "aspect_name": "PrismMaterial-005_physmat_aspects:Prism-050",
+    "fields": [
+     "J",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "9CAE484C-9A73-4464-AD69-3F8568F72C19_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "9CAE484C-9A73-4464-AD69-3F8568F72C19_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "9E8209A7-5D3E-4062-B4A5-691381EB402D_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "9E8209A7-5D3E-4062-B4A5-691381EB402D_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "AA3A79FF-14C8-4E92-9C1A-807804B33DC5",
+    "aspect_name": "PrismMaterial-090",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "4FC1B2AD-EE7A-48D8-AD73-826C1B521585",
+     "F86F7C4B-C927-477E-956F-819D976DEF1F",
+     "Autodesk.Material Classifications.Metal.Non Ferrous.Copper Alloy"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": "314DE259-5443-4621-BFBD-1730C6CC9AE9",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "B1185B36-A45A-4AA5-96DA-B7763337951D_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "PrismOpaque",
+    "fields": [
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "B1C881CF-98F5-49E2-9932-991722E7019B_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "B1C881CF-98F5-49E2-9932-991722E7019B_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "B349BEAB-EFE3-4BD7-B595-8ED3E0B6D241",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_2:ThermalSolid-085",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralGenericSchema",
+    "aspect_guid": "B3B70F88-AEE0-40B1-9A90-D1110DD5D640",
+    "aspect_name": "PrismMaterial-402_physmat_aspects_1:StructuralGeneric-012",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "B53903DD-A26E-4521-BA51-DE27C075E2D1_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "B53903DD-A26E-4521-BA51-DE27C075E2D1_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "BC7C8F37-52EE-43B5-B2D9-2A89E3DB76B7",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_1:StructuralMetal-043",
+    "fields": [
+     "Autodesk",
+     "Non Ferrous"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C5FEB72A-711A-4A34-BE2D-85DC49890E53",
+    "aspect_name": "PrismMaterial-005_physmat_aspects:Prism-050",
+    "fields": [
+     "J",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "C626BBE7-FABB-4C5D-AF2E-847BA0C3EB2E_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "C626BBE7-FABB-4C5D-AF2E-847BA0C3EB2E_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "CB27E9BD-8BB8-4564-8A20-7F90272D3590",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_2:ThermalSolid-085",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "CBE98958-5B5F-494D-853E-4BBF57EF828F",
+    "aspect_name": "PrismMaterial-402_physmat_aspects:Prism-113",
+    "fields": [
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "CC470E7D-D419-4940-8050-E027EF5D89B5",
+    "aspect_name": "PrismMaterial-005_physmat_aspects:Prism-050",
+    "fields": [
+     "J",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "D631F7C0-4FB2-4B9B-A93C-EFD67E856A49",
+    "aspect_name": "PrismMaterial-018_physmat_aspects:Prism-256",
+    "fields": [
+     "F",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "D6FD2195-CFF3-4584-9B4F-7FCBBAE65186_Post2015_Post2015_Post2015_Post2015",
+    "fields": [
+     "Generic",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": null,
+    "aspect_name": "PrismOpaque",
+    "fields": [
+     "D6FD2195-CFF3-4584-9B4F-7FCBBAE65186_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "D8356069-8C85-4999-BC96-35A67EFC3ADC",
+    "aspect_name": "PrismMaterial-002",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "322F52AC-0455-4928-B8E9-CCC09FDBAFF7",
+     "45F819BC-AF30-4DF9-B054-4754710729E0",
+     "Autodesk.Material Classifications.Natural.Elements"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "D98947DF-0EB9-4A1D-97BF-857627802E9E_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "BA5EE55E-9982-449B-9D66-9F036540E140",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "D98947DF-0EB9-4A1D-97BF-857627802E9E_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "DAE572C2-ACF5-4BCF-A5F7-01C3EF137846_Post2015_Post2015_Post2015",
+    "fields": [
+     "Generic",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": null,
+    "aspect_name": "DAE572C2-ACF5-4BCF-A5F7-01C3EF137846_Post2015_Post2015_Post2015_Post2015",
+    "fields": [
+     "PrismOpaque",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralGenericSchema",
+    "aspect_guid": "E08CC4AF-6072-4A4C-B2A2-DE7EBFDAF519",
+    "aspect_name": "PrismMaterial-402_physmat_aspects_1:StructuralGeneric-012",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "E17FBC5E-5E38-4974-A99B-354AA60A1ABD",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_2:ThermalSolid-085",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "E3901391-F9F7-4269-9DA3-C039AA4056B0",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_1:StructuralMetal-043",
+    "fields": [
+     "Autodesk",
+     "Non Ferrous"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "E59E0E6E-B9FD-4D02-BC0B-9CF939F88775",
+    "aspect_name": "PrismMaterial-402",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "E08CC4AF-6072-4A4C-B2A2-DE7EBFDAF519",
+     "CBE98958-5B5F-494D-853E-4BBF57EF828F"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "E99E92B9-9A3D-4C4D-83EA-816003960FBA_Post2015_Post2015_Post2015_Post2015",
+    "fields": [
+     "Generic",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "F",
+    "fields": [
+     "E99E92B9-9A3D-4C4D-83EA-816003960FBA_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "EF3D7796-9C52-48F8-BC47-E893D22D4979",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_2:ThermalSolid-085",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "GenericSchema",
+    "aspect_guid": null,
+    "aspect_name": "Generic",
+    "fields": [
+     "EFC79656-8520-4932-B341-CDDA5D4F4C4E_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015",
+     "Swatch-Torus"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismMetalSchema",
+    "aspect_guid": "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+    "aspect_name": "Swatch-Torus",
+    "fields": [
+     "EFC79656-8520-4932-B341-CDDA5D4F4C4E_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "EFEDBD6C-C3BC-4647-B04F-8544C4906713",
+    "aspect_name": "PrismMaterial-018_physmat_aspects_1:PhysicalMetal_124",
+    "fields": [
+     "Autodesk",
+     "Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PhysMatSchema",
+    "aspect_guid": "F168877D-C6CA-4D68-8BF6-DF715E9453CC",
+    "aspect_name": "PrismMaterial-018",
+    "fields": [
+     "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+     "EFEDBD6C-C3BC-4647-B04F-8544C4906713",
+     "553BF03F-35D2-493F-9DB7-F99310B0E684",
+     "Autodesk.Material Classifications.Metal.Ferrous.Carbon Steel"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "PrismOpaqueSchema",
+    "aspect_guid": "F2500F28-9FB8-4AAA-ABA0-C11803C716EF",
+    "aspect_name": "Prism-113",
+    "fields": [
+     "BA5EE55E-9982-449B-9D66-9F036540E140"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": "F46A294C-8AF6-4B33-80C3-87BD3219446B",
+    "aspect_name": "PrismMaterial-090_physmat_aspects_2:ThermalSolid-085-3",
+    "fields": [
+     "Autodesk",
+     "Metal"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "StructuralMetalSchema",
+    "aspect_guid": "F5DF2FB4-1187-4FA4-ADFA-E9401878988E",
+    "aspect_name": "PrismMaterial-005_physmat_aspects_1:StructuralMetal-043",
+    "fields": [
+     "Autodesk",
+     "Non Ferrous"
+    ]
+   },
+   {
+    "protein": "ProteinAsset.187f95c7-75a4-41cc-afd1-6464b8ae9ec8.protein",
+    "schema": "ThermalSolidSchema",
+    "aspect_guid": null,
+    "aspect_name": null,
+    "fields": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,2356 @@
+{
+ "ACT": [
+  "ACTComponent",
+  "ACTInstances",
+  "ACTRefdTable"
+ ],
+ "ASMInterface": [
+  "ASMStatusCodeData",
+  "BuildBodyFromEdgeBoundaries",
+  "BuildBodyFromHolesEdges",
+  "BuildBodyFromMergeFaces",
+  "BuildBodyFromMixBoundaries",
+  "BuildBodyFromPlanarHolesEdges",
+  "BuildBodyFromWireBoundaries",
+  "CopyAndTransformEdges",
+  "DebugAttribute",
+  "EnableASMDebugAttribute",
+  "GetEntityEntityCollisionType",
+  "Union",
+  "addBackExtentAttrib",
+  "addExtentAttrib",
+  "addFrontExtentAttrib",
+  "addGenericNameAttribute",
+  "addSplitToolAttrib",
+  "adjacentEdgeOnEndV",
+  "adjacentEdgeOnStartV",
+  "anyAffectedFacesOrEdges",
+  "approxBody",
+  "areEdgesCoPlanar",
+  "averagePoint",
+  "bodiesOverlap",
+  "bodyChecksum",
+  "bodyEdges",
+  "bodyMatch",
+  "bodySelfIntersectionCheck",
+  "boundingBox",
+  "buildWire",
+  "buildWireFromClosedLoop",
+  "buildWireFromEdges",
+  "buildWireWithAcGePoint3d",
+  "buildWireWithPosition",
+  "buildWireWithTransforms",
+  "buildWiresFromFace",
+  "changeEdgeEndPoints",
+  "changeToState",
+  "checkBBoxIntersection",
+  "checkBody",
+  "checkPointContainment",
+  "checkPointInEntity",
+  "checkPointInFace",
+  "checkPointOutOfEntity",
+  "checkPositionOnFace",
+  "checksum",
+  "chop",
+  "clean",
+  "clearHistoryStream",
+  "closed",
+  "closestPointOnEntity",
+  "combineBodies",
+  "compareBodyChecksums",
+  "compressHistoryStream",
+  "containsInnerShell",
+  "copyAndCoverPlanarWire",
+  "copyAttributes",
+  "copyBody",
+  "copyBodyAndFaces",
+  "copyEdge",
+  "copyEntity",
+  "copyFace",
+  "copyFaces",
+  "countEdgesInBody",
+  "createEntitySignature",
+  "createHistoryStream",
+  "createPatch",
+  "createSheetBodyFromFace",
+  "deepCopy",
+  "deleteBodies",
+  "deleteBody",
+  "deleteCurve",
+  "deleteEntities",
+  "deleteEntity",
+  "deleteFaces",
+  "deleteFaces1",
+  "deleteFacesDirect",
+  "deleteFacesWithoutHealing",
+  "deleteHistoryStream",
+  "destroyGeometry",
+  "directWire",
+  "doImprint",
+  "doesToolIntersectWithBlank",
+  "dumpBody",
+  "edgeEndVertex",
+  "edgeStartVertex",
+  "edgesCoincidence",
+  "edgesHasSameGeometry",
+  "entityBox",
+  "evalPointOnFace",
+  "evaluate",
+  "extremumPoint",
+  "faceCount",
+  "faceEdges",
+  "facesCoincidence",
+  "facetEdges",
+  "facetFace",
+  "facetFaces",
+  "farthestPointOnEntity",
+  "findAllTagInfo",
+  "findByPoint",
+  "findConnectedFaces",
+  "findFacesByOperationId",
+  "findFacesByTag",
+  "findGenericNameAttribute",
+  "findGenericNameAttributes",
+  "findMatchingEntity",
+  "findNameTagAttribs",
+  "findSplitEdges",
+  "findTagInfo",
+  "findTangentFaces",
+  "getAffectedFacesAndEdges",
+  "getAngleAndHeightFromPointOnCylinderAndCone",
+  "getAnglesFromPointOnSphere",
+  "getAnglesFromPointOnTorus",
+  "getAnyEntityDistance",
+  "getApproxUVCurvatureInfoAtDegeneratePoint",
+  "getBodiesBoundingBox",
+  "getBodyCOG",
+  "getBodySilhouette",
+  "getBodyTranform",
+  "getCenterOfGravityOfBody",
+  "getCoedge",
+  "getCoedgeDirection",
+  "getCoedgeEndDirection",
+  "getCoedgeEndPos",
+  "getCoedgeEndVertex",
+  "getCoedgeFromEdgeFace",
+  "getCoedgeMidDirection",
+  "getCoedgeMidPos",
+  "getCoedgeMiddlePosition",
+  "getCoedgePartner",
+  "getCoedgePointPerp",
+  "getCoedgeReversed",
+  "getCoedgeStartDirection",
+  "getCoedgeStartPos",
+  "getCoedgeStartVertex",
+  "getCoedgesFromBody",
+  "getCoedgesFromEdge",
+  "getCoedgesFromEntity",
+  "getCoedgesFromFace",
+  "getCoedgesFromLoop",
+  "getCoedgesFromVertex",
+  "getCommonEdges",
+  "getConeInfo",
+  "getConnectedFreeEdges",
+  "getCurvature",
+  "getCuttingPlaneToolForFace",
+  "getCylinderAxisEndpoints",
+  "getCylinderInfo",
+  "getDeltaStateFromId",
+  "getDeltaStateId",
+  "getDirectedWireStartEnd",
+  "getEdgeCurveEndPos",
+  "getEdgeCurveStartPos",
+  "getEdgeCurvesFromFace",
+  "getEdgeEndDirection",
+  "getEdgeEndPos",
+  "getEdgeEndVertex",
+  "getEdgeFromCoedge",
+  "getEdgeFromFaces",
+  "getEdgeInfo",
+  "getEdgeLength",
+  "getEdgeMidDirection",
+  "getEdgeMiddlePosition",
+  "getEdgeMiddlePosition1",
+  "getEdgeMiddlePositionEx",
+  "getEdgeNormalVector",
+  "getEdgeParam",
+  "getEdgePointDistance",
+  "getEdgeReversed",
+  "getEdgeStartDirection",
+  "getEdgeStartPos",
+  "getEdgeStartVertex",
+  "getEdgeStrokes",
+  "getEdgeTangent",
+  "getEdgecurve",
+  "getEdgesFromBody",
+  "getEdgesFromEntity",
+  "getEdgesFromFace",
+  "getEdgesFromVertex",
+  "getEllipseArcSweepAngle",
+  "getEllipseParameters",
+  "getEntitiesBox",
+  "getEntityArea",
+  "getEntityBox",
+  "getEntityBoxExtentAlongDirection",
+  "getEntityCOG",
+  "getEntityDXID",
+  "getEntityEntityDistance",
+  "getEntityExtrema",
+  "getEntityFromId",
+  "getEntityOrientedBox",
+  "getEntityOrientedCylinder",
+  "getEntityPointDistance",
+  "getEntityRGB",
+  "getEntityTightBox",
+  "getEntityVolume",
+  "getFace",
+  "getFaceCenterPoint",
+  "getFaceCenterPointIgnoreInternalLoops",
+  "getFaceExtrusionAxis",
+  "getFaceFromCoedge",
+  "getFaceFromEdge",
+  "getFaceNormal",
+  "getFaceNormalReversed",
+  "getFaceNormalReversedRawASM",
+  "getFaceOrientation",
+  "getFaceParamAtPoint",
+  "getFacePlane",
+  "getFacePoint",
+  "getFacePointClosestTo",
+  "getFaceUVDirection",
+  "getFacesFromBody",
+  "getFacesFromCell",
+  "getFacesFromEdge",
+  "getFacesFromEntity",
+  "getFacesFromFace",
+  "getFacesFromShell",
+  "getFacetEdgePoints",
+  "getFarthestEntityBoxPointFromPlane",
+  "getFilletRadius",
+  "getFirstCoedgeDirectionOfLinearEdge",
+  "getGenericNameAttributes",
+  "getGeometry",
+  "getHelixInfo",
+  "getHistoryFromEntity",
+  "getIdFromEntity",
+  "getLength",
+  "getLengthMomentsOfInertia",
+  "getLongestEdgeFromBody",
+  "getLoopFromCoedge",
+  "getLoopLength",
+  "getLoopsFromEdge",
+  "getLoopsFromFace",
+  "getLumpFromFace",
+  "getLumpsFromBody",
+  "getMatchEdges",
+  "getMatchFaces",
+  "getMatchVertices",
+  "getMomentsOfInertia",
+  "getNextCoedge",
+  "getNormalisedEdgeParamFromPosition",
+  "getNormalisedEdgePositionFromParam",
+  "getNurbCurve",
+  "getNurbsInfo",
+  "getOperationIds",
+  "getOrderedFacesOnEdge",
+  "getOwnerOfAttribCustom",
+  "getOwnerOfEntity",
+  "getOwningBodyOfEntity",
+  "getPCurveFromCoEdge",
+  "getParamAt",
+  "getParamAtLength",
+  "getParamAtPoint",
+  "getParamEndPoints",
+  "getParamRange",
+  "getPidIndex",
+  "getPlanarFaceOriginAxisFromEdge",
+  "getPlaneCurvatureInfo",
+  "getPlaneInfo",
+  "getPointAtParam",
+  "getPointDirectionCylinderAndCone",
+  "getPointDirectionSphere",
+  "getPointDirectionSpline",
+  "getPointDirectionTorus",
+  "getPointNormalOnSpline",
+  "getPointOnFaceEntityClosestTo",
+  "getPointOnPlanarFaceFromRelativeUV",
+  "getPointOnSphereFromAngles",
+  "getPointOnSplineFromUV",
+  "getPointOnTorusFromAngles",
+  "getPosFromVertex",
+  "getPreviousCoedge",
+  "getQuadrantPointsCylinderAndCone",
+  "getQuadrantPointsSphereAndTorus",
+  "getQuadrantPointsSpline",
+  "getReblendFaceConvexity",
+  "getRelativeUVFromPointOnPlanarFace",
+  "getRotationAxisAndCenterOnTorus",
+  "getSeededFaces",
+  "getShellsFromBody",
+  "getShellsFromLump",
+  "getShortedDistance",
+  "getSingularU",
+  "getSingularV",
+  "getSmoothEdges",
+  "getSortedEdgeSequence",
+  "getSphereAxisDirections",
+  "getSphereInfo",
+  "getSurfaceMidParam",
+  "getSurfaceMomentsOfInertia",
+  "getTSplineSurface",
+  "getTagInfsFromRecipe",
+  "getTangent",
+  "getTangents",
+  "getTempId",
+  "getThreadConeInfo",
+  "getTolFromVertex",
+  "getTolerance",
+  "getTopOwnerOfEntity",
+  "getTorusInfo",
+  "getTsSurfacesFromBody",
+  "getUVCurvatureInfo",
+  "getUVOnSplineFromPoint",
+  "getUVScale",
+  "getUnitVectorFromCylinderAndConeMajorAxis",
+  "getVerticesFromBody",
+  "getVerticesFromEdge",
+  "getVerticesFromFace",
+  "getVerticesFromLoop",
+  "getWiresFromBody",
+  "groupByConnectedFaces",
+  "groupConnectedFaces",
+  "groupFacesByBody",
+  "hasConeSingularity",
+  "healUsingSMIRepair",
+  "hitTest",
+  "imprint",
+  "intersect",
+  "intersectBody",
+  "intersectCurveFace",
+  "intersectCurvePlane",
+  "intersectCurves",
+  "intersectEdgeFace",
+  "intersectEdges",
+  "intersectFaceSurfs",
+  "isAtMark",
+  "isBackEntity",
+  "isBody",
+  "isBodyCoPlanar",
+  "isBodyDoubleSided",
+  "isClosedBody",
+  "isClosedU",
+  "isClosedV",
+  "isCoedge",
+  "isCompleteCircleAtPointCylinderCone",
+  "isCone",
+  "isCurve",
+  "isDegeneratedEdge",
+  "isEdge",
+  "isEdgeAlive",
+  "isEdgeCircular",
+  "isEdgeClosedCurve",
+  "isEdgeConcave",
+  "isEdgeConvex",
+  "isEdgeCurve",
+  "isEdgeElliptical",
+  "isEdgeFreeEdge",
+  "isEdgeGeometryLinear",
+  "isEdgeHelical",
+  "isEdgeIntcurve",
+  "isEdgeKnife",
+  "isEdgeLinear",
+  "isEdgePlanar",
+  "isEdgePlanar1",
+  "isEdgeSequencePeriodic",
+  "isEdgeStraight",
+  "isEdgeTangent",
+  "isEdgesConnected",
+  "isEllipse",
+  "isEntityValid",
+  "isFace",
+  "isFaceConical",
+  "isFaceConnected",
+  "isFaceCylindrical",
+  "isFaceDoubleSided",
+  "isFaceEllipticalCylindrical",
+  "isFaceInBody",
+  "isFacePlanar",
+  "isFacePlanarBS3",
+  "isFacePlanarSpline",
+  "isFaceSpherical",
+  "isFaceSpline",
+  "isFaceStronglyConical",
+  "isFaceStronglyEllipticalConical",
+  "isFaceToroidal",
+  "isFaceWrappable",
+  "isFacesConnected",
+  "isFromEntity",
+  "isFrontEntity",
+  "isG2",
+  "isInnerShell",
+  "isIntcurve",
+  "isIntersectingCurves",
+  "isLoop",
+  "isLoopExternal",
+  "isLump",
+  "isNonManifold",
+  "isOrientedSheetBody",
+  "isPeriodicU",
+  "isPeriodicV",
+  "isPlanarBodyContained",
+  "isPlane",
+  "isPointOnEdge",
+  "isReblendFilletFace",
+  "isReversedCoedge",
+  "isReversedEdge",
+  "isSheet",
+  "isSheetBody",
+  "isShell",
+  "isSolidBody",
+  "isSphere",
+  "isSpline",
+  "isSplitTool",
+  "isStraight",
+  "isSurface",
+  "isTagged",
+  "isTaggedWithId",
+  "isToEntity",
+  "isTorus",
+  "isTransfEuclidean",
+  "isVertex",
+  "isVertexOnSheetSmooth",
+  "isVertexOnSheetSmooth_Deprecated",
+  "isWire",
+  "isWireBody",
+  "isWireClosed",
+  "is_marked_non_combinable",
+  "is_marked_non_mergeable",
+  "loadSatFile",
+  "makeApproxBody",
+  "makeBodyFromFaces",
+  "makeEdge",
+  "makeEdges",
+  "makeSheetDoubleSided",
+  "makeWireBody",
+  "matchBodies",
+  "matchFaces",
+  "memoryUsage",
+  "mergeHistoryStreamToDefault",
+  "moveAttributes",
+  "moveOneFace",
+  "nonregIntersect",
+  "nonregUnion",
+  "orientSheet",
+  "paramCurve",
+  "patchLoop",
+  "preserveInactiveBranches",
+  "projectCurveToPlane",
+  "projectEdgeToPlane",
+  "pruneForwardStates",
+  "pruneInactiveStates",
+  "regularise",
+  "removeEntityRGB",
+  "removeFacesRefinement",
+  "removeGenericNameAttribute",
+  "removeNonMergeAttrib",
+  "removePid",
+  "resolveEntitySignature",
+  "reverseBody",
+  "reverseSheetBody",
+  "reverseWire",
+  "saveSabFile",
+  "saveSatFile",
+  "scaleBody",
+  "selfIntersectCurve",
+  "separateBody",
+  "setDefaultHistoryStream",
+  "setEntityRGB",
+  "setFacesRefinement",
+  "setJournalRegexFilter",
+  "setPidIndex",
+  "setSignalHandlersCallback",
+  "setTempId",
+  "sheetFromFaces",
+  "shell",
+  "splitFaces",
+  "stitchBodies",
+  "stitchBodiesWithReverseTest",
+  "stripExtentAttrib",
+  "stripNameTags",
+  "stripPolarisOperationId",
+  "stripSketchTags",
+  "subtract",
+  "tagEntity",
+  "topologyMatchEdge",
+  "topologyMatchVertex",
+  "touchTest",
+  "transformBody",
+  "transformBodyWithIdentity",
+  "transformEntity",
+  "transform_curve",
+  "translateBody",
+  "trimSolidBody",
+  "unHookFace",
+  "updateOperationIds",
+  "updateSecondaryIdForImportBody",
+  "updateTagPrimaryId",
+  "validateBody",
+  "vertexEdges"
+ ],
+ "RibCoreAlgorithm2": [
+  "TrimProfileBody",
+  "computeFixedDraftPlaneLocation",
+  "create_to_next_terminating_profile",
+  "trim_tool_body"
+ ],
+ "AddIn": [
+  "loadAddInViaAppXml"
+ ],
+ "AppMgr": [
+  "loadAddIns"
+ ],
+ "HString": [
+  "npos"
+ ],
+ "FlagsManager": [
+  "get",
+  "getIntTypeFlagValue",
+  "registerLDFeatureFlag"
+ ],
+ "HubFlagsManager": [
+  "get"
+ ],
+ "ServicesHealthStatus": [
+  "extractSinceLastStatusChangeTimeInSeconds"
+ ],
+ "IString": [
+  "npos"
+ ],
+ "CommonThreadHandler": [
+  "getOrCreateThreadData",
+  "messageReceived"
+ ],
+ "CERWrapper": [
+  "addFileToAppExtraDataZip",
+  "getLibFullPath",
+  "init",
+  "recordUserEmail"
+ ],
+ "OS": [
+  "platformConfigureHangDetector",
+  "platformInitializeCERComponent"
+ ],
+ "PythonAppStore": [
+  "setAddFileWritePermissionFunc"
+ ],
+ "PythonManager": [
+  "init"
+ ],
+ "MockServer": [
+  "loadGlobalSettings",
+  "loadRecording",
+  "parseConfigurationFromJSONNode",
+  "processingMappingsForSaving",
+  "restoreFilesIfAny",
+  "verifyRequest"
+ ],
+ "TypeScript": [
+  "ObjectCreatorBase"
+ ],
+ "FASUtil": [
+  "is2LeggedFASContext"
+ ],
+ "HTTPBasicTransferObserver": [
+  "UpdateTransferInfo"
+ ],
+ "HTTPClient": [
+  "Execute",
+  "queueRequest"
+ ],
+ "HTTPUtils": [
+  "getAllFutures",
+  "logRequestError"
+ ],
+ "ICloudBrowserUtilities": [
+  "ICloudBrowserUtilities"
+ ],
+ "LDFeatureFlagsManager": [
+  "LDFeatureFlagsManager"
+ ],
+ "MetaType": [
+  "MetaType"
+ ],
+ "MetaTypeMgr": [
+  "MetaTypeMgr",
+  "registerAsInvalid",
+  "registerType",
+  "unregisterType",
+  "validate"
+ ],
+ "Metrics": [
+  "DblMemoryMetric",
+  "ErrorRateMetric",
+  "MetricBase",
+  "RateMetric",
+  "TimeMetric"
+ ],
+ "ScopedLockBase": [
+  "ScopedLockBase"
+ ],
+ "OperationContextMgr": [
+  "halfOperations"
+ ],
+ "ApplicationOptions": [
+  "cwAppTestEnv",
+  "getAsJSON",
+  "getFusionTeamApigeeEndpoint",
+  "getFusionTeamEndpoint",
+  "getNL",
+  "getOption",
+  "setTryGetInterceptor"
+ ],
+ "ApplicationOptionsStore": [
+  "getApplicationOptions"
+ ],
+ "IAppOptionLoader": [
+  "get",
+  "init"
+ ],
+ "XMLAppOptionLoader": [
+  "getOptions"
+ ],
+ "OptionBase": [
+  "load",
+  "save"
+ ],
+ "DynamicStub": [
+  "save"
+ ],
+ "OptionGroup": [
+  "load",
+  "save"
+ ],
+ "TranscriptMgr": [
+  "addResultToStatus"
+ ],
+ "ObjectPath": [
+  "pop"
+ ],
+ "OnkMgr": [
+  "stringToObjectPath"
+ ],
+ "Iso8601DateTime": [
+  "splitTimezoneOffsetTimestamp"
+ ],
+ "ProcessFileLock": [
+  "lock",
+  "lockSharable",
+  "tryLock",
+  "unLock",
+  "unLockSharable"
+ ],
+ "XMLDocument": [
+  "addComment",
+  "createComment",
+  "createNode",
+  "root",
+  "setRoot"
+ ],
+ "ZipPackage": [
+  "save",
+  "unzip"
+ ],
+ "BREP": [
+  "BRepHistorySerializer",
+  "BRepSerializer",
+  "BRepSerializerBase",
+  "Bodies",
+  "BodiesRoot",
+  "BodiesSelection",
+  "BodiesSelectionFilter",
+  "Body",
+  "BodySelection",
+  "BodySelectionFilter",
+  "EdgeSelection",
+  "EdgeSelectionFilter",
+  "EdgeToFaceSelectionFilter",
+  "EntitySelection",
+  "FaceSelection",
+  "FaceSelectionFilter",
+  "IBodyTraversalContext",
+  "IMeasurableEntity",
+  "MeasurableEdge",
+  "MeasurableEntity",
+  "MeasurableFace",
+  "MeasurableVertex",
+  "SurfaceGroup",
+  "SurfaceGroupSelection",
+  "SurfaceGroupSelectionFilter",
+  "SurfaceGroups",
+  "VertexSelection",
+  "VertexSelectionFilter",
+  "VertexSelectionForMeasure"
+ ],
+ "CustomGraphics": [
+  "Attribute",
+  "AttributeSet",
+  "BasicMaterialEffectAttribute",
+  "BillBoardAttribute",
+  "BodyNode",
+  "CGOpacityAttribute",
+  "CGTransformAttribute",
+  "CGVisibilityAttribute",
+  "CircleArc3DNode",
+  "ColorEffectAttribute",
+  "ColorHintAttribute",
+  "Coordinates",
+  "CoordinatesSet",
+  "CullModeAttribute",
+  "CustomGraphicsFilterGroup",
+  "CustomGraphicsIdSelectionFilter",
+  "CustomGraphicsSelection",
+  "CustomGraphicsSelectionFilter",
+  "DepthPriorityAttribute",
+  "EffectAttribute",
+  "EllipseArc3DNode",
+  "FixedLODAttribute",
+  "GroupData",
+  "IDataSource",
+  "LineSegment3DNode",
+  "LineStyleAttribute",
+  "LinesNode",
+  "MeshNode",
+  "Node",
+  "NodeImp",
+  "NurbsCurve3DNode",
+  "OccludedEffectAttribute",
+  "OrderInTransparentGroupAttribute",
+  "PixelScaleAttribute",
+  "PixelScaleRotationAttribute",
+  "PixelScaleTranslationAttribute",
+  "PointSetNode",
+  "ProteinEffectAttribute",
+  "RootData",
+  "SelectabilityAttribute",
+  "SelectionEffectAttribute",
+  "TextNode",
+  "TextureMappingAttribute",
+  "TransparentLayerAttribute",
+  "VertexColorEffectAttribute",
+  "ViewPlacementAttribute",
+  "VisualStyleAttribute"
+ ],
+ "Comp": [
+  "AlignAssemblyConstraintData",
+  "AngleAssemblyConstraintData",
+  "AssemblyConstraintData",
+  "AssyConstraint",
+  "AssyConstraintOccurrence",
+  "AssyConstraintOccurrenceState",
+  "AssyConstraintOccurrences",
+  "AssyConstraints",
+  "AssyConstraintsSelection",
+  "BodiesBrowserEntry",
+  "BodyBrowserEntry",
+  "BodyOverride",
+  "BodySuppressionOverride",
+  "CenterAssemblyConstraintData",
+  "ColorHintOverride",
+  "Component",
+  "ComponentAssetAdapter",
+  "ComponentBase",
+  "ComponentBaseInstance",
+  "ComponentBaseInstanceTransactChangeDetails",
+  "ComponentBaseInstances",
+  "ComponentBaseTraversalContext",
+  "ComponentBrowserGroupEntry",
+  "ComponentBrowserRoot",
+  "ComponentCloningContext",
+  "ComponentInstance",
+  "ComponentInstanceBrowserEntry",
+  "ComponentInstanceSelection",
+  "ComponentInstanceSelectionFilter",
+  "ComponentInstances",
+  "ComponentInstancesRoot",
+  "ComponentObjectVisibilityOverride",
+  "ComponentPostOffice",
+  "ComponentSuppressionOverride",
+  "ComponentTraversalContext",
+  "ComponentsRoot",
+  "ConstraintBrowserEntry",
+  "ConstraintLimitsBrowserEntry",
+  "ConstraintLimitsDataSelection",
+  "ConstraintOffsetBrowserEntry",
+  "ConstraintSelection",
+  "ConstraintsBrowserEntry",
+  "ContactSet",
+  "ContactSetBrowserEntry",
+  "ContactSetSelection",
+  "ContactSetSelectionFilter",
+  "ContactSets",
+  "ContactSetsBrowserEntry",
+  "ContactSetsSelection",
+  "CoordinateSystemBrowserEntry",
+  "CullModeOverride",
+  "DielectricPriorityOverride",
+  "GeomConstraint",
+  "GeometricRelationship",
+  "GeometricRelationshipBrowserEntry",
+  "GeometricRelationshipOccurrence",
+  "GeometricRelationshipOccurrenceSelection",
+  "GeometricRelationshipOccurrenceState",
+  "GeometricRelationshipSelection",
+  "GroundComponentOverride",
+  "IGeometricRelationshipDMFeature",
+  "IGeometricRelationshipFeature",
+  "InstanceOffsetOverride",
+  "Joint",
+  "JointAngularDim",
+  "JointBrowserEntry",
+  "JointDOF",
+  "JointDOFBrowserEntry",
+  "JointDOFRelationship",
+  "JointDOFRelationshipBrowserEntry",
+  "JointDOFRelationshipSelection",
+  "JointDOFSelection",
+  "JointHomeDataChange",
+  "JointLinearDim",
+  "JointOccurrence",
+  "JointOccurrenceSelection",
+  "JointOccurrenceSelectionFilter",
+  "JointOccurrenceState",
+  "JointOrigin",
+  "JointOriginBrowserEntry",
+  "JointOriginSelection",
+  "JointOriginSelectionFilter",
+  "JointOrigins",
+  "JointOriginsBrowserEntry",
+  "JointOriginsSelection",
+  "JointSelection",
+  "LODOverride",
+  "MeasurableComponent",
+  "MotionStudies",
+  "MotionStudiesBrowserEntry",
+  "MotionStudy",
+  "MotionStudyBrowserEntry",
+  "MotionStudySelection",
+  "NamedLightBrowserEntry",
+  "NamedLightsBrowserEntry",
+  "NamedViewBrowserEntry",
+  "NamedViewsBrowserEntry",
+  "OffsetAssemblyConstraintData",
+  "OffsetConstraintDataSelection",
+  "Override",
+  "OverrideDataChange",
+  "Overrides",
+  "PhysicalMaterialOverride",
+  "RelationshipCreator",
+  "RelationshipsBrowserEntry",
+  "RigidGroupsBrowserEntry",
+  "SelectabilitySuppressionOverride",
+  "SelectionGroupBrowserEntry",
+  "SelectionGroupsBrowserEntry",
+  "SketchBrowserEntry",
+  "SketchCustomGroupBrowserEntry",
+  "SketchCustomGroupsBrowserEntry",
+  "SketchesBrowserEntry",
+  "SubRelationshipsBrowserEntry",
+  "SurfaceGroupBrowserEntry",
+  "SurfaceGroupsBrowserEntry",
+  "TangentAssemblyConstraintData",
+  "TransRelOccState",
+  "TransRelOccurrence",
+  "TransRelOccurrenceSelectionFilter",
+  "TransformOverride",
+  "TransitionalRelationship",
+  "TransitionalRelationshipBrowserEntry",
+  "TransitionalRelationshipOccurrenceSelection",
+  "TransitionalRelationshipSelection",
+  "UserCoordinateSystem",
+  "UserCoordinateSystemSelection",
+  "UserCoordinateSystemSelectionFilter",
+  "VisibilitySuppressionOverride",
+  "VisualMaterialOverride",
+  "WorkAxisBrowserEntry",
+  "WorkGeometriesBrowserEntry",
+  "WorkGeometryCustomGroupBrowserEntry",
+  "WorkGeometryCustomGroupsBrowserEntry",
+  "WorkPlaneBrowserEntry",
+  "WorkPointBrowserEntry"
+ ],
+ "BrowserDM": [
+  "IBrowserRoots",
+  "PersistBrowserRoot"
+ ],
+ "CloudFileLinkResolver": [
+  "onGetFullPath",
+  "onUpdateLinkToLatestVersion"
+ ],
+ "UploaderThread": [
+  "upload"
+ ],
+ "UploadJob": [
+  "UploadJob"
+ ],
+ "LatestInfoContext": [
+  "isOutOfDate"
+ ],
+ "CommonData": [
+  "CommonBaseEntity",
+  "CommonBaseGroupEntity",
+  "CommonBaseRootCollection",
+  "CommonDataAssetSettings",
+  "ComponentChangeSummarizer",
+  "ComponentDataChange",
+  "DesignExperienceSelection",
+  "IBrowserState",
+  "ICommonData",
+  "ICommonDataClientObject",
+  "IComponent",
+  "IComponentObject",
+  "IComponentObjectBase",
+  "IConfigurableEntity",
+  "IDefaultMaterialProvider",
+  "IDerivedEntity",
+  "IDerivedEntityFeature",
+  "IGroupVisibilityToggle",
+  "IMassPropertyCalculator",
+  "IParameterTableProvider",
+  "IQueryDependencyEntities",
+  "ISelectabilityToggle",
+  "ITrackedEntity",
+  "ITrackedEntityBuilder",
+  "IVisibilityToggle",
+  "NamedLight",
+  "NamedLightSelection",
+  "NamedLightSelectionFilter",
+  "NamedLights",
+  "NamedLightsSelection",
+  "NamedViewSelection",
+  "NamedViewsSelection",
+  "PMISettings",
+  "SelectionGroup",
+  "SelectionGroupItem",
+  "SelectionGroupSelection",
+  "SelectionGroupSelectionFilter",
+  "SelectionGroups",
+  "SelectionGroupsSelection",
+  "ThreadSettings",
+  "UnitsSelection"
+ ],
+ "DMAssetTransactor": [
+  "findDMAssetPacket"
+ ],
+ "CommonDataAssetAdapter": [
+  "onFullyInitializeLoadedAsset"
+ ],
+ "BaseOccurrencePathDMCallback": [
+  "onPostSegmentLoad"
+ ],
+ "DocumentLightTypes": [
+  "addLightType",
+  "getBehaviorJson",
+  "removeLightType"
+ ],
+ "Managed": [
+  "CustomGroup",
+  "CustomGroups",
+  "DAGNode",
+  "ExtensibilityEntity",
+  "ICustomGroupChild",
+  "ICustomGroupParent",
+  "IDAGChild",
+  "IDAGParent",
+  "ManagedEntity",
+  "ManagedGroupEntity",
+  "ManagedGroupEntityChangeDetails",
+  "ManagedGroupEntityTransactChangeDetails",
+  "ManagedRootCollection"
+ ],
+ "NameView": [
+  "NamedView",
+  "NamedViews"
+ ],
+ "RemoveInvalidOverrides": [
+  "onMigrate"
+ ],
+ "Parameters": [
+  "IOwnedFeatureInformation",
+  "Parameter",
+  "ParameterChangeDetails",
+  "ParameterGroup",
+  "ParameterSearchByNameHelper",
+  "ParameterTable",
+  "SketchChangeDetails"
+ ],
+ "RenderSetup": [
+  "RenderEnvironment",
+  "RenderSetting"
+ ],
+ "Units": [
+  "UnitSystem",
+  "UnitSystemChoice",
+  "UnitSystemChoiceById",
+  "UnitSystemChoiceByUnit",
+  "UnitSystems"
+ ],
+ "CommonDataEIPUtil": [
+  "SetInstance"
+ ],
+ "Scene": [
+  "ASMTextureMapping",
+  "AutoTextureMapping",
+  "BoxTextureMapping",
+  "Camera",
+  "CylindricalTextureMapping",
+  "FPSRateMetric",
+  "IBodyBaseNodeSource",
+  "IBodyNodeSource",
+  "IESProfile",
+  "INodeSource",
+  "ITSplineNodeSource",
+  "IViewDependentSelectionSource",
+  "LayeredTextureMapping",
+  "Light",
+  "LogicalToSceneSelectionFilter",
+  "MeshTextureMapping",
+  "PhotometricLight",
+  "PlanarTextureMapping",
+  "ProceduralTextureMapping3D",
+  "ProceduralWoodTextureMapping",
+  "ProjectiveTextureMapping",
+  "SceneAssetAdapter",
+  "SceneSelection",
+  "SceneToLogicalSelectionFilter",
+  "SelectionPerformanceMetric",
+  "SphericalTextureMapping",
+  "TSplineTextureMapping",
+  "TextureMapping",
+  "TextureMapping2D",
+  "TextureMapping3D",
+  "VRAMMetric",
+  "ViewFragment",
+  "addUberShaderLightMacros",
+  "computeOmniShadowCameras",
+  "computeShadowCamera"
+ ],
+ "MaterialRequest": [
+  "applyMaterial",
+  "onPostExecute",
+  "redrawFacesWithPreview"
+ ],
+ "TestUtil": [
+  "createAssemblyStructure"
+ ],
+ "ComponentUtil": [
+  "copyComponentInstance",
+  "exportComponentInstance",
+  "generateBodySelection",
+  "hasUnresolvedComponent",
+  "insertComponentInstance",
+  "markMissingXRefBUComputed"
+ ],
+ "XRefStatusUtil": [
+  "delayLoadedDerivedSourceDesignOoD"
+ ],
+ "CustomTagUtility": [
+  "findFacesWithAnyMaterialAttrib",
+  "findFacesWithMaterialAttrib"
+ ],
+ "Asset": [
+  "transactionMgr"
+ ],
+ "AssetDependencyMgr": [
+  "validateAssetDependencies"
+ ],
+ "AssetImpl": [
+  "AssetImpl",
+  "addAssetRef",
+  "blob",
+  "blobFolder",
+  "blobZipFolder",
+  "clearMarkedForDelete",
+  "clearUndone",
+  "close",
+  "deleteBlobZipFolder",
+  "fullyInitializeIfNeeded",
+  "hiddenAssets",
+  "isAssetRefd",
+  "loadClonedBlobFoldersAndParts",
+  "markForDelete",
+  "refdAsset",
+  "releaseLock",
+  "saveContext",
+  "segment",
+  "segmentFolder",
+  "setUndone",
+  "xAssetRef"
+ ],
+ "AutoSavedFileInfo": [
+  "customAutoSaveDataByKey"
+ ],
+ "AutoSaveController": [
+  "AutoSaveController",
+  "addSavedFile",
+  "autoSavedFileOpened",
+  "cancelAutoSave",
+  "claimAutoSave",
+  "delARecoveryFileByOriFile",
+  "deleteARecoveryFile",
+  "documentClosed",
+  "enable",
+  "forceCrashRecoveryBackupAfterMainThreadCompletedSaves",
+  "getAutoSavedFiles",
+  "messageReceived",
+  "nextDocumentToAutoSave",
+  "recoveryScanTask",
+  "removeAllSavedFile",
+  "removeSavedFile",
+  "replaceSavedFile",
+  "saveRecoveryFileAs",
+  "switchUserRecoveryFolder",
+  "updateXMLEntry"
+ ],
+ "Blob": [
+  "Blob",
+  "asset",
+  "blobPart",
+  "existsOnDisk",
+  "save"
+ ],
+ "BlobMgr": [
+  "blobSerializer",
+  "registerSerializer"
+ ],
+ "BlobPart": [
+  "createZipPartFromFile",
+  "extractZipPartToFile"
+ ],
+ "BlobPartFolder": [
+  "makeBlobPart"
+ ],
+ "BlobSerializer": [
+  "BlobSerializer",
+  "doLoad",
+  "load"
+ ],
+ "BlobSerializerTrigger": [
+  "makeBlobPart"
+ ],
+ "IBlobFolder": [
+  "IBlobFolder"
+ ],
+ "CloneManager": [
+  "replaceReference",
+  "setCutOff"
+ ],
+ "CloningStream": [
+  "blobFolder",
+  "blobRootFolder",
+  "onCache"
+ ],
+ "Document": [
+  "defaultAssetType"
+ ],
+ "DocumentChainVisitor": [
+  "DocumentChainVisitor",
+  "visit"
+ ],
+ "DocumentDataRoot": [
+  "findOrCreate"
+ ],
+ "DocumentMetaDataMgr": [
+  "DocumentMetaDataMgr"
+ ],
+ "DAEventDispatcher": [
+  "documentFullyOpened",
+  "onRelationshipGraphReady"
+ ],
+ "BinaryDocumentStreamer": [
+  "doLoad"
+ ],
+ "DocTransactorEntity": [
+  "addRefdRWDocChain",
+  "addToRefdRWDocChain",
+  "removeFromRefdRWDocChain"
+ ],
+ "DocumentSaveContext": [
+  "DocumentSaveContext",
+  "backupDocument",
+  "cancelSave",
+  "postSave",
+  "preSave"
+ ],
+ "DocumentStreamer": [
+  "save"
+ ],
+ "DocumentManifestLoader": [
+  "bulkLoadAndUpdateLinkUrl",
+  "load",
+  "loadAndUpdateLinkInfo",
+  "loadAndUpdateLinkInfoAttribute",
+  "loadAndUpdateLinkUrl",
+  "loadLinkInfos",
+  "updateLineageSnapshotInManifest",
+  "writeUpdatedLinkInfos"
+ ],
+ "AssetManifestLoader": [
+  "getAssetTypeId",
+  "load"
+ ],
+ "AssetManifestSaver": [
+  "doSave"
+ ],
+ "DocumentManifestSaver": [
+  "doSave"
+ ],
+ "SaveContext": [
+  "xAssetRefs"
+ ],
+ "WriteToDiskSaveContext": [
+  "assetFolder",
+  "initialize",
+  "packageSaveTask",
+  "postSave",
+  "preSave"
+ ],
+ "WriteToDocumentSaveContext": [
+  "uniqueAssetName"
+ ],
+ "AutoSaveContext": [
+  "AutoSaveContext"
+ ],
+ "DocumentImpl": [
+  "activeAsset",
+  "allAsset",
+  "clearChange",
+  "close",
+  "contextDocumentForRWOpen",
+  "documentClosed",
+  "documentMigrateIfNeed",
+  "documentMigrator",
+  "documentSaved",
+  "findAssets",
+  "loadLinks",
+  "make",
+  "makeByOpen",
+  "openedForReference",
+  "openedForReferenceinXA",
+  "originalPath",
+  "parentFolderUrn",
+  "path",
+  "postOpen",
+  "preSave",
+  "recalculateRWChains",
+  "releaseLock",
+  "resetDocTransactorEntity",
+  "save",
+  "saveThumbnailToAutoVersionFile",
+  "startTransacting",
+  "syncCloudDocProperties",
+  "toBeSavedActiveAsset",
+  "toString",
+  "updateContext",
+  "updatePaths"
+ ],
+ "ScopeXrefDocNestOpeningCounter": [
+  "documentClosed"
+ ],
+ "Event": [
+  "eBefore"
+ ],
+ "DocumentMgrImpl": [
+  "addAsset",
+  "backupToDisk",
+  "bulkUpdateLinkInfoOnDisk",
+  "canBePromotedForWrite",
+  "copyAssetsToDocument",
+  "create",
+  "document",
+  "documentByLineage",
+  "documentType",
+  "documentXA",
+  "documentsByLineage",
+  "fixDocumentByLineageId",
+  "fixDocumentByPath",
+  "getAllAssetTypeFromDoc",
+  "open",
+  "openForReference",
+  "openForReferenceXA",
+  "readDocumentGuidFromDisk",
+  "registerType",
+  "remap",
+  "remove",
+  "saveToDocument",
+  "unregisterType",
+  "updateAttributeForLinkInfoOndisk",
+  "updateDocManifestLinkInfo",
+  "updateDocManifestLinkInfos",
+  "updateLineageSnapshotOnDisk",
+  "updateLinkInfoOnDisk",
+  "updateLinkInfoOnDiskRemoveContextPaths",
+  "updateRefDocForXA",
+  "updateUriForLinkInfoOndisk"
+ ],
+ "DotFileGraphSerializer": [
+  "deliver"
+ ],
+ "DownstreamRgSource": [
+  "contribute"
+ ],
+ "DataModel": [
+  "IDeletable",
+  "IExportable",
+  "IPasteSink",
+  "IPasteSource",
+  "IRenameTarget",
+  "IUserName",
+  "IValidatorData"
+ ],
+ "LinkUniquenessEnforcer": [
+  "tryEnforceUniqueness"
+ ],
+ "RedirectionsStreamLinkResolver": [
+  "onGetRelativePath"
+ ],
+ "LinkMgrImpl": [
+  "createLink",
+  "load",
+  "updateLinkName"
+ ],
+ "LinkInfo": [
+  "LinkInfo",
+  "addAttribute",
+  "attributeExists",
+  "attributeKey",
+  "attributeValue",
+  "decrementUseCount",
+  "getOODState",
+  "getSharedPtrToSelf",
+  "init",
+  "linkType",
+  "name",
+  "removeAttribute",
+  "resolveToDocument",
+  "toDocument",
+  "toPath",
+  "toString",
+  "versionUrn"
+ ],
+ "LinkMgr": [
+  "readLinksFromDisk",
+  "readLinksFromDiskAndIfValidFusionFile"
+ ],
+ "Link": [
+  "load",
+  "save"
+ ],
+ "LinkUtility": [
+  "findOrCreateAuxiliaryLink",
+  "getComputedHashFolderPath",
+  "openCrashRecoveredInPlaceXRefDoc",
+  "redirectFileForReference"
+ ],
+ "CollectionMetaTypeBase": [
+  "doStandardLoad",
+  "doStandardSave"
+ ],
+ "Member": [
+  "realAddress"
+ ],
+ "MemberMetaType": [
+  "currentTarget",
+  "currentTemplatizedFunctions"
+ ],
+ "MemberSet": [
+  "accept",
+  "addNewMember",
+  "initialize",
+  "meta"
+ ],
+ "StrongRefMetaType": [
+  "doSave",
+  "doVisitChildren"
+ ],
+ "PassiveRefMetaType": [
+  "doSave"
+ ],
+ "RefMetaPersister": [
+  "createAuxiliaryLink",
+  "readLinkName",
+  "readTargetDocInfo1",
+  "readXSegRefInfo",
+  "validateCrossAsset",
+  "validateEntity",
+  "writeXSegRefInfo"
+ ],
+ "TemplatizedFunctions": [
+  "arraySize",
+  "templatizedSize"
+ ],
+ "ValueMetaType": [
+  "dataModelCallback",
+  "doVisitChildren",
+  "initializeMemberSet",
+  "migratingMemberSetIfNeeded",
+  "onPostLoad"
+ ],
+ "AssetDataLoader": [
+  "processAssetMigrate"
+ ],
+ "DocumentSaver": [
+  "DocumentSaver",
+  "save"
+ ],
+ "SegmentDataLoader": [
+  "handleLoadingError",
+  "load",
+  "processCallbacks",
+  "processSegmentMigrate"
+ ],
+ "DocumentOpener": [
+  "open"
+ ],
+ "SegmentSaver": [
+  "save"
+ ],
+ "IOfflineFileStatus": [
+  "IOfflineFileStatus"
+ ],
+ "PassiveRefBase": [
+  "isSegmentValid",
+  "setTarget"
+ ],
+ "StrongRefBase": [
+  "setTarget"
+ ],
+ "StrongRefTracking": [
+  "handleTarget"
+ ],
+ "XAssetRef": [
+  "XAssetRef",
+  "decreaseCount",
+  "target",
+  "targetDocumentPath"
+ ],
+ "XSegEntityRef": [
+  "XSegEntityRef",
+  "loadTarget",
+  "targetSegment"
+ ],
+ "ComputeCacheMgr": [
+  "saveBUComputeResults"
+ ],
+ "ComputeCacheDBHandler": [
+  "updateDatabase"
+ ],
+ "RelationshipGraphUtility": [
+  "buildBackupFileMap",
+  "clearBUComputeNeededForOALAttribute",
+  "getDocIDFromDocumentPtr",
+  "getLineageIdFromDocumentPtr",
+  "getListOfDocNodeIDsFromRG",
+  "getRelGraphForTopLevelDocumentBeingOpened",
+  "getTargetDocIDFromLinkInfo",
+  "getTargetDocIDFromRelationship",
+  "isBUComputeNeededForOAL",
+  "isBUComputeNeededForRelationship",
+  "isOalBUComputeNeededForDerive",
+  "isResolutionTimeSame",
+  "isTime1AfterTime2",
+  "isTime1BeforeTime2"
+ ],
+ "Request": [
+  "preExecute"
+ ],
+ "ScopedChangeBehavior": [
+  "ScopedChangeBehavior"
+ ],
+ "SegmentBinaryMetaStreamer": [
+  "initializeStream",
+  "load",
+  "save"
+ ],
+ "XSegRefItem": [
+  "XSegRefItem"
+ ],
+ "SegmentImpl": [
+  "SegmentImpl",
+  "addRoot",
+  "buildMetaTypeRecords",
+  "close",
+  "entityOffset",
+  "finalizeInitialization",
+  "isBinary",
+  "isTransacting",
+  "loadBulk",
+  "loadMeta",
+  "persistedMetaType",
+  "persistedMetaTypeVersion",
+  "registerMigrationHelper",
+  "removeRoot",
+  "save",
+  "segmentMigrateIfNeed",
+  "standaloneSegment",
+  "unloadBulk"
+ ],
+ "SegmentType": [
+  "SegmentType"
+ ],
+ "ILogicalSelectionTransform": [
+  "getTransform"
+ ],
+ "LogicalSelection": [
+  "acceptHitInfo",
+  "make",
+  "nominalLocalHitPoint",
+  "onCompare",
+  "populateNominalHitInfoIfNeeded",
+  "revalidate"
+ ],
+ "ObjectPathPassivatorMgr": [
+  "ObjectPathPassivatorMgr",
+  "activate",
+  "add",
+  "passivate",
+  "remove"
+ ],
+ "Selection": [
+  "alternateSelection",
+  "compare",
+  "equals",
+  "existingEquivalentSelection",
+  "onPreDelete",
+  "resilientProxy",
+  "subscribe"
+ ],
+ "SelectionSet": [
+  "add",
+  "postChange",
+  "remove"
+ ],
+ "BinaryBulkLoadVisitor": [
+  "initializeStream",
+  "load",
+  "onVisit",
+  "subStream"
+ ],
+ "BinaryBulkSaveVisitor": [
+  "initializeStream",
+  "onVisit"
+ ],
+ "XmlBulkLoadVisitor": [
+  "buildEntities"
+ ],
+ "XmlBulkStream": [
+  "eof",
+  "flush",
+  "initialize",
+  "parentNodeFromVisitorContext",
+  "read",
+  "terminate",
+  "write"
+ ],
+ "XmlDocManifestStream": [
+  "initialize",
+  "terminate"
+ ],
+ "XmlAssetManifestStream": [
+  "terminate"
+ ],
+ "XmlMetaStream": [
+  "initialize",
+  "terminate"
+ ],
+ "GlobalTransactionImpl": [
+  "hasDocument"
+ ],
+ "TransactionImpl": [
+  "TransactionImpl",
+  "add",
+  "addStepCache",
+  "clearDoneChanges",
+  "doneChange",
+  "markAsCommitted",
+  "preAbortUnidentifiedChanges",
+  "redoNextTransaction",
+  "remove",
+  "restoreStepCache",
+  "undoLastTransaction",
+  "undoable"
+ ],
+ "TransactionMgrImpl": [
+  "abort",
+  "abortAndRestart",
+  "add",
+  "canRedo",
+  "canUndo",
+  "commit",
+  "compressBulletins",
+  "destroyAbortTxn",
+  "getActiveGloablTransaction",
+  "globalPostAbort",
+  "globalPostRedo",
+  "globalPostRedoNotify",
+  "globalPostUndo",
+  "globalPostUndoNotify",
+  "globalPreAbort",
+  "globalPreRedo",
+  "globalPreUndo",
+  "globalRedo",
+  "globalUndo",
+  "handleAssetDelete",
+  "mergeUnidentifiedChangesWithPrecedingCommittedTransaction",
+  "redo",
+  "remove",
+  "removeDocumentFromGlobalTransaction",
+  "resetThreadId",
+  "setCurrentTransactionUserName",
+  "start",
+  "startTransacting",
+  "trimRedo",
+  "trimUndo",
+  "undo"
+ ],
+ "TransactedString": [
+  "TransactedString",
+  "randomlyChangeString"
+ ],
+ "TransactedStringBulletin": [
+  "onPreAbort",
+  "onPreRedo",
+  "onPreUndo"
+ ],
+ "PacketTransactor": [
+  "abort",
+  "postStart",
+  "preCommit",
+  "preRedo",
+  "preUndo"
+ ],
+ "Utility": [
+  "copyDirectoryRecursively",
+  "copyFile",
+  "createDirectories",
+  "editedFactoryDocForSave",
+  "findChildDoc",
+  "isDocumentSavable",
+  "matchEntityInAsset",
+  "passivatePassiveRef",
+  "removeInvalidDocuments",
+  "removeTemporaryRefdConfigOrCD",
+  "replaceTemporaryRefdConfigOrCD",
+  "toStringUnsavableReason",
+  "validateBackRefs",
+  "writePropertiesStream"
+ ],
+ "EIPMgr": [
+  "pushEditingAsset"
+ ],
+ "MissingXRefUtil": [
+  "missingReasonAndActionUIString"
+ ],
+ "UnitTestUtils": [
+  "changeSampleData",
+  "closeAllOpenedDocuments",
+  "getDataInAsset",
+  "saveDocumentAs"
+ ],
+ "VisitorContext": [
+  "endVisitSetOrMapMetaType",
+  "pop",
+  "popRealAddress",
+  "prepareForRevisit",
+  "realAddress"
+ ],
+ "ReachableEntitiesVisitor": [
+  "calculateResults"
+ ],
+ "SetMapVisitorWithLambda": [
+  "onVisit"
+ ],
+ "XDocRefsVisitor": [
+  "calculate",
+  "entitiesReferencingGivenContext",
+  "entitiesReferencingGivenContextWithNoLinks",
+  "passiveRefs",
+  "strongRefs",
+  "subObsPairs"
+ ],
+ "XDocOutgoingRefsVisitorContext": [
+  "XDocOutgoingRefsVisitorContext",
+  "isRefInteresting"
+ ],
+ "Entity": [
+  "addSubscribedObserver",
+  "cloneAsMetaType",
+  "disconnect",
+  "migratingVersion",
+  "nameValuePair",
+  "nullSegment",
+  "onFinalizeInitialization",
+  "postMigrate",
+  "preDeletion",
+  "setDestroying",
+  "setScheduledForDeletion",
+  "subscribe",
+  "transactDelete"
+ ],
+ "EntityChangeDetector": [
+  "addEntity"
+ ],
+ "EntityMetaType": [
+  "dataModelCallback",
+  "load",
+  "loadCommonDataInfo",
+  "make",
+  "migratingMemberSetIfNeeded",
+  "onPostLoad",
+  "save"
+ ],
+ "EntityBulletin": [
+  "cacheToTxnStream",
+  "entityTxnStream",
+  "onIsSameObject",
+  "onIsSameTypeChange",
+  "onMergeBulletin",
+  "onPostAbort",
+  "onPostRedo",
+  "onPostUndo",
+  "onPreAbort",
+  "onPreRedo",
+  "onPreUndo",
+  "postCreate"
+ ],
+ "EntityObservers": [
+  "add",
+  "contains",
+  "load",
+  "notifyPostChange",
+  "notifyPreChange",
+  "observer",
+  "remove",
+  "save",
+  "update"
+ ],
+ "EntitySubjects": [
+  "load",
+  "save"
+ ],
+ "ValueHolder": [
+  "ValueHolder",
+  "endReadFromJSON",
+  "load",
+  "visitChildren"
+ ],
+ "NameValueMap": [
+  "load"
+ ],
+ "NonEntitySubjects_Debug": [
+  "unsubscribeAll"
+ ],
+ "EntityRefConvertor": [
+  "EntityRefToString",
+  "JSONToEntityRef",
+  "StringToEntityRef",
+  "StringToIds"
+ ],
+ "CloudAssemblyServiceRegistry": [
+  "registerAssemblyService",
+  "unregisterAssemblyService"
+ ],
+ "CloudDataController": [
+  "createRG",
+  "fileExported"
+ ],
+ "CloudFileStoreRegistry": [
+  "RegisterFactory",
+  "getCloudFileStore"
+ ],
+ "CloudVersionServiceRegistry": [
+  "getCloudVersionService",
+  "registerVersionService",
+  "unregisterVersionService"
+ ],
+ "LocalFileCache": [
+  "fileSystemAddedInAnyThread",
+  "populateComputedFolderCache",
+  "populateContextFolderCache",
+  "populateFFolderCache",
+  "populateXRefFolderCache",
+  "registerWatcherPaths",
+  "scanDirectoryForDocuments",
+  "unwatchAll",
+  "watchDirectory"
+ ],
+ "OfflineRGBuilder": [
+  "implCreate"
+ ],
+ "RGBuilderDirector": [
+  "getBuilder",
+  "registerBuilder",
+  "registerStrategy",
+  "unregisterBuilder",
+  "unregisterStrategy"
+ ],
+ "AsSavedDataSourceStrategy": [
+  "getDataSource"
+ ],
+ "Dimension": [
+  "Dimension",
+  "DimensionSelection",
+  "DimensionSelectionFilter"
+ ],
+ "EntityTracking": [
+  "ASMRecipe",
+  "ASMTrackable",
+  "ASMTracker",
+  "BoundedFaceRecipe",
+  "BrepProgenitor",
+  "BrepTaggingEntity",
+  "ETCache",
+  "ETCachedBoundedPlane",
+  "ETCachedCircleArc",
+  "ETCachedCone",
+  "ETCachedCurve3d",
+  "ETCachedCylinder",
+  "ETCachedEllipticArc",
+  "ETCachedGeometry",
+  "ETCachedLine3d",
+  "ETCachedLineSeg3d",
+  "ETCachedMatrix3d",
+  "ETCachedPlane",
+  "ETCachedPoint3d",
+  "ETCachedSphere",
+  "ETCachedSpline3d",
+  "ETCachedSplineSurface",
+  "ETCachedSurface",
+  "ETCachedTopology",
+  "ETCachedTorus",
+  "ETCloningContext",
+  "EntityProgenitor",
+  "EntityRecipe",
+  "EntityTrackable",
+  "EntityTracker",
+  "GeTaggingEntity",
+  "GeometryTrackable",
+  "IPatternOccIdConvertor",
+  "IProgenitorTable",
+  "IRecipe",
+  "ITaggingEntity",
+  "ITrackable",
+  "ITracker",
+  "MatrixTrackable",
+  "NamedTrackedEntitySet",
+  "NeuTaggingEntity",
+  "ObjectFeature",
+  "OccurrenceRecipe",
+  "OccurrenceTrackable",
+  "OccurrenceTracker",
+  "OccurrenceTrackerV0",
+  "PathPatternOccIdConvertor",
+  "PatternOccIdConvertor",
+  "PointFeature",
+  "Progenitor",
+  "Recipe",
+  "RectPatternOccIdConvertor",
+  "SketchCurveEntityRecipe",
+  "SketchCurveProgenitor",
+  "SketchCurveRecipe",
+  "SketchCurveTrackable",
+  "SketchCurveTracker",
+  "SketchEntityRecipe",
+  "SketchIsoCurveProgenitor",
+  "SketchOffsetCurveProgenitor",
+  "SketchOffsetPointProgenitor",
+  "TrackedBrep",
+  "TrackedElement",
+  "TrackedEntitiesRoot",
+  "TrackedEntity",
+  "TrackedEntityBuilder",
+  "TrackedNsEntity",
+  "TrackedOccurrence",
+  "TrackedSketchElement",
+  "XAssetOccurrenceRecipe"
+ ],
+ "FCDRMgrImpl": [
+  "loadAllComponents"
+ ],
+ "PropSerializer": [
+  "read",
+  "write"
+ ],
+ "DocumentNode": [
+  "isMissingDocNode"
+ ],
+ "RegionRegistryAppOptionLoader": [
+  "get",
+  "readJSONOptions"
+ ],
+ "Geometry": [
+  "Annotation3D",
+  "AnnotationSelection",
+  "AnnotationsSelection",
+  "Arc2D",
+  "CircArc3D",
+  "CompositeFeatureControlFrame",
+  "Cone3D",
+  "ControlEdge",
+  "CoordinateSystem",
+  "CurvatureHandle",
+  "CurvatureUses",
+  "Curve3D",
+  "CurveUses",
+  "Cylinder3D",
+  "EllipticArc2D",
+  "EllipticArc3D",
+  "EllipticArcAxis",
+  "EllipticCone3D",
+  "GDTDatum",
+  "GDTFeatureControlFrame",
+  "GeneralNote",
+  "GeometricToleranceNote",
+  "Geometry2D",
+  "Geometry2DSelection",
+  "Geometry2DSelectionFilter",
+  "Geometry3D",
+  "Geometry3DSelection",
+  "Geometry3DSelectionFilter",
+  "GeometryBase2D",
+  "GeometryBase3D",
+  "GeometryGroup2D",
+  "GeometryGroup3D",
+  "HoleThreadNote",
+  "IAnnotationDcFeature",
+  "IAnnotationId",
+  "IDcWorkGeometry",
+  "IDesignCaptureNode",
+  "IGeometryRefs",
+  "IHoleRecognitionService",
+  "IMFGDMAnnotationData",
+  "IMeshPlanarSection",
+  "IPMIDataReference",
+  "ISpunProfileOperation",
+  "ISpunProfileReceiver",
+  "ISpunProfileService",
+  "LeaderLineNote",
+  "Line2D",
+  "Line3D",
+  "MeasurableCurve",
+  "MeasurablePoint",
+  "MeasurableSurface",
+  "OriginWorkGeometry",
+  "OriginWorkGeometrySelection",
+  "OriginWorkGeometrySelectionFilter",
+  "PMIAnnotations",
+  "Plane3D",
+  "Point2D",
+  "Point3D",
+  "PointUses",
+  "Polyline3D",
+  "Sketch",
+  "Sketch2D",
+  "Sketch2Ds",
+  "Sketch2DsRoot",
+  "SketchCurveSelection",
+  "SketchCurveSelectionFilter",
+  "SketchCustomGroup",
+  "SketchCustomGroupSelection",
+  "SketchCustomGroupSelectionFilter",
+  "SketchCustomGroups",
+  "SketchPointSelection",
+  "SketchPointSelectionFilter",
+  "SketchSelection",
+  "SketchSelectionFilter",
+  "Sketches",
+  "SketchesRoot",
+  "SketchesSelection",
+  "SketchesSelectionFilter",
+  "Sphere3D",
+  "Spline2D",
+  "Spline3D",
+  "SplineSurface3D",
+  "Surface3D",
+  "Surface3DSelection",
+  "Surface3DSelectionFilter",
+  "TangentHandle",
+  "TangentUses",
+  "Text",
+  "TextBorder",
+  "TextEx",
+  "TextSelection",
+  "TextSelectionFilter",
+  "Torus3D",
+  "WorkAxes",
+  "WorkAxis",
+  "WorkAxisExtentSelection",
+  "WorkAxisExtentSelectionFilter",
+  "WorkAxisSelection",
+  "WorkAxisSelectionFilter",
+  "WorkGeometries",
+  "WorkGeometriesSelection",
+  "WorkGeometriesSelectionFilter",
+  "WorkGeometry",
+  "WorkGeometryCustomGroup",
+  "WorkGeometryCustomGroupSelection",
+  "WorkGeometryCustomGroupSelectionFilter",
+  "WorkGeometryCustomGroups",
+  "WorkPlane",
+  "WorkPlaneExtentLineSelection",
+  "WorkPlaneExtentLineSelectionFilter",
+  "WorkPlaneExtentPointSelection",
+  "WorkPlaneExtentPointSelectionFilter",
+  "WorkPlaneSelection",
+  "WorkPlaneSelectionFilter",
+  "WorkPlanes",
+  "WorkPoint",
+  "WorkPointSelection",
+  "WorkPointSelectionFilter",
+  "WorkPoints"
+ ],
+ "HubLibrariesCache": [
+  "HubLibrariesCacheManagerInitializer",
+  "Service",
+  "ServiceManagerInitializer"
+ ],
+ "LDCSDKWrapper": [
+  "init",
+  "initLDCallback",
+  "resetNewUserContext"
+ ],
+ "LibrariesPlatform": [
+  "Mediator"
+ ],
+ "DownloadPreprocessor": [
+  "createOrderedList"
+ ],
+ "CadRenderingUpload": [
+  "prepare"
+ ],
+ "PIMRGBuilder": [
+  "collectDataFromGraphQLPayload",
+  "collectDataFromItemPayload",
+  "implCreate"
+ ],
+ "L3PubNubCredentials": [
+  "fetch"
+ ],
+ "PushNotificationManager": [
+  "createForgeL3Subscriber",
+  "createGraphQLForgeL3Subscriber"
+ ],
+ "PushSubscriberThreadImp": [
+  "handleRenewal"
+ ],
+ "RenderNodeMap": [
+  "getOnlyOne"
+ ],
+ "DefaultMaterialOptionGroup": [
+  "getMaterialLibraryIDByEngName"
+ ],
+ "MaterialCatalogHolder": [
+  "appendCatalogDetailsUnderLock",
+  "deleteMaterial",
+  "fixRefCounts",
+  "hydrateFromSnapshotST",
+  "isMaterialUsedUnderLock",
+  "linkPhysicalMaterialWithReference",
+  "loadCatalogFromProteinBlobST",
+  "make",
+  "numLiveUsers",
+  "physicalMaterialAssetInstance",
+  "physicalMaterialAssetInstances",
+  "physicalMaterialAssetReference",
+  "physicalMaterialInstanceForReference",
+  "purgeZeroRefCountCatalogEntries",
+  "reconcilePhysicalVisualConnections",
+  "registerForSaveAndExportSnapshot",
+  "registerPhysicalMaterial",
+  "registerVisualMaterial",
+  "unregisterMaterial",
+  "unregisterPhysicalMaterial",
+  "unregisterVisualMaterial",
+  "validate",
+  "visualMaterialAssetInstance",
+  "visualMaterialAssetReference",
+  "visualMaterialInstanceForReference"
+ ],
+ "PhysicalMaterialDMCallback": [
+  "onPostClonePaste",
+  "onPostLoad",
+  "onPostSegmentLoad",
+  "onPreSave"
+ ],
+ "PhysicalMaterial": [
+  "PhysicalMaterial",
+  "assetInstance",
+  "initializeMemberSet",
+  "matches",
+  "proteinAssetManager",
+  "setPropertyValueArray",
+  "setPropertyValueDouble",
+  "unregister",
+  "visualMaterialInstance"
+ ],
+ "PhysicalMaterialValueMetaType": [
+  "onPostMigrate"
+ ],
+ "RegisterPhysicalMaterialOnAssetCopy": [
+  "onMigrate"
+ ],
+ "VisualMaterialDMCallback": [
+  "onPostClonePaste",
+  "onPreSave"
+ ],
+ "VisualMaterial": [
+  "IsEqual",
+  "VisualMaterial",
+  "assetInstance",
+  "initializeMemberSet",
+  "proteinAssetManager",
+  "setDefaultAssetInstance",
+  "unregister"
+ ],
+ "VisualMaterialValueMetaType": [
+  "onPostMigrate"
+ ],
+ "RegisterVisualMaterialOnAssetCopy": [
+  "onMigrate"
+ ],
+ "ProteinAssetManager": [
+  "make",
+  "prepareBlobPreSave",
+  "syncToBlobAfterLoadST",
+  "validate"
+ ],
+ "ProteinAssetsBlob": [
+  "savePersistentMembers"
+ ],
+ "ProteinAssetsBlobSerializer": [
+  "doLoad",
+  "doSave"
+ ],
+ "ExchangeMaterialManager": [
+  "EnableDownloadFeature",
+  "QueryLibraryCategoryComplete",
+  "QueryLibraryContentComplete"
+ ],
+ "ProteinManager": [
+  "AddMaterialToFavorites",
+  "CloneAndCacheAsset",
+  "GetAssetInstance",
+  "GetAssetInstanceTextureRotate",
+  "GetAssetInstanceTextureScale",
+  "GetConnectedAssetInstance",
+  "GetMaterialRevision",
+  "GetMaterialVersion",
+  "IsDifferentFromLibrary",
+  "ReleaseLib",
+  "RemoveMaterialFromFavorites",
+  "SetAssetInstanceTextureRotate",
+  "SetAssetInstanceTextureScale",
+  "UpdateCacheFromLibrary",
+  "isEqual"
+ ],
+ "Types": [
+  "CheckMaterialEventTask",
+  "GetCurrentMaterialLibraryGUID",
+  "InitializeTask"
+ ],
+ "CSDKLDFeatureFlagsManager": [
+  "get",
+  "getFlagValue",
+  "getHubData"
+ ],
+ "CollaborationDataStore": [
+  "get",
+  "lineagesForTimestampUpdate",
+  "setReservedByMe",
+  "setReservedData"
+ ],
+ "CollaborationService": [
+  "readOnlyLineage"
+ ],
+ "CollaborationServiceMock": [
+  "onEndReplayScript"
+ ],
+ "CollaborationServiceSingleUser": [
+  "updateCollaboratorCache"
+ ],
+ "CollaborationValidator": [
+  "onGenerateResult"
+ ],
+ "DocCollabEventHandler": [
+  "dirtyDocumentAddedtoRWChain"
+ ],
+ "ICollaborationService": [
+  "addCollaborator",
+  "deleteReadOnlyPropForLineage",
+  "getCollaborators",
+  "removeCollaborator",
+  "removeCollaboratorNoChecks",
+  "reserveLineage",
+  "syncLineages",
+  "unreserveLineageImpl",
+  "updateCollaboratorTimestamps"
+ ],
+ "ConfigEventHandler": [
+  "versionCreatedInAnyThread"
+ ],
+ "FusionDMJobManager": [
+  "getJob",
+  "getJobIdsNeedCheckStatus"
+ ],
+ "FusionDMJobService": [
+  "cancelJob",
+  "getJobAnalyticsName",
+  "performSimulationVersionedFileRelationshipLinkMaintenance"
+ ],
+ "FusionDMRequest": [
+  "collaborationsReserve",
+  "collaborationsUnreserve"
+ ],
+ "AssetItem": [
+  "getStringFromType",
+  "getTypeFromString"
+ ],
+ "JobObject": [
+  "getJobTypeString",
+  "getStatusFromString",
+  "getStatusString",
+  "toRealJson"
+ ],
+ "ProjectTransferJob": [
+  "update"
+ ],
+ "GenericFileUploaderImpl": [
+  "createRelationship"
+ ],
+ "CopyJobsStatusNotifier": [
+  "onJobFailed"
+ ],
+ "WIPPushNotificationStep": [
+  "pushNotificationFailed",
+  "pushNotificationFinished",
+  "translationEventReceived"
+ ],
+ "LinkInfoUpdaterBatchData": [
+  "LinkInfoUpdaterBatchData"
+ ],
+ "LinkInfoUpdaterBatch": [
+  "updateIsLatestVersionBatch"
+ ],
+ "MilestoneService": [
+  "documentHalfOpened",
+  "get",
+  "topLevelDocumentOpening"
+ ],
+ "WIPServiceMockServerObserver": [
+  "onMockMappingsLoaded",
+  "onMockMappingsSaved",
+  "setMockState"
+ ],
+ "OSSServiceCache": [
+  "root"
+ ],
+ "OSSServiceMock": [
+  "getMockType"
+ ],
+ "OSSServiceS3shim": [
+  "uploadFile"
+ ],
+ "ossReq": [
+  "setResponse"
+ ],
+ "OSSServiceSDK": [
+  "uploadFile"
+ ],
+ "TeamTechPreviewService": [
+  "getTeamhubPreferences",
+  "isAdminForTeamhub",
+  "saveCorpPreferences",
+  "syncHubPreferencesStatus"
+ ],
+ "TextCmdNotifier": [
+  "notify"
+ ],
+ "VersionInfoUpdater": [
+  "updateAllVersionInfos"
+ ],
+ "WIPCloudFile": [
+  "contextValue",
+  "documentDisplayName",
+  "documentName",
+  "downloadVersion",
+  "updateMetadataAfterPersonalHubMigration"
+ ],
+ "WIPCloudFileStore": [
+  "deleteFile",
+  "getAllUniqueNestedLineages",
+  "getVersionUri",
+  "queueDocumentForImport",
+  "recursiveGetOldFiles"
+ ],
+ "WIPCloudFileDownloader": [
+  "download",
+  "downloadAllWithAnycadKeys",
+  "downloadNonFusionCADAll"
+ ],
+ "WIPCloudManagerAccess": [
+  "getRootUrn"
+ ],
+ "WIPDocumentMetaDataMgr": [
+  "customLineageProperty",
+  "customProperty",
+  "fileName",
+  "getCustomLineageProperties",
+  "getCustomProperties",
+  "initLinkInfoFromDisk",
+  "markLinksLoaded",
+  "property",
+  "removeCachedMetaDataInFolder",
+  "updateVersionProperties"
+ ],
+ "WIPFileMetaDataCacheMgr": [
+  "readFromCache",
+  "updateCache"
+ ],
+ "WIPFileMetaData": [
+  "getNextCreationState"
+ ],
+ "WIPLinkVersionUpdatePlugin": [
+  "maxVersionByLineage"
+ ],
+ "WIPRGBuilder": [
+  "addMissingXRefDataParallel",
+  "download",
+  "hydrateCloudData",
+  "implCreate",
+  "setDownloadErrorToChildren",
+  "updateMXData"
+ ],
+ "WIPRGBuilder_OAL": [
+  "implCreate"
+ ],
+ "WIPService": [
+  "addFile",
+  "addNewWIPLineageAndVersion",
+  "addNewWIPVersion",
+  "addVersion",
+  "createNewWIPLineageAndVersionData",
+  "createWIPVersionsBatched",
+  "getFilesWithType",
+  "getLatestVersion",
+  "getLineageUrnOfFile",
+  "getRecursiveRelationsAndVersions",
+  "getRelations",
+  "getRelationshipFromLink",
+  "handleAddVersionedFileRequestBatchedResponses",
+  "postFileUploaded",
+  "primeForReuploadIfNeeded",
+  "setReferences",
+  "updateLineagePIMProperties",
+  "updateLineageProperties",
+  "uploadSimulationResults"
+ ]
+}

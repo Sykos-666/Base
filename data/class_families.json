@@ -1,0 +1,2663 @@
+[
+ {
+  "family": "D01",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I B",
+  "type_ids": [
+   256,
+   263,
+   287
+  ],
+  "classes": 3,
+  "records": 4598,
+  "payload_len_modes": {
+   "21": 4174
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D02",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R B*3",
+  "type_ids": [
+   258,
+   262,
+   265
+  ],
+  "classes": 3,
+  "records": 2263,
+  "payload_len_modes": {
+   "15": 1727
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D03",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S R S*2 I S*5 B*3",
+  "type_ids": [
+   264
+  ],
+  "classes": 1,
+  "records": 1577,
+  "payload_len_modes": {
+   "63": 946
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D04",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*4 R B*5 I S B*2",
+  "type_ids": [
+   276,
+   333
+  ],
+  "classes": 2,
+  "records": 1505,
+  "payload_len_modes": {
+   "43": 586
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D05",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R S B*2",
+  "type_ids": [
+   297,
+   305,
+   370
+  ],
+  "classes": 3,
+  "records": 1479,
+  "payload_len_modes": {
+   "18": 1394
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D06",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*99 R B*2",
+  "type_ids": [
+   294,
+   311
+  ],
+  "classes": 2,
+  "records": 1058,
+  "payload_len_modes": {
+   "410": 659
+  },
+  "sample_strings": [
+   "$",
+   "highlite-rcl||0806||",
+   "DC_LOAD_AU|220454|PTV09A-X|220473|220530",
+   "rcl|334|C0805|23124|23617",
+   "rcl|334|R0805|23045|23553"
+  ]
+ },
+ {
+  "family": "D07",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*7 B I S B I S I S I B*2",
+  "type_ids": [
+   439
+  ],
+  "classes": 1,
+  "records": 636,
+  "payload_len_modes": {
+   "72": 302
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D08",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I R B*7 I R B*5 I S B*2",
+  "type_ids": [
+   286,
+   298
+  ],
+  "classes": 2,
+  "records": 624,
+  "payload_len_modes": {
+   "62": 174
+  },
+  "sample_strings": [
+   "InternalPCB v1",
+   "}?5^"
+  ]
+ },
+ {
+  "family": "D09",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B",
+  "type_ids": [
+   285,
+   319,
+   324
+  ],
+  "classes": 3,
+  "records": 621,
+  "payload_len_modes": {
+   "5": 406
+  },
+  "sample_strings": [
+   "FOOTPRINT_URN",
+   "PACKAGE3D_TYPE",
+   "PACKAGE3D_URN",
+   "PrismMaterial-306_physmat_aspects:Prism-028"
+  ]
+ },
+ {
+  "family": "D10",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I R S*2 R I B I*2 S I S B",
+  "type_ids": [
+   390
+  ],
+  "classes": 1,
+  "records": 576,
+  "payload_len_modes": {
+   "86": 408
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D11",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I",
+  "type_ids": [
+   268,
+   347,
+   377
+  ],
+  "classes": 3,
+  "records": 569,
+  "payload_len_modes": {
+   "9": 325
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D12",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*4 I B*20 I B I S*2 I B F*2 S*4 I S*2 B F I*2 S*2 R B*3",
+  "type_ids": [
+   403
+  ],
+  "classes": 1,
+  "records": 504,
+  "payload_len_modes": {
+   "158": 496
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D13",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I S B",
+  "type_ids": [
+   416
+  ],
+  "classes": 1,
+  "records": 498,
+  "payload_len_modes": {
+   "33": 344
+  },
+  "sample_strings": [
+   "93 deg"
+  ]
+ },
+ {
+  "family": "D14",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I S I S",
+  "type_ids": [
+   342,
+   422
+  ],
+  "classes": 2,
+  "records": 482,
+  "payload_len_modes": {
+   "44": 200
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D15",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S B*2",
+  "type_ids": [
+   293,
+   395,
+   397,
+   402
+  ],
+  "classes": 4,
+  "records": 436,
+  "payload_len_modes": {
+   "22": 320
+  },
+  "sample_strings": [
+   "Basket - Part v4"
+  ]
+ },
+ {
+  "family": "D16",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I R B I*5 S*2 I B I*6 S W*2 S*2 I S*2",
+  "type_ids": [
+   385
+  ],
+  "classes": 1,
+  "records": 416,
+  "payload_len_modes": {
+   "144": 39
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D17",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I*2 S I S R B*3",
+  "type_ids": [
+   449
+  ],
+  "classes": 1,
+  "records": 397,
+  "payload_len_modes": {
+   "44": 171
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D18",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S B*2",
+  "type_ids": [
+   284,
+   348,
+   440,
+   454
+  ],
+  "classes": 4,
+  "records": 392,
+  "payload_len_modes": {
+   "18": 265
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D19",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 I*2 S I B*8 I S I B*8 I S I B*8 I S I B*8 I S I B*8 I S I B*8 I S I S*2 I*3 S R B*10 F*10 S*7 B*2 I R S I B I B*7 F*10 S*7 B*2 I R S F B*8 F*10 S*7 B*4",
+  "type_ids": [
+   394
+  ],
+  "classes": 1,
+  "records": 376,
+  "payload_len_modes": {
+   "654": 111
+  },
+  "sample_strings": [
+   "%"
+  ]
+ },
+ {
+  "family": "D20",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*4 B I S B",
+  "type_ids": [
+   267,
+   292,
+   358,
+   361,
+   372,
+   380,
+   381,
+   438
+  ],
+  "classes": 8,
+  "records": 375,
+  "payload_len_modes": {
+   "30": 174,
+   "344": 57,
+   "437": 10
+  },
+  "sample_strings": [
+   "crv_secondary_id",
+   "crv_primary_id",
+   "1_6550",
+   "275 mm",
+   "200 mm"
+  ]
+ },
+ {
+  "family": "D21",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*6 S I B I*3 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*3 S I S B I B*22 I S I*46 B*4",
+  "type_ids": [
+   328
+  ],
+  "classes": 1,
+  "records": 345,
+  "payload_len_modes": {
+   "540": 18
+  },
+  "sample_strings": [
+   ">"
+  ]
+ },
+ {
+  "family": "D22",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I B F R I B I S I R S R B*3",
+  "type_ids": [
+   476
+  ],
+  "classes": 1,
+  "records": 314,
+  "payload_len_modes": {
+   "89": 314
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D23",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I B*2",
+  "type_ids": [
+   312,
+   341,
+   411,
+   420,
+   463
+  ],
+  "classes": 5,
+  "records": 312,
+  "payload_len_modes": {
+   "14": 178,
+   "10": 48,
+   "30": 12
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D24",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I*2 S*3 I S*3 I S B*2",
+  "type_ids": [
+   371
+  ],
+  "classes": 1,
+  "records": 309,
+  "payload_len_modes": {
+   "54": 57
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D25",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 R B*2",
+  "type_ids": [
+   325,
+   337
+  ],
+  "classes": 2,
+  "records": 307,
+  "payload_len_modes": {
+   "18": 222
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "A01",
+  "segment": "FusionACTSegmentType1",
+  "skeleton": "S I*2 B*8 I*19 S W S W S W",
+  "type_ids": [
+   256
+  ],
+  "classes": 1,
+  "records": 277,
+  "payload_len_modes": {
+   "374": 120
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D26",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S B I*2 S*2 R S I B*3 I R B I*2 S I S",
+  "type_ids": [
+   279,
+   281
+  ],
+  "classes": 2,
+  "records": 264,
+  "payload_len_modes": {
+   "109": 145
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D27",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S R S*2 B*3 F*2 S*4 I S*2 B F I*2 S*2 R B*3",
+  "type_ids": [
+   345
+  ],
+  "classes": 1,
+  "records": 262,
+  "payload_len_modes": {
+   "210": 260
+  },
+  "sample_strings": [
+   "pt_tag"
+  ]
+ },
+ {
+  "family": "D28",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 S I B*2 F*2 B*8 F*9 S*7 I R B I B*9 I S I B*8 I S I B*8 I S I S*2 R B*3",
+  "type_ids": [
+   366
+  ],
+  "classes": 1,
+  "records": 244,
+  "payload_len_modes": {
+   "627": 97
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D29",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R I*3 S*2 I*2 R S I*4 B*2",
+  "type_ids": [
+   322
+  ],
+  "classes": 1,
+  "records": 242,
+  "payload_len_modes": {
+   "82": 184
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D30",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R I*3 S*2 I*2 R S*3 B*2",
+  "type_ids": [
+   327
+  ],
+  "classes": 1,
+  "records": 242,
+  "payload_len_modes": {
+   "66": 200
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D31",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I*2 B I*18 W I*3 R S I S*2 I B F I R B I*2 S I S",
+  "type_ids": [
+   283,
+   477
+  ],
+  "classes": 2,
+  "records": 230,
+  "payload_len_modes": {
+   "267": 95,
+   "205": 24
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D32",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I",
+  "type_ids": [
+   290,
+   296
+  ],
+  "classes": 2,
+  "records": 230,
+  "payload_len_modes": {
+   "12": 39,
+   "982": 24
+  },
+  "sample_strings": [
+   "PrismMaterial-002_physmat_aspects:Prism-028",
+   "7["
+  ]
+ },
+ {
+  "family": "D33",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R S*4 I*2 S",
+  "type_ids": [
+   331
+  ],
+  "classes": 1,
+  "records": 225,
+  "payload_len_modes": {
+   "44": 136
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D34",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B*2",
+  "type_ids": [
+   309,
+   362,
+   436
+  ],
+  "classes": 3,
+  "records": 186,
+  "payload_len_modes": {
+   "6": 78,
+   "33": 1
+  },
+  "sample_strings": [
+   "17_top_copper",
+   "16_smd_copper"
+  ]
+ },
+ {
+  "family": "D35",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*12 I B*20 I B I B*14 I B*18 I S B F*2 S*2 F*2 S*2 F*2 S*7 B*2 I S I S I*3 S*2 F S*2 I S",
+  "type_ids": [
+   314
+  ],
+  "classes": 1,
+  "records": 186,
+  "payload_len_modes": {
+   "292": 184
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D36",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*8 S I S*2 I*2 S*3 B*4 I S I*7 S I*7 B*4",
+  "type_ids": [
+   464
+  ],
+  "classes": 1,
+  "records": 175,
+  "payload_len_modes": {
+   "194": 40
+  },
+  "sample_strings": [
+   "edge_recipe_data",
+   "body_recipe_data"
+  ]
+ },
+ {
+  "family": "D37",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S B",
+  "type_ids": [
+   304,
+   350
+  ],
+  "classes": 2,
+  "records": 168,
+  "payload_len_modes": {
+   "190": 117,
+   "21": 2
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D38",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S R S B I B*2 F*2 S*4 I S*2 B F I*2 S*2 R B*3",
+  "type_ids": [
+   448
+  ],
+  "classes": 1,
+  "records": 163,
+  "payload_len_modes": {
+   "210": 147
+  },
+  "sample_strings": [
+   "pt_tag"
+  ]
+ },
+ {
+  "family": "D39",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I*3 S I*2 S*7 B F*6 B",
+  "type_ids": [
+   418,
+   472
+  ],
+  "classes": 2,
+  "records": 159,
+  "payload_len_modes": {
+   "118": 91
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D40",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*41 B*3",
+  "type_ids": [
+   401
+  ],
+  "classes": 1,
+  "records": 155,
+  "payload_len_modes": {
+   "175": 127
+  },
+  "sample_strings": [
+   "Pressed Steel Basket",
+   "Part Number"
+  ]
+ },
+ {
+  "family": "D41",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 I S B",
+  "type_ids": [
+   343,
+   398
+  ],
+  "classes": 2,
+  "records": 152,
+  "payload_len_modes": {
+   "25": 85
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D42",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*5 B I S*5 B*4",
+  "type_ids": [
+   272
+  ],
+  "classes": 1,
+  "records": 151,
+  "payload_len_modes": {
+   "73": 28
+  },
+  "sample_strings": [
+   "body_recipe_data"
+  ]
+ },
+ {
+  "family": "D43",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*4 I S B",
+  "type_ids": [
+   306
+  ],
+  "classes": 1,
+  "records": 151,
+  "payload_len_modes": {
+   "29": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D44",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S",
+  "type_ids": [
+   295
+  ],
+  "classes": 1,
+  "records": 148,
+  "payload_len_modes": {
+   "4": 24
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D45",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*7 B*3 F*6 B",
+  "type_ids": [
+   356,
+   415
+  ],
+  "classes": 2,
+  "records": 145,
+  "payload_len_modes": {
+   "80": 91
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D46",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I S I*2 B I*18 W I*3 R B I*2 S R S I S B I*2 S I R S R B*3",
+  "type_ids": [
+   261
+  ],
+  "classes": 1,
+  "records": 144,
+  "payload_len_modes": {
+   "279": 139
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D47",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 R S R B*3",
+  "type_ids": [
+   289,
+   355,
+   360,
+   425
+  ],
+  "classes": 4,
+  "records": 139,
+  "payload_len_modes": {
+   "31": 87
+  },
+  "sample_strings": [
+   "$",
+   "rcl|334|R0805|23045|23553"
+  ]
+ },
+ {
+  "family": "D48",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I R S R B*3",
+  "type_ids": [
+   376,
+   433
+  ],
+  "classes": 2,
+  "records": 138,
+  "payload_len_modes": {
+   "43": 62,
+   "355": 48
+  },
+  "sample_strings": [
+   "crv_primary_id",
+   "crv_secondary_id"
+  ]
+ },
+ {
+  "family": "D49",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I R S*6 I S B I S I S*3",
+  "type_ids": [
+   391
+  ],
+  "classes": 1,
+  "records": 136,
+  "payload_len_modes": {
+   "81": 101
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D50",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I*2 S B",
+  "type_ids": [
+   378
+  ],
+  "classes": 1,
+  "records": 134,
+  "payload_len_modes": {
+   "22": 104
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D51",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I B I S I S B",
+  "type_ids": [
+   323
+  ],
+  "classes": 1,
+  "records": 133,
+  "payload_len_modes": {
+   "34": 90
+  },
+  "sample_strings": [
+   "ST2.9x1.1",
+   "2.9",
+   "Metric Forming Screw Threads"
+  ]
+ },
+ {
+  "family": "D52",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*20 I*2 B I B*12 I B*19 I S*3 I S I S",
+  "type_ids": [
+   318
+  ],
+  "classes": 1,
+  "records": 126,
+  "payload_len_modes": {
+   "178": 26
+  },
+  "sample_strings": [
+   "crv_secondary_id",
+   "crv_primary_id"
+  ]
+ },
+ {
+  "family": "D53",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S B I*2 S*2 R S B I B*2 F I R B I*2 S I S",
+  "type_ids": [
+   288
+  ],
+  "classes": 1,
+  "records": 125,
+  "payload_len_modes": {
+   "109": 47
+  },
+  "sample_strings": [
+   "crv_secondary_id",
+   "crv_primary_id"
+  ]
+ },
+ {
+  "family": "D54",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I B*3",
+  "type_ids": [
+   353,
+   388,
+   396,
+   404,
+   424
+  ],
+  "classes": 5,
+  "records": 122,
+  "payload_len_modes": {
+   "11": 74
+  },
+  "sample_strings": [
+   "txt_tag"
+  ]
+ },
+ {
+  "family": "D55",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*12 I B*20 I B I B*14 I B*18 I S B F*2 S*7 I*2 S*2 B*4 F S*2 F R S*2 I*3 S*2 B F S*2 I S",
+  "type_ids": [
+   316
+  ],
+  "classes": 1,
+  "records": 120,
+  "payload_len_modes": {
+   "283": 80
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D56",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S*2 B",
+  "type_ids": [
+   332,
+   389,
+   408
+  ],
+  "classes": 3,
+  "records": 119,
+  "payload_len_modes": {
+   "21": 55
+  },
+  "sample_strings": [
+   "10 deg"
+  ]
+ },
+ {
+  "family": "D57",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*9 I B*14 I B*7 I*2 B I*4 S B",
+  "type_ids": [
+   321
+  ],
+  "classes": 1,
+  "records": 115,
+  "payload_len_modes": {
+   "84": 24
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D58",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*2 I*2 S B*7 I S R S*7 B I B I*2 S I S*2 I S B*7 I S I S B",
+  "type_ids": [
+   457
+  ],
+  "classes": 1,
+  "records": 112,
+  "payload_len_modes": {
+   "225": 62
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D59",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 B*2",
+  "type_ids": [
+   335,
+   382,
+   437,
+   458
+  ],
+  "classes": 4,
+  "records": 111,
+  "payload_len_modes": {
+   "91": 39,
+   "10": 12,
+   "138": 4
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D60",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I S I*2 B I*18 W I*3 R B I*2 B*9 I S I B*7 I F I R B I*2 S I S",
+  "type_ids": [
+   387
+  ],
+  "classes": 1,
+  "records": 110,
+  "payload_len_modes": {
+   "328": 67
+  },
+  "sample_strings": [
+   "DC_LOAD_AU|220454|PTV09A-X|220473|220530"
+  ]
+ },
+ {
+  "family": "D61",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S*5 F*2 S*7 I*2 S*2 B*4 F S*2 F R S*2 B I*3 S*2 F S*2 I S",
+  "type_ids": [
+   400
+  ],
+  "classes": 1,
+  "records": 101,
+  "payload_len_modes": {
+   "335": 39
+  },
+  "sample_strings": [
+   "crv_primary_id",
+   "crv_secondary_id"
+  ]
+ },
+ {
+  "family": "D62",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*19 B*2 I S I S",
+  "type_ids": [
+   301,
+   320
+  ],
+  "classes": 2,
+  "records": 100,
+  "payload_len_modes": {
+   "106": 78
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D63",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*2 R S I S*2 I S R I B I*2 S I S B",
+  "type_ids": [
+   260
+  ],
+  "classes": 1,
+  "records": 96,
+  "payload_len_modes": {
+   "142": 53
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D64",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*18 I S*7 B*3 I*3 S R S*2 I*2 S B I S B",
+  "type_ids": [
+   326
+  ],
+  "classes": 1,
+  "records": 95,
+  "payload_len_modes": {
+   "150": 39
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D65",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I R I F*2 S*2 F*2 S*2 F*2 S*2 F S*4 B F*3 S*2 B F S I S*7 I S*3 R*2 I S I*4 W F*2 S*2 I S*3 I*2 R B I*2 S I S B",
+  "type_ids": [
+   329
+  ],
+  "classes": 1,
+  "records": 93,
+  "payload_len_modes": {
+   "394": 14
+  },
+  "sample_strings": [
+   "adsk_nomdia",
+   "adsk_headdia",
+   "adsk_phildia * 1.2",
+   "adsk_nomdia_1",
+   "adsk_headdia_1"
+  ]
+ },
+ {
+  "family": "D66",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S*5 F*2 S*4 F S*5 I S*6 B*2 I S I S*3 I*2 S*2 F S*2 I S",
+  "type_ids": [
+   432
+  ],
+  "classes": 1,
+  "records": 88,
+  "payload_len_modes": {
+   "344": 85
+  },
+  "sample_strings": [
+   "crv_secondary_id",
+   "crv_primary_id"
+  ]
+ },
+ {
+  "family": "D67",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 R B*3",
+  "type_ids": [
+   273
+  ],
+  "classes": 1,
+  "records": 85,
+  "payload_len_modes": {
+   "23": 53
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D68",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I*2 B*18 I S*4 R B I S I S R B I S I S R B*3",
+  "type_ids": [
+   340
+  ],
+  "classes": 1,
+  "records": 74,
+  "payload_len_modes": {
+   "147": 19
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D69",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*5 R B*3",
+  "type_ids": [
+   354,
+   384
+  ],
+  "classes": 2,
+  "records": 72,
+  "payload_len_modes": {
+   "31": 48
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D70",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*2 R S I S I*2 S I S*2 I*2 S*3 W B I*2 S I*2 B I*7 S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "type_ids": [
+   430
+  ],
+  "classes": 1,
+  "records": 72,
+  "payload_len_modes": {
+   "107": 34
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D71",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*3 B",
+  "type_ids": [
+   374,
+   407
+  ],
+  "classes": 2,
+  "records": 68,
+  "payload_len_modes": {
+   "29": 46
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D72",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S R*2 B",
+  "type_ids": [
+   277,
+   336
+  ],
+  "classes": 2,
+  "records": 67,
+  "payload_len_modes": {
+   "37": 35
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D73",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 B I S*2 B",
+  "type_ids": [
+   334
+  ],
+  "classes": 1,
+  "records": 63,
+  "payload_len_modes": {
+   "26": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D74",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 B*4",
+  "type_ids": [
+   368,
+   379
+  ],
+  "classes": 2,
+  "records": 60,
+  "payload_len_modes": {
+   "12": 49
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "A02",
+  "segment": "FusionACTSegmentType1",
+  "skeleton": "S I*2 B*8 I*19 S W S W S W S W S W",
+  "type_ids": [
+   258
+  ],
+  "classes": 1,
+  "records": 58,
+  "payload_len_modes": {
+   "558": 26
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D75",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*12 I B*19 I S*3 I S*3 I S B",
+  "type_ids": [
+   412
+  ],
+  "classes": 1,
+  "records": 57,
+  "payload_len_modes": {
+   "104": 29
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D76",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 I S*6 I R S R B*3",
+  "type_ids": [
+   414
+  ],
+  "classes": 1,
+  "records": 56,
+  "payload_len_modes": {
+   "71": 22
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D77",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I S I R B I S B*2",
+  "type_ids": [
+   310
+  ],
+  "classes": 1,
+  "records": 55,
+  "payload_len_modes": {
+   "44": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D78",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 R S R B*3",
+  "type_ids": [
+   266
+  ],
+  "classes": 1,
+  "records": 53,
+  "payload_len_modes": {
+   "35": 38
+  },
+  "sample_strings": [
+   "Aluminum AlSi10Mg",
+   "PrismMaterial-306_physmat_aspects:Prism-028"
+  ]
+ },
+ {
+  "family": "D79",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*11 I S*10 I S*4 I S*10 I S*7 I B I*2 S B I*2 S*2 R S I B*3 I R B I*2 S I S",
+  "type_ids": [
+   421
+  ],
+  "classes": 1,
+  "records": 53,
+  "payload_len_modes": {
+   "314": 25
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D80",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*4 S I*2 B I*18 W I*2 S I R I S*2 I B F I R B I*2 S I S",
+  "type_ids": [
+   275,
+   386
+  ],
+  "classes": 2,
+  "records": 52,
+  "payload_len_modes": {
+   "283": 30
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D81",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*5 B*2 I S*3 I S B",
+  "type_ids": [
+   419
+  ],
+  "classes": 1,
+  "records": 52,
+  "payload_len_modes": {
+   "55": 39
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D82",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S*3 I B*3",
+  "type_ids": [
+   373
+  ],
+  "classes": 1,
+  "records": 51,
+  "payload_len_modes": {
+   "31": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D83",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I R I*2 S I*24 B*2",
+  "type_ids": [
+   291
+  ],
+  "classes": 1,
+  "records": 49,
+  "payload_len_modes": {
+   "134": 24
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D84",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S*2 B*2",
+  "type_ids": [
+   271
+  ],
+  "classes": 1,
+  "records": 47,
+  "payload_len_modes": {
+   "22": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D85",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I S*9 I S I S I S B I*2 S B I*2 S*2 R S I B*3 I R B I*2 S I S",
+  "type_ids": [
+   278
+  ],
+  "classes": 1,
+  "records": 47,
+  "payload_len_modes": {
+   "202": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D86",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*4 B*9 I S I B*9 I S I B*9 I S*2 I S I S I S*2 B",
+  "type_ids": [
+   393
+  ],
+  "classes": 1,
+  "records": 45,
+  "payload_len_modes": {
+   "244": 14
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D87",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*19 I S W B*4 I*2 B I*4 S B*5",
+  "type_ids": [
+   302
+  ],
+  "classes": 1,
+  "records": 44,
+  "payload_len_modes": {
+   "128": 28
+  },
+  "sample_strings": [
+   "1_197",
+   "1_1329",
+   "1_1351",
+   "1_1410",
+   "1_1676"
+  ]
+ },
+ {
+  "family": "D88",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 B I S B",
+  "type_ids": [
+   338
+  ],
+  "classes": 1,
+  "records": 43,
+  "payload_len_modes": {
+   "22": 26
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D89",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*8 I S I*3 B*9 I S I B*9 I S I B*9 I S*3 I R I S I B*9 I S I S B",
+  "type_ids": [
+   459
+  ],
+  "classes": 1,
+  "records": 43,
+  "payload_len_modes": {
+   "369": 10
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D90",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R S I*2 B*2",
+  "type_ids": [
+   456
+  ],
+  "classes": 1,
+  "records": 42,
+  "payload_len_modes": {
+   "34": 24
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D91",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I*40 B*3",
+  "type_ids": [
+   307
+  ],
+  "classes": 1,
+  "records": 41,
+  "payload_len_modes": {
+   "175": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D92",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*4 I S I S*7 R S*2 I S I S R S*2 R I B I*2 R I S*2 F S*2 I S",
+  "type_ids": [
+   365
+  ],
+  "classes": 1,
+  "records": 41,
+  "payload_len_modes": {
+   "181": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D93",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I R B*3",
+  "type_ids": [
+   313
+  ],
+  "classes": 1,
+  "records": 40,
+  "payload_len_modes": {
+   "19": 21
+  },
+  "sample_strings": [
+   "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein"
+  ]
+ },
+ {
+  "family": "D94",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I R B I S I S R B I S I S R S B I S B",
+  "type_ids": [
+   351
+  ],
+  "classes": 1,
+  "records": 40,
+  "payload_len_modes": {
+   "104": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D95",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*4 I S",
+  "type_ids": [
+   359
+  ],
+  "classes": 1,
+  "records": 40,
+  "payload_len_modes": {
+   "28": 39
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D96",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 B I S*3 I S B",
+  "type_ids": [
+   383
+  ],
+  "classes": 1,
+  "records": 40,
+  "payload_len_modes": {
+   "46": 38
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B01",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "type_ids": [
+   256,
+   260,
+   261,
+   266,
+   267,
+   268,
+   270,
+   275,
+   277,
+   279,
+   280,
+   281,
+   283,
+   285,
+   286,
+   287,
+   289,
+   290,
+   291,
+   294,
+   295
+  ],
+  "classes": 21,
+  "records": 37,
+  "payload_len_modes": {
+   "92": 33
+  },
+  "sample_strings": [
+   "JointsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12"
+  ]
+ },
+ {
+  "family": "D97",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I*3 S I*2 S*7 B*50",
+  "type_ids": [
+   299
+  ],
+  "classes": 1,
+  "records": 35,
+  "payload_len_modes": {
+   "118": 26
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D98",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 B I S I S I S R B*3",
+  "type_ids": [
+   303
+  ],
+  "classes": 1,
+  "records": 35,
+  "payload_len_modes": {
+   "56": 6
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D99",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B*5 I S B F B*3 I S B F R S R S*2 I S*10 I S*4 I S*10 B*2 I S B",
+  "type_ids": [
+   308
+  ],
+  "classes": 1,
+  "records": 34,
+  "payload_len_modes": {
+   "217": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D100",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B*2 F*3 S*2 F S*2 B I",
+  "type_ids": [
+   357
+  ],
+  "classes": 1,
+  "records": 32,
+  "payload_len_modes": {
+   "59": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D101",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*6 B I*5 B I*5 B I*4 B*17 I*2 R I*8 B I*5 B I*5 B I*4 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*14 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*16 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R S I B*20 I B I B*4 I S I*7 S I*7 B*8 I S I*7 S I*7 B*8 I S I*8 S I*5 S I*7 S I*7 B*8 I*10 S I*12 S B*8 I*9 S I*5 S B*8 I*9 S I*5 S B*8 I*9 S I*5 S B*8 I*9 S I*6 S I*5 S I B*8 I S I*8 S I*5 S I*7 S I*7 B*8 I*10 S I*13 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*4",
+  "type_ids": [
+   369
+  ],
+  "classes": 1,
+  "records": 32,
+  "payload_len_modes": {
+   "34": 9
+  },
+  "sample_strings": [
+   "body_recipe_data"
+  ]
+ },
+ {
+  "family": "D102",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*3 S*2 R S I R B I*22 S R B I S I S I W I S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "type_ids": [
+   453
+  ],
+  "classes": 1,
+  "records": 31,
+  "payload_len_modes": {
+   "280": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D103",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 B I*2 S*6 B I S*3 I S*2",
+  "type_ids": [
+   300
+  ],
+  "classes": 1,
+  "records": 30,
+  "payload_len_modes": {
+   "82": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D104",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 R S*10 R S*4 I S*11 I R B*3",
+  "type_ids": [
+   434
+  ],
+  "classes": 1,
+  "records": 29,
+  "payload_len_modes": {
+   "147": 24
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D105",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*2 I S*11 I*2 S*3 B F S*2 F S*6 F*2 S*2 B F B F S I S*7 I S*7 I S I*4 W F*2 S*2 R*2 B I*2 S B*2",
+  "type_ids": [
+   399
+  ],
+  "classes": 1,
+  "records": 27,
+  "payload_len_modes": {
+   "392": 7
+  },
+  "sample_strings": [
+   "adsk_phildia * 0.78",
+   "adsk_phildia * 0.985",
+   "adsk_phildia",
+   "adsk_phildia_1 * 0.78",
+   "adsk_phildia_1 * 0.985"
+  ]
+ },
+ {
+  "family": "D106",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I B I*18 S I*2 S*5 I S I B*3",
+  "type_ids": [
+   441
+  ],
+  "classes": 1,
+  "records": 26,
+  "payload_len_modes": {
+   "145": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D107",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I R B I*2 S I*2 S I R S*2 B*5 I*2 B*4 F I B*16 I*3 B*9 F I S*7 B I*2 S I S R B I S R S R B*3",
+  "type_ids": [
+   445
+  ],
+  "classes": 1,
+  "records": 26,
+  "payload_len_modes": {
+   "284": 11
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D108",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I S B*2 F I R B I S I B F I R B I*2 S I S",
+  "type_ids": [
+   460
+  ],
+  "classes": 1,
+  "records": 25,
+  "payload_len_modes": {
+   "109": 24
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D109",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I*5 S*3 I*2 R S I*2 S*3 I*2 R S I*2 S*4 I R S I*2 S*3 I*2 R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*3 I*2 R S I*2 S*3 I*2 R S I*2 S*3 I*2 R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*4 I R S I*5 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*3 I R S B I*4 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*2 I*2 R S B I*4 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*2 I*3 S*2 I*2 S*2 I*2 R S I*2 S*2 I*3 S*2 I*2 S*3 I R S I*2 S*3 I*2 S*2 B*3",
+  "type_ids": [
+   466
+  ],
+  "classes": 1,
+  "records": 25,
+  "payload_len_modes": {
+   "1955": 8
+  },
+  "sample_strings": [
+   "CBF2EEAB-CCA6-4999-AD13-F8FBB175C80D_Post2015_Post2015",
+   "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein"
+  ]
+ },
+ {
+  "family": "D110",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S*5 F I*2 S*6 I*2 S*2 I*2 S F R S*2 I*3 S*2 B F S*2 I S",
+  "type_ids": [
+   392
+  ],
+  "classes": 1,
+  "records": 24,
+  "payload_len_modes": {
+   "335": 12
+  },
+  "sample_strings": [
+   "crv_primary_id",
+   "crv_secondary_id"
+  ]
+ },
+ {
+  "family": "D111",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I*2 S I F I R B I*2 S I S",
+  "type_ids": [
+   346,
+   363
+  ],
+  "classes": 2,
+  "records": 20,
+  "payload_len_modes": {
+   "85": 8,
+   "237": 3
+  },
+  "sample_strings": [
+   "Silkscreen Top",
+   "Silkscreen Bottom"
+  ]
+ },
+ {
+  "family": "D112",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*13 R S*6 I S*8 I S F S*5 I S*8 B*4 F*6 B",
+  "type_ids": [
+   364
+  ],
+  "classes": 1,
+  "records": 20,
+  "payload_len_modes": {
+   "257": 9
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D113",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 I*39 S B",
+  "type_ids": [
+   431
+  ],
+  "classes": 1,
+  "records": 20,
+  "payload_len_modes": {
+   "91": 10
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D114",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R S I S B*2 F S*4 F S I*2 S I*3 R B I S I S I R S I S*2 I B F I R B I*2 S I S",
+  "type_ids": [
+   282
+  ],
+  "classes": 1,
+  "records": 19,
+  "payload_len_modes": {
+   "107": 11
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D115",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*8 I*19 S W S W S W S W S W",
+  "type_ids": [
+   423
+  ],
+  "classes": 1,
+  "records": 19,
+  "payload_len_modes": {
+   "558": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B02",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I*5 S B I*3 S R I*2 S B I*2 S I*4 S I S I S I B I*2 S R S*3",
+  "type_ids": [
+   269
+  ],
+  "classes": 1,
+  "records": 17,
+  "payload_len_modes": {
+   "465": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D116",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I S I*2 B I*18 W I*3 R B I*2 S R S I B*3 I R B I*2 S I S",
+  "type_ids": [
+   352
+  ],
+  "classes": 1,
+  "records": 17,
+  "payload_len_modes": {
+   "279": 14
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D117",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S B*2 F I R B I S I B F I R B I*2 S I S",
+  "type_ids": [
+   406
+  ],
+  "classes": 1,
+  "records": 17,
+  "payload_len_modes": {
+   "109": 16
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D118",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*6 S*4 I S*7 I S*11 I*20 S*3 I*2 B*3 I*2 S I S I S I S I*2 S*2 W R B I*49 R S R S*5 I S B I*33 W S W S I R S",
+  "type_ids": [
+   429
+  ],
+  "classes": 1,
+  "records": 17,
+  "payload_len_modes": {
+   "939": 12
+  },
+  "sample_strings": [
+   "PrismMaterial-018_physmat_aspects:Prism-256"
+  ]
+ },
+ {
+  "family": "D119",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R I*2 S*3 I*2 S R B I S I S R B I S I S R B I S I S R B I S I S R S I S B*2",
+  "type_ids": [
+   330
+  ],
+  "classes": 1,
+  "records": 15,
+  "payload_len_modes": {
+   "210": 2
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D120",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3 B I S B",
+  "type_ids": [
+   435
+  ],
+  "classes": 1,
+  "records": 15,
+  "payload_len_modes": {
+   "26": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D121",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 S I R I*2 R B I S I*2 B I*2 S I S*2 I*2 S I S B*7 I S I B*8 I S I B*8 I S I S*2 I*2 S R B*7 I S I S*3 R S",
+  "type_ids": [
+   317
+  ],
+  "classes": 1,
+  "records": 14,
+  "payload_len_modes": {
+   "668": 2
+  },
+  "sample_strings": [
+   "Constraint 16"
+  ]
+ },
+ {
+  "family": "D122",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*2 I S I S I B I*18 B I*2 S I S R B*3 I*6 S*4 I S B I F I R B I*2 S B*2",
+  "type_ids": [
+   428
+  ],
+  "classes": 1,
+  "records": 14,
+  "payload_len_modes": {
+   "259": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D123",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I B*12 I B*12 I B*14 I B*7 I*2 B I*5 R B*3",
+  "type_ids": [
+   442
+  ],
+  "classes": 1,
+  "records": 14,
+  "payload_len_modes": {
+   "121": 3
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D124",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*3",
+  "type_ids": [
+   447
+  ],
+  "classes": 1,
+  "records": 14,
+  "payload_len_modes": {
+   "315": 2
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D125",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B*3",
+  "type_ids": [
+   375,
+   468
+  ],
+  "classes": 2,
+  "records": 12,
+  "payload_len_modes": {
+   "7": 10
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D126",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*2 I R B I*2 B*9 I S R S*6 I*2 S I S*8 I S*8 I S*8 I R I S*3 R S*2 B*3 F S*3 I S*2 I S*4 B*4 F S*7 I R I S B*6 I S I S*3 R S",
+  "type_ids": [
+   344
+  ],
+  "classes": 1,
+  "records": 11,
+  "payload_len_modes": {
+   "527": 4
+  },
+  "sample_strings": [
+   "3D55C7D2-DADB-441A-9602-817E250D6832_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+  ]
+ },
+ {
+  "family": "D127",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*2 I*2 S R I S B I S I S B",
+  "type_ids": [
+   410
+  ],
+  "classes": 1,
+  "records": 11,
+  "payload_len_modes": {
+   "86": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D128",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*13 R S*4 B*4 F*6 B",
+  "type_ids": [
+   469
+  ],
+  "classes": 1,
+  "records": 11,
+  "payload_len_modes": {
+   "129": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D129",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I S B",
+  "type_ids": [
+   467
+  ],
+  "classes": 1,
+  "records": 10,
+  "payload_len_modes": {
+   "21": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D130",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I B I S I S W B I*2 S I S R B I S I S R B I S B I*7 S*4 I S B I F I R B I*2 S B*2",
+  "type_ids": [
+   274
+  ],
+  "classes": 1,
+  "records": 9,
+  "payload_len_modes": {
+   "301": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D131",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I*2 S I R B I S I B F I R B I*2 S I S",
+  "type_ids": [
+   409
+  ],
+  "classes": 1,
+  "records": 9,
+  "payload_len_modes": {
+   "115": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D132",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*7 S*3 I S*6 I S*11 W S*3 I*2 B I R I S I S I S I*2 S*2 W R B I*49 R S R S*5 I S B I*89 S I*2 S",
+  "type_ids": [
+   455
+  ],
+  "classes": 1,
+  "records": 9,
+  "payload_len_modes": {
+   "995": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D133",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*9 I B*18 I S*2 I B*184 F B*1397 I*5 B I S I S R B I S I S R B I S I S I S I W*4 I S R B I S I S I W R B I S I S I S I S I B*2",
+  "type_ids": [
+   473
+  ],
+  "classes": 1,
+  "records": 9,
+  "payload_len_modes": {
+   "2224": 8
+  },
+  "sample_strings": [
+   "Part Number",
+   "Tapping Screw BS EN ISO 14585 - ST2.9 x 19 - C",
+   "BS EN ISO 14585 ST2.9x19 - C Steel (ISO 2702) Plain"
+  ]
+ },
+ {
+  "family": "D134",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R B I S*2 I*3 B*3 I S I S R B I S I S R B I S I S I S R B I S I B F*2 R B I*50 S W R S W*2 B*2",
+  "type_ids": [
+   474
+  ],
+  "classes": 1,
+  "records": 9,
+  "payload_len_modes": {
+   "739": 7
+  },
+  "sample_strings": [
+   "AirFryer - Primary Assembly v3",
+   "Tapping Screw BS EN ISO 14585 - ST2.9 x 19 - C Steel (ISO 2702) Plain v2"
+  ]
+ },
+ {
+  "family": "D135",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 B*12 I B*20 I B I*2 S I S R B I B*2 I S I*2 S I S R B I*2 S I*2 S I R B I*2 S B",
+  "type_ids": [
+   478
+  ],
+  "classes": 1,
+  "records": 9,
+  "payload_len_modes": {
+   "215": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D136",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I B I*18 S B*3 I*9 S*4 I S B I F I R B I*2 S R S",
+  "type_ids": [
+   461
+  ],
+  "classes": 1,
+  "records": 8,
+  "payload_len_modes": {
+   "226": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D137",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S*2 R B I*2 S*2 B I S I*2 S R I S B*2",
+  "type_ids": [
+   479
+  ],
+  "classes": 1,
+  "records": 8,
+  "payload_len_modes": {
+   "104": 8
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B03",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I*2 S I*2 R I S I S I*2 S R S*3",
+  "type_ids": [
+   262,
+   278,
+   284,
+   293
+  ],
+  "classes": 4,
+  "records": 7,
+  "payload_len_modes": {
+   "168": 2,
+   "153": 1,
+   "167": 1
+  },
+  "sample_strings": [
+   "JointsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12",
+   "TangentRelationshipsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12",
+   "Ns::Comp::ConstraintsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12",
+   "TangentRelationshipsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12",
+   "Ns::Comp::RigidGroupsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12"
+  ]
+ },
+ {
+  "family": "D138",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I R I*2 F*2 S I R I S I S B",
+  "type_ids": [
+   413
+  ],
+  "classes": 1,
+  "records": 7,
+  "payload_len_modes": {
+   "138": 4
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D139",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I R S*2 F I B*2 I S B I*64 S I R I S I S B",
+  "type_ids": [
+   315
+  ],
+  "classes": 1,
+  "records": 6,
+  "payload_len_modes": {
+   "368": 3
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D140",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S B I*4 R I S B*2",
+  "type_ids": [
+   349
+  ],
+  "classes": 1,
+  "records": 6,
+  "payload_len_modes": {
+   "43": 2
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D141",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I B I*27 R B I S*5 I B I*18 B I*2 S I S I W I S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "type_ids": [
+   426
+  ],
+  "classes": 1,
+  "records": 6,
+  "payload_len_modes": {
+   "372": 3
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D142",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R*2 S B*4 F*2 I B*2 F S*6 I S I*3 S*2 I S",
+  "type_ids": [
+   444
+  ],
+  "classes": 1,
+  "records": 6,
+  "payload_len_modes": {
+   "138": 4
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D143",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I S",
+  "type_ids": [
+   452
+  ],
+  "classes": 1,
+  "records": 6,
+  "payload_len_modes": {
+   "32": 3
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D144",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*121 S I*31 S I*114 S I S B",
+  "type_ids": [
+   339
+  ],
+  "classes": 1,
+  "records": 5,
+  "payload_len_modes": {
+   "210": 3
+  },
+  "sample_strings": [
+   "pt_tag"
+  ]
+ },
+ {
+  "family": "D145",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R I*2 R S*2 I*2 R S*3 B*2",
+  "type_ids": [
+   405
+  ],
+  "classes": 1,
+  "records": 5,
+  "payload_len_modes": {
+   "66": 3
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D146",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*8 I S*3",
+  "type_ids": [
+   450
+  ],
+  "classes": 1,
+  "records": 5,
+  "payload_len_modes": {
+   "52": 4
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B04",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I*2 S I S I B I*2 S I S I S I R I S*3 B*2",
+  "type_ids": [
+   264,
+   272
+  ],
+  "classes": 2,
+  "records": 4,
+  "payload_len_modes": {
+   "103": 2
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D147",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I R S I R B I B I*2 B*11 I B*20 I S B*7 F S*7 B*4 F*2 S*2 F S*2 F B*8 F S*2 F*2 S*2 B F B F S I B*6 F S*3 I S*6 I S W*2 F*2 S*2 R*2 B I*2 S B*2",
+  "type_ids": [
+   427
+  ],
+  "classes": 1,
+  "records": 4,
+  "payload_len_modes": {
+   "429": 2
+  },
+  "sample_strings": [
+   "560.655 mm",
+   "553.056 mm"
+  ]
+ },
+ {
+  "family": "A03",
+  "segment": "FusionACTSegmentType1",
+  "skeleton": "S I*2 S I B I*3 R B I*5 S I B I*3 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*2 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*4 R B I*4 R B I*4 R B I*4 S I B I*3 S I B I*3 S I B I*43 B*8 I*19 S W S W S W S W S W",
+  "type_ids": [
+   260
+  ],
+  "classes": 1,
+  "records": 3,
+  "payload_len_modes": {
+   "1512": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B05",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I*3 S*2 I S R I*2 S*2 I S*3 B*3",
+  "type_ids": [
+   265,
+   288
+  ],
+  "classes": 2,
+  "records": 3,
+  "payload_len_modes": {
+   "87": 2
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D148",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R S*4 I S I B*3",
+  "type_ids": [
+   443
+  ],
+  "classes": 1,
+  "records": 3,
+  "payload_len_modes": {
+   "65": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D149",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I S*2 R I S*2 B*3",
+  "type_ids": [
+   446
+  ],
+  "classes": 1,
+  "records": 3,
+  "payload_len_modes": {
+   "59": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B06",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I S I*3 S I*2 S*2 I S B I*2 S I*2 R B I S I*2 S*2 I S B I*2 S I*2 R B I S I*2 S*2 I S B I*2 S I S I R B I S I*2 S*2 R B I*2 S I*2 R I S I*2 S I S I R I S I*2 S I S I R B I S I*2 S*2 R B I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R B I S I*2 S*2 I S B I*2 S I S I R B I S I*2 S*2 I S B I*2 S I S I R B I S I*2 S*2 I S B I*2 S I S I R I S I*2 S I*2 R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 B*75 I S I B*75 I S I B*74 I S I B*60 I S I B*77 I S B*2",
+  "type_ids": [
+   271
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "1542": 1
+  },
+  "sample_strings": [
+   "Ns::Comp::RigidGroupsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12"
+  ]
+ },
+ {
+  "family": "B07",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S B",
+  "type_ids": [
+   274
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "25": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B08",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I R I*2 R I S I S I*2 S R S*3",
+  "type_ids": [
+   276
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "92": 2
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B09",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I*2 S I S I B I*2 S I S*2 R I S I S R I*2 S*2 I S B I B*75 I B",
+  "type_ids": [
+   292
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "214": 1
+  },
+  "sample_strings": [
+   "Ns::Comp::ConstraintsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12"
+  ]
+ },
+ {
+  "family": "D150",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 R I S I S I S B I S I S I S B*2 F S I S*6 I S R B I S I S*3 I S R I S I*8 B*2",
+  "type_ids": [
+   270
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "230": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D151",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S R I R I S I S I S*2 R I S I S I*2 S*2 I R B I*2 S I*2 S*2 I R B I*2 S I*2 S*2 I R B*3",
+  "type_ids": [
+   367
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "213": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D152",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 R S B",
+  "type_ids": [
+   417
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "21": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D153",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I S*2 R I S I S I S*3 B",
+  "type_ids": [
+   451
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "92": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D154",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*2 S I S I B I*18 B I*2 S I S I*5 S*3 B I S B*2 I F I R B I*2 S B*2",
+  "type_ids": [
+   462
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "236": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D155",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I*121",
+  "type_ids": [
+   465
+  ],
+  "classes": 1,
+  "records": 2,
+  "payload_len_modes": {
+   "507": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "A04",
+  "segment": "FusionACTSegmentType1",
+  "skeleton": "S I*2 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*3 R B I*5 R B I*5 R B I*5 R B I*5 R B I*5 R B I*4 R B I*4 R B I*5 S I B I*2 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*4 S I B I*42 S I S*2 R I S I S I S*2 R B I*2 B*8 I*19 S W S W S W S W S W",
+  "type_ids": [
+   261
+  ],
+  "classes": 1,
+  "records": 1,
+  "payload_len_modes": {
+   "2433": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "B10",
+  "segment": "FusionBrowserSegmentType1",
+  "skeleton": "S I S I*3 S I*2 S*2 I S B I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S R I R I S I*2 B*75 I S I B*74 I S I B*60 I S I B*75 I S I B*77 I S B*2",
+  "type_ids": [
+   282
+  ],
+  "classes": 1,
+  "records": 1,
+  "payload_len_modes": {
+   "1100": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D156",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I B*20 I R S",
+  "type_ids": [
+   259
+  ],
+  "classes": 1,
+  "records": 1,
+  "payload_len_modes": {
+   "70": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D157",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I S I S*5 W B I*2 S I S R B I S I S R B I S I*2 B I*4 S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "type_ids": [
+   470
+  ],
+  "classes": 1,
+  "records": 1,
+  "payload_len_modes": {
+   "302": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D158",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S I R S*8 I B F S B I R S*8 R S*4 I B*2 I B*4 I S*3 R I S*5 I S*11 I S*9 I S R S*4 R S*2 R S*8 R S*8 I*2 B",
+  "type_ids": [
+   480
+  ],
+  "classes": 1,
+  "records": 1,
+  "payload_len_modes": {
+   "429": 1
+  },
+  "sample_strings": []
+ },
+ {
+  "family": "D159",
+  "segment": "FusionDesignSegmentType1",
+  "skeleton": "S*2 I S R F B*2 F*4 I S*11 I F*5 I S*11 I S*2 I S*6 B I B F S*10 B*2 I R S R I S*7 B*2 F*3 S*5 I S*6 B*2 I S B*2",
+  "type_ids": [
+   482
+  ],
+  "classes": 1,
+  "records": 1,
+  "payload_len_modes": {
+   "485": 1
+  },
+  "sample_strings": []
+ }
+]

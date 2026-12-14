@@ -1,0 +1,261 @@
+segment,type_id,records,avg_payload,min_payload,max_payload,guid_refs,top_payload_strings
+FusionDesignSegmentType1,256,2092,37.6,21,11781,0,
+FusionDesignSegmentType1,264,1577,42.8,5,63,0,
+FusionDesignSegmentType1,265,1317,14.4,5,50,0,SketchesRoot(2)
+FusionDesignSegmentType1,263,1287,26.4,21,2467,0,VisualAnalyses(1) | WorkingModelPlaceholderRoot(1)
+FusionDesignSegmentType1,287,1219,22.4,21,213,0,
+FusionDesignSegmentType1,297,1137,29.2,18,223,0,
+FusionDesignSegmentType1,276,1115,76.5,18,1899,24,$(24)
+FusionDesignSegmentType1,294,926,401.4,4,786,4038,$(1396)
+FusionDesignSegmentType1,258,655,60.0,5,642,6,EntityGenesis(117) | IntrinsicMetaTypeuint64(117)
+FusionDesignSegmentType1,439,636,71.1,18,495,0,
+FusionDesignSegmentType1,390,576,82.7,6,245,0,
+FusionDesignSegmentType1,403,504,157.9,59,162,14,pt_tag(496) | IntrinsicMetaTypeuint64(496) | 9(48) | O(40)
+FusionDesignSegmentType1,416,498,34.6,22,438,0,EntityGenesis(2) | IntrinsicMetaTypeuint64(2)
+FusionDesignSegmentType1,298,454,96.8,43,613,29,$(29) | }?5^(3) | DesignConfigurationTableSerializerTrigger(1)
+FusionDesignSegmentType1,385,416,150.2,56,336,0,1(16) | 6(8)
+FusionDesignSegmentType1,285,404,86.9,5,662,204,
+FusionDesignSegmentType1,449,397,40.9,22,595,0,
+FusionDesignSegmentType1,333,390,75.4,43,1259,6,$(6)
+FusionDesignSegmentType1,394,376,546.8,12,834,353,%(2)
+FusionDesignSegmentType1,347,347,61.5,9,257,0,
+FusionDesignSegmentType1,328,345,421.2,73,2933,8,2(153) | 1(95) | 6(74) | 4(63)
+FusionDesignSegmentType1,476,314,89.0,89,89,0,
+FusionDesignSegmentType1,371,309,180.6,10,1614,0,%(2) | $(2) | #(2) | A(2)
+FusionDesignSegmentType1,262,291,17.7,5,35,0,
+FusionDesignSegmentType1,422,285,71.3,22,495,24,
+FusionACTSegmentType1,256,277,488.7,278,13108,1102,Appearance(277) | Geometry(277) | PhysicalMaterial(234) | Properties(43)
+FusionDesignSegmentType1,345,262,209.6,106,218,1,EntityGenesis(260) | IntrinsicMetaTypeuint64(260) | pt_tag(260)
+FusionDesignSegmentType1,395,248,29.4,11,345,0,"CmMKS(1) | cm modeling length with MKS (m, kg, second, Celsius) units(1) | CmMKSUnitSystemName(1) | MmMKS(1)"
+FusionDesignSegmentType1,366,244,536.6,11,999,401,
+FusionDesignSegmentType1,322,242,88.5,68,202,0,+(40) | 2(24) | n(16) | s(16)
+FusionDesignSegmentType1,327,242,71.1,66,313,0,j(2) | l(2) | i(2) | k(2)
+FusionDesignSegmentType1,370,231,26.2,10,506,8,EntityGenesis(2) | IntrinsicMetaTypeuint64(2)
+FusionDesignSegmentType1,331,225,64.5,44,314,0,crv_tag_id_idx(1) | IntrinsicMetaTypeuint64(1)
+FusionDesignSegmentType1,279,211,228.8,109,677,39,LOCKED(39) | IntrinsicMetaTypeHString(39) | false(39) | Appearance(24)
+FusionDesignSegmentType1,283,206,178.1,80,267,0,$(103) | NsCommonData(96) | Length(6) | UnitTypeLength(6)
+FusionDesignSegmentType1,342,197,52.6,6,581,8,
+FusionDesignSegmentType1,314,186,290.1,92,292,0,crv_primary_id(184) | IntrinsicMetaTypeuint64(184) | crv_secondary_id(184) | UnitSystems(1)
+FusionDesignSegmentType1,464,175,608.2,7,16242,0,11(73) | 10(57) | edge_recipe_data(54) | 1(37)
+FusionDesignSegmentType1,286,170,219.4,43,723,29,$(29)
+FusionDesignSegmentType1,304,165,140.8,21,190,0,EntityGenesis(117) | IntrinsicMetaTypeuint64(117) | X(39) | Y(39)
+FusionDesignSegmentType1,440,163,23.7,18,251,4,ProgenitorIdentifier(3) | IntrinsicMetaTypeIString(3) | progenitor_aux_data(2)
+FusionDesignSegmentType1,448,163,199.8,42,210,0,EntityGenesis(147) | IntrinsicMetaTypeuint64(147) | pt_tag(147)
+FusionDesignSegmentType1,325,162,26.7,16,151,0,NamedTrackedEntitySet(1)
+FusionDesignSegmentType1,463,160,14.0,7,14,0,
+FusionDesignSegmentType1,454,159,57.1,18,1987,0,EdgeEndVertexProgenitor(8) | StrongRefMetaType(8) | EdgeStartVertexProgenitor(8)
+FusionDesignSegmentType1,401,155,177.2,21,407,306,
+FusionDesignSegmentType1,272,151,291.2,23,11723,44,body_recipe_data(29) | F(18) | 300(14) | 301(12)
+FusionDesignSegmentType1,306,151,129.8,29,6061,0,NsCommonData(96) | Length(6) | UnitTypeLength(6) | Mass(6)
+FusionDesignSegmentType1,418,151,87.8,18,246,8,
+FusionDesignSegmentType1,295,148,1165.5,4,39090,0,ModelingLength(6) | Modeling Length(6) | modelingLengthName(6) | ModelingMass(6)
+FusionDesignSegmentType1,337,145,70.2,18,379,0,"CmMKS(1) | cm modeling length with MKS (m, kg, second, Celsius) units(1) | CmMKSUnitSystemName(1) | MmMKS(1)"
+FusionDesignSegmentType1,261,144,280.5,279,356,288,$(144)
+FusionDesignSegmentType1,377,138,39.4,9,2689,5,
+FusionDesignSegmentType1,391,136,73.9,9,168,0,
+FusionDesignSegmentType1,290,135,90.7,12,215,0,1(9) | 2(1) | 0(1)
+FusionDesignSegmentType1,309,135,416.5,6,1431,0,
+FusionDesignSegmentType1,378,134,74.9,19,372,0,DesignConfigurationTableSerializerTrigger(1)
+FusionDesignSegmentType1,324,134,171.1,5,1120,64,IntrinsicMetaTypeHString(14) | AGD_FRAGMENT_INFO(13) | 0 keep_in boundary_fill 0(7) | BASEFEAT_PM_BODY_REF(7)
+FusionDesignSegmentType1,323,133,75.7,34,487,8,
+FusionDesignSegmentType1,311,132,458.0,18,1044,418,$(124)
+FusionDesignSegmentType1,318,126,108.5,80,178,0,NsCommonData(96) | EntityGenesis(26) | IntrinsicMetaTypeuint64(26) | crv_primary_id(26)
+FusionDesignSegmentType1,288,125,160.4,31,428,0,IntrinsicMetaTypeuint64(17) | DcFeatureOperationIdFlag(14) | EntityGenesis(3) | crv_primary_id(3)
+FusionDesignSegmentType1,316,120,303.5,279,2308,30,crv_primary_id(104) | IntrinsicMetaTypeuint64(104) | crv_secondary_id(104) | $(15)
+FusionDesignSegmentType1,267,116,711.7,30,18733,0,EntityGenesis(63) | IntrinsicMetaTypeuint64(63) | crv_primary_id(63)
+FusionDesignSegmentType1,321,115,91.4,80,121,0,NsCommonData(96) | ModelingLength(6) | Modeling Length(6) | modelingLengthName(6)
+FusionDesignSegmentType1,457,112,278.8,101,473,146,
+FusionDesignSegmentType1,415,112,294.2,80,2110,0,
+FusionDesignSegmentType1,305,111,21.1,18,249,1,
+FusionDesignSegmentType1,387,110,310.3,30,394,288,$(108)
+FusionDesignSegmentType1,400,101,293.4,134,759,0,EntityGenesis(75) | IntrinsicMetaTypeuint64(75) | crv_primary_id(72) | X(9)
+FusionDesignSegmentType1,260,96,142.3,116,168,0,EntityGenesis(96) | IntrinsicMetaTypeuint64(96)
+FusionDesignSegmentType1,296,95,1215.4,12,2658,445,PassiveRefMetaType(72) | BASEFEAT_PM_BODY_REF(36) | BASEFEAT_DM_BODY_REF(36) | $(13)
+FusionDesignSegmentType1,326,95,141.2,14,434,8,EntityGenesis(39) | IntrinsicMetaTypeuint64(39) | O(39)
+FusionDesignSegmentType1,397,95,84.2,18,162,80,
+FusionDesignSegmentType1,329,93,402.9,128,574,0,EntityGenesis(13) | IntrinsicMetaTypeuint64(13)
+FusionDesignSegmentType1,343,92,59.1,22,300,0,
+FusionDesignSegmentType1,432,88,348.5,147,640,0,EntityGenesis(85) | IntrinsicMetaTypeuint64(85) | crv_primary_id(85)
+FusionDesignSegmentType1,273,85,403.2,4,8057,0,VisualAnalyses(1) | WorkingModelPlaceholderRoot(1) | rootInstance(1) | Appearance(1)
+FusionDesignSegmentType1,268,84,46.7,9,1044,0,O(9) | EntityGenesis(1) | IntrinsicMetaTypeuint64(1)
+FusionDesignSegmentType1,319,83,266.4,5,1553,0,
+FusionDesignSegmentType1,382,80,49.6,6,91,0,
+FusionDesignSegmentType1,332,79,171.2,21,375,0,pS1(8)
+FusionDesignSegmentType1,289,77,2064.3,30,148446,51,$(29) | G(8) | 1(2) | -(1)
+FusionDesignSegmentType1,340,74,175.2,83,1072,0,DcBaseFeatureMetaType(29) | DcCreateComponentMetaType(9) | DcPlaceComponentInstanceMetaType(8) | Y(3)
+FusionDesignSegmentType1,376,72,42.9,30,150,0,EntityGenesis(1) | IntrinsicMetaTypeuint64(1) | O(1)
+FusionDesignSegmentType1,430,72,200.4,107,620,29,
+FusionDesignSegmentType1,433,66,272.5,37,355,0,EntityGenesis(48) | IntrinsicMetaTypeuint64(48) | crv_primary_id(48)
+FusionDesignSegmentType1,396,65,14.4,5,354,0,rootInstance(1) | Appearance(1) | Geometry(1)
+FusionDesignSegmentType1,341,64,182.4,10,692,13,&`(1)
+FusionDesignSegmentType1,334,63,533.8,26,26276,0,$(20)
+FusionDesignSegmentType1,320,62,124.9,82,345,49,"CmMKS(1) | cm modeling length with MKS (m, kg, second, Celsius) units(1) | CmMKSUnitSystemName(1) | MmMKS(1)"
+FusionDesignSegmentType1,398,60,76.2,25,2068,4,ModelingLength(6) | Modeling Length(6) | modelingLengthName(6) | ModelingMass(6)
+FusionDesignSegmentType1,402,59,33.3,6,629,0,WorkingModelPlaceholderRoot(1)
+FusionACTSegmentType1,258,58,416.8,278,558,134,Appearance(58) | Geometry(58) | PhysicalMaterial(34) | Properties(24)
+FusionDesignSegmentType1,381,58,315.1,10,1706,0,
+FusionDesignSegmentType1,420,57,89.6,10,205,0,
+FusionDesignSegmentType1,384,57,113.5,6,3061,0,1(6) | 10(6) | 11(2) | 6(1)
+FusionDesignSegmentType1,412,57,264.6,92,727,8,crv_tag_id_idx(39) | IntrinsicMetaTypeuint64(39) | Appearance(17) | Geometry(17)
+FusionDesignSegmentType1,374,56,57.4,6,1271,1,
+FusionDesignSegmentType1,414,56,212.9,68,781,0,
+FusionDesignSegmentType1,310,55,79.3,34,303,0,
+FusionDesignSegmentType1,266,53,167.7,35,779,0,AGD_FRAGMENT_INFO(6) | IntrinsicMetaTypeHString(6) | 0 organic boundary_fill 0(6)
+FusionDesignSegmentType1,281,53,118.5,16,208,0,
+FusionDesignSegmentType1,421,53,302.0,6,538,0,AssetSettings(1) | {(1)
+FusionDesignSegmentType1,419,52,153.5,18,5563,0,
+FusionDesignSegmentType1,348,51,181.1,18,4490,0,DcChamferFeatureMetaType(8) | DcCircularPatternMetaType(8) | DcDraftFeatureMetaType(8) | EdgeEndVertexProgenitor(2)
+FusionDesignSegmentType1,373,51,231.6,6,8274,0,
+FusionDesignSegmentType1,291,49,107.5,26,230,31,DesignConfigurationRuleSerializerTrigger(1)
+FusionDesignSegmentType1,379,49,62.0,12,312,8,ComponentsRoot(2)
+FusionDesignSegmentType1,358,48,49.3,30,200,0,BodiesRoot(2)
+FusionDesignSegmentType1,278,47,207.2,182,605,1,
+FusionDesignSegmentType1,362,47,21.0,6,117,6,
+FusionDesignSegmentType1,271,47,114.9,22,4290,0,
+FusionDesignSegmentType1,438,45,439.1,30,4012,0,EntityGenesis(35) | IntrinsicMetaTypeuint64(35)
+FusionDesignSegmentType1,360,45,30.8,10,102,1,WorkingModelPlaceholderRoot(1)
+FusionDesignSegmentType1,393,45,165.8,6,361,33,
+FusionDesignSegmentType1,302,44,165.1,30,265,0,EntityGenesis(29) | IntrinsicMetaTypeuint64(29)
+FusionDesignSegmentType1,459,43,300.1,89,508,74,
+FusionDesignSegmentType1,338,43,45.7,22,85,0,
+FusionDesignSegmentType1,361,42,29.8,6,59,0,
+FusionDesignSegmentType1,456,42,43.0,30,255,0,
+FusionDesignSegmentType1,336,42,76.9,28,970,0,BodiesRoot(2)
+FusionDesignSegmentType1,365,41,344.2,85,5826,0,EntityGenesis(3) | IntrinsicMetaTypeuint64(3) | X(1) | W(1)
+FusionDesignSegmentType1,380,41,32.7,12,160,0,EntityGenesis(1) | IntrinsicMetaTypeuint64(1)
+FusionDesignSegmentType1,307,41,176.4,175,201,79,
+FusionDesignSegmentType1,313,40,49.4,6,337,0,ProteinAssetManager(1) | $(1) | -(1)
+FusionDesignSegmentType1,351,40,107.0,104,209,0,
+FusionDesignSegmentType1,359,40,30.8,28,140,0,
+FusionDesignSegmentType1,383,40,74.1,46,956,0,
+FusionDesignSegmentType1,301,38,471.1,106,10706,61,12768e96ae757-a8f2-4ffe-a6d7-221e9b3491dc(8) | 1577e96ae757-a8f2-4ffe-a6d7-221e9b3491dc(8)
+FusionDesignSegmentType1,299,35,141.0,118,246,0,$(8)
+FusionDesignSegmentType1,303,35,218.4,56,681,0,
+FusionDesignSegmentType1,293,34,119.7,22,3195,0,VisualAnalyses(1) | WorkingModelPlaceholderRoot(1)
+FusionDesignSegmentType1,308,34,139.3,50,217,0,
+FusionDesignSegmentType1,356,33,244.8,80,2111,1,-9(24) | 1(5) | 3(3) | 2(3)
+FusionDesignSegmentType1,369,32,1438.5,21,5293,0,/(14) | 2(13) | 3(12) | body_recipe_data(6)
+FusionDesignSegmentType1,357,32,66.8,10,79,0,
+FusionDesignSegmentType1,275,31,278.2,16,295,0,"$(29) | ,(14) | -(12) | 4(1)"
+FusionDesignSegmentType1,453,31,293.0,186,325,0,
+FusionDesignSegmentType1,300,30,167.9,80,477,6,
+FusionDesignSegmentType1,434,29,188.3,92,498,1,$(2) | UnitSystems(1)
+FusionDesignSegmentType1,389,28,157.4,21,434,2,EntityGenesis(5) | IntrinsicMetaTypeuint64(5)
+FusionDesignSegmentType1,399,27,363.0,31,394,1,
+FusionDesignSegmentType1,445,26,213.0,34,419,0,EntityGenesis(3) | IntrinsicMetaTypeuint64(3)
+FusionDesignSegmentType1,441,26,133.1,6,145,0,10(16) | 11(16) | 3(8) | 4(8)
+FusionDesignSegmentType1,277,25,4679.0,37,70076,0,
+FusionDesignSegmentType1,460,25,123.6,109,475,0,AssetSettings(1) | c(1)
+FusionDesignSegmentType1,466,25,794.9,154,1955,0,ProteinAssetManager(1) | $(1)
+FusionDesignSegmentType1,388,24,213.5,11,385,0,EntityGenesis(12) | IntrinsicMetaTypeuint64(12) | txt_tag(12)
+FusionDesignSegmentType1,477,24,205.0,205,205,0,$(24)
+FusionDesignSegmentType1,392,24,302.2,138,355,0,EntityGenesis(14) | IntrinsicMetaTypeuint64(14) | crv_primary_id(14) | CmMKS(1)
+FusionDesignSegmentType1,386,21,248.0,119,283,0,$(17) | G(2) | 3(2)
+FusionDesignSegmentType1,431,20,642.8,44,9301,0,m(1) | i(1) | ^(1)
+FusionDesignSegmentType1,364,20,1631.6,37,29253,1,
+FusionDesignSegmentType1,411,20,27.9,14,292,1,
+FusionDesignSegmentType1,423,19,474.8,30,558,71,Appearance(16) | Geometry(16) | PhysicalMaterial(16) | NamedTrackedEntitySet(1)
+FusionDesignSegmentType1,404,19,2412.2,11,44891,0,ComponentInstancesRoot(2)
+FusionDesignSegmentType1,284,19,18.0,18,18,0,
+FusionDesignSegmentType1,282,19,144.3,107,225,0,
+FusionBrowserSegmentType1,269,17,346.6,195,613,24,3(1) | Y(1)
+FusionDesignSegmentType1,352,17,832.7,25,10181,28,$(14)
+FusionDesignSegmentType1,429,17,851.8,18,939,45,EntityGenesis(1) | IntrinsicMetaTypeuint64(1)
+FusionDesignSegmentType1,406,17,182.8,109,1364,0,
+FusionDesignSegmentType1,435,15,66.5,10,446,0,
+FusionDesignSegmentType1,354,15,109.3,31,628,1,EntityGenesis(3) | IntrinsicMetaTypeuint64(3) | X(1) | Y(1)
+FusionDesignSegmentType1,355,15,131.8,31,283,0,$(6) | /(2) | =(2) | A(2)
+FusionDesignSegmentType1,335,15,66.2,10,138,2,
+FusionDesignSegmentType1,330,15,473.1,67,1512,0,
+FusionDesignSegmentType1,447,14,349.1,33,513,6,NamedTrackedEntitySet(1)
+FusionDesignSegmentType1,442,14,97.9,6,121,0,ModelingLength(6) | Modeling Length(6) | modelingLengthName(6) | ModelingMass(6)
+FusionDesignSegmentType1,317,14,251.2,6,668,7,
+FusionDesignSegmentType1,428,14,161.1,7,259,0,
+FusionDesignSegmentType1,292,13,29.0,24,35,0,
+FusionDesignSegmentType1,407,12,1630.6,29,18181,1,ComponentInstancesRoot(2) | VisualAnalyses(1)
+FusionDesignSegmentType1,372,12,35.2,30,62,0,ComponentsRoot(2) | VisualAnalyses(1)
+FusionDesignSegmentType1,408,12,179.2,21,1473,0,EntityGenesis(1) | IntrinsicMetaTypeuint64(1) | O(1)
+FusionDesignSegmentType1,437,12,49.8,7,315,1,SketchesRoot(2)
+FusionDesignSegmentType1,312,11,10.8,4,25,0,
+FusionDesignSegmentType1,353,11,15.1,11,34,0,NamedTrackedEntitySet(1)
+FusionDesignSegmentType1,368,11,94.1,12,585,1,crv_tag_id_idx(1) | IntrinsicMetaTypeuint64(1)
+FusionDesignSegmentType1,344,11,1032.3,275,7069,6,ProteinAssetManager(1)
+FusionDesignSegmentType1,469,11,187.4,129,343,0,
+FusionDesignSegmentType1,346,11,124.3,34,331,1,PCBCanvasType(2) | IntrinsicMetaTypeHString(2) | TopCanvas(1) | BottomCanvas(1)
+FusionDesignSegmentType1,410,11,197.0,86,576,0,DcBaseFeatureMetaType(1) | DcChamferFeatureMetaType(1) | DcDeleteBodyMetaType(1) | AssetSettings(1)
+FusionDesignSegmentType1,467,10,661.9,21,6093,8,
+FusionDesignSegmentType1,375,10,54.3,7,480,0,ComponentsRoot(2)
+FusionDesignSegmentType1,473,9,2025.2,435,2224,80,Sectionable(8) | IntrinsicMetaTypebool(8) | componentData(8)
+FusionDesignSegmentType1,474,9,729.0,657,739,0,N(1)
+FusionDesignSegmentType1,478,9,202.7,104,215,0,crv_tag_id_idx(9) | IntrinsicMetaTypeuint64(9)
+FusionDesignSegmentType1,363,9,144.1,65,237,1,EntityGenesis(3) | IntrinsicMetaTypeuint64(3) | DesignConfigurationRuleSerializerTrigger(1) | VisualAnalyses(1)
+FusionDesignSegmentType1,455,9,905.2,187,995,24,DesignConfigurationTableSerializerTrigger(1)
+FusionDesignSegmentType1,274,9,269.9,21,301,0,
+FusionDesignSegmentType1,409,9,114.3,109,115,0,
+FusionDesignSegmentType1,472,8,118.0,118,118,0,
+FusionDesignSegmentType1,479,8,104.0,104,104,0,
+FusionDesignSegmentType1,461,8,226.0,226,226,0,
+FusionDesignSegmentType1,413,7,144.7,101,259,0,
+FusionDesignSegmentType1,452,6,48.0,21,150,0,ComponentsRoot(2)
+FusionDesignSegmentType1,349,6,74.5,35,246,0,ComponentInstancesRoot(2)
+FusionDesignSegmentType1,444,6,138.2,10,267,0,$(1)
+FusionDesignSegmentType1,426,6,366.0,28,1021,0,",(1) | ;(1) | 4(1)"
+FusionDesignSegmentType1,315,6,281.7,10,368,0,
+FusionDesignSegmentType1,450,5,62.8,52,106,1,
+FusionDesignSegmentType1,339,5,589.8,210,1961,0,EntityGenesis(3) | IntrinsicMetaTypeuint64(3) | pt_tag(3) | SketchesRoot(2)
+FusionDesignSegmentType1,405,5,77.0,66,101,0,
+FusionDesignSegmentType1,458,4,10.0,10,10,0,
+FusionDesignSegmentType1,436,4,361.5,31,701,6,SpecifiedBodyColor(2) | WorkingModelPlaceholderRoot(1)
+FusionDesignSegmentType1,427,4,286.2,21,429,0,EntityGenesis(2) | IntrinsicMetaTypeuint64(2) | R(2) | BodiesRoot(2)
+FusionBrowserSegmentType1,285,3,69.7,25,92,0,PersistBrowserRootId(1)
+FusionDesignSegmentType1,443,3,176.0,65,262,3,VisualAnalyses(1) | $(1)
+FusionDesignSegmentType1,446,3,1679.3,7,4972,0,
+FusionACTSegmentType1,260,3,3130.7,1364,6516,16,ACTTable(3) | Appearance(3) | Geometry(3)
+FusionDesignSegmentType1,424,3,266.7,11,759,2,PCBBoardExtrude(1) | IntrinsicMetaTypebool(1) | SpecifiedColor(1)
+FusionDesignSegmentType1,350,3,24.0,21,30,0,
+FusionBrowserSegmentType1,271,2,855.0,168,1542,2,PersistBrowserRootId(1) | Ns::Comp::ConstraintsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12(1) | Ns::Comp::RigidGroupsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12(1) | Ns::Comp::RigidGroupsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12(1)
+FusionBrowserSegmentType1,274,2,58.5,25,92,0,PersistBrowserRootId(1)
+FusionBrowserSegmentType1,276,2,92.0,92,92,0,
+FusionBrowserSegmentType1,277,2,92.0,92,92,0,
+FusionBrowserSegmentType1,256,2,92.0,92,92,0,
+FusionBrowserSegmentType1,290,2,92.0,92,92,0,*(1)
+FusionBrowserSegmentType1,260,2,92.0,92,92,0,
+FusionBrowserSegmentType1,261,2,92.0,92,92,0,
+FusionBrowserSegmentType1,291,2,92.0,92,92,0,
+FusionBrowserSegmentType1,292,2,191.0,168,214,2,Ns::Comp::RelationshipsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12(1) | Ns::Comp::ConstraintsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12(1)
+FusionBrowserSegmentType1,262,2,160.0,153,167,2,JointsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12(1) | TangentRelationshipsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12(1)
+FusionBrowserSegmentType1,293,2,191.0,168,214,2,Ns::Comp::RigidGroupsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12(1) | Ns::Comp::RelationshipsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12(1)
+FusionBrowserSegmentType1,278,2,130.0,92,168,1,Ns::Comp::ConstraintsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12(1)
+FusionBrowserSegmentType1,264,2,97.5,92,103,0,
+FusionBrowserSegmentType1,265,2,89.5,87,92,0,
+FusionBrowserSegmentType1,294,2,259.0,92,426,0,
+FusionBrowserSegmentType1,279,2,92.0,92,92,0,
+FusionBrowserSegmentType1,281,2,122.5,92,153,1,JointsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12(1)
+FusionBrowserSegmentType1,287,2,89.5,87,92,0,
+FusionBrowserSegmentType1,267,2,92.0,92,92,0,
+FusionBrowserSegmentType1,268,2,92.0,92,92,0,
+FusionBrowserSegmentType1,289,2,92.0,92,92,0,
+FusionBrowserSegmentType1,275,2,92.0,92,92,0,
+FusionDesignSegmentType1,465,2,256.5,6,507,0,ProteinAssetManager(1) | Z(1)
+FusionDesignSegmentType1,468,2,18.5,7,30,0,
+FusionDesignSegmentType1,451,2,1617.5,92,3143,0,UnitSystems(1)
+FusionDesignSegmentType1,417,2,167.5,21,314,0,
+FusionDesignSegmentType1,462,2,128.5,21,236,0,
+FusionBrowserSegmentType1,272,2,97.5,92,103,0,
+FusionDesignSegmentType1,367,2,6394.0,213,12575,0,
+FusionDesignSegmentType1,425,2,30.5,30,31,0,
+FusionDesignSegmentType1,270,2,233.0,230,236,0,
+FusionACTSegmentType1,261,1,2433.0,2433,2433,2,ACTTable(1) | Appearance(1) | Geometry(1)
+FusionBrowserSegmentType1,283,1,92.0,92,92,0,
+FusionBrowserSegmentType1,284,1,167.0,167,167,1,TangentRelationshipsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12(1)
+FusionBrowserSegmentType1,266,1,92.0,92,92,0,
+FusionBrowserSegmentType1,295,1,92.0,92,92,0,
+FusionBrowserSegmentType1,288,1,87.0,87,87,0,
+FusionDesignSegmentType1,482,1,485.0,485,485,0,AssetSettings(1) | c(1)
+FusionDesignSegmentType1,480,1,429.0,429,429,0,
+FusionBrowserSegmentType1,282,1,1100.0,1100,1100,1,PersistBrowserRootId(1) | Ns::Comp::ConstraintsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12(1) | TangentRelationshipsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12(1)
+FusionBrowserSegmentType1,280,1,92.0,92,92,0,
+FusionBrowserSegmentType1,270,1,92.0,92,92,0,
+FusionBrowserSegmentType1,286,1,92.0,92,92,0,
+FusionDesignSegmentType1,470,1,302.0,302,302,1,
+FusionDesignSegmentType1,259,1,70.0,70,70,0,ComponentInstancesRoot(2)

@@ -1,0 +1,5730 @@
+[
+ {
+  "segment": "FusionACTSegmentType1",
+  "type_id": 256,
+  "instances": 277,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 374,
+  "payload_len_modal_count": 120,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   278,
+   13108
+  ],
+  "skeleton": "S I*2 B*8 I*19 S W S W S W",
+  "skeleton_share": 0.433,
+  "key_strings": [
+   "Geometry",
+   "Properties",
+   "PhysicalMaterial",
+   "StructureChange",
+   "Transform",
+   "256"
+  ]
+ },
+ {
+  "segment": "FusionACTSegmentType1",
+  "type_id": 258,
+  "instances": 58,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 558,
+  "payload_len_modal_count": 26,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   278,
+   558
+  ],
+  "skeleton": "S I*2 B*8 I*19 S W S W S W S W S W",
+  "skeleton_share": 0.448,
+  "key_strings": [
+   "Geometry",
+   "Properties",
+   "PhysicalMaterial",
+   "StructureChange",
+   "Transform",
+   "ff800dc4-7e78-4df7-aeb1-e5c11491f811"
+  ]
+ },
+ {
+  "segment": "FusionACTSegmentType1",
+  "type_id": 260,
+  "instances": 3,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 1512,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   1364,
+   6516
+  ],
+  "skeleton": "S I*2 S I B I*3 R B I*5 S I B I*3 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*2 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*4 R B I*4 R B I*4 R B I*4 S I B I*3 S I B I*3 S I B I*43 B*8 I*19 S W S W S W S W S W",
+  "skeleton_share": 0.333,
+  "key_strings": [
+   "ACTTable",
+   "Geometry",
+   "PhysicalMaterial",
+   "Properties",
+   "StructureChange",
+   "Transform"
+  ]
+ },
+ {
+  "segment": "FusionACTSegmentType1",
+  "type_id": 261,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 2433,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   2433,
+   2433
+  ],
+  "skeleton": "S I*2 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*4 S I B I*3 R B I*5 R B I*5 R B I*5 R B I*5 R B I*5 R B I*4 R B I*4 R B I*5 S I B I*2 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*5 S I B I*3 R B I*4 S I B I*42 S I S*2 R I S I S I S*2 R B I*2 B*8 I*19 S W S W S W S W S W",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "644c0da0-f424-4721-864b-f473d215620f",
+   "ACTTable",
+   "Geometry",
+   "f711b272-35e1-4fa1-8f77-d12c3440e666",
+   "PhysicalMaterial",
+   "Properties"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 256,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 260,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 261,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 262,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 153,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   153,
+   167
+  ],
+  "skeleton": "S I*2 S I*2 R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "JointsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12",
+   "TangentRelationshipsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 264,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 103,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   92,
+   103
+  ],
+  "skeleton": "S I*2 S I S I B I*2 S I S I S I R I S*3 B*2",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 265,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 87,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   87,
+   92
+  ],
+  "skeleton": "S I*3 S*2 I S R I*2 S*2 I S*3 B*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 266,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 267,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 268,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 269,
+  "instances": 17,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 465,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   195,
+   613
+  ],
+  "skeleton": "S I*5 S B I*3 S R I*2 S B I*2 S I*4 S I S I S I B I*2 S R S*3",
+  "skeleton_share": 0.412,
+  "key_strings": [
+   "E03784ED-5E19-4E14-B9F2-3B07017018CD",
+   "904F885E-D859-4755-A7EF-6EBED8732FAD",
+   "F670456D-872C-4818-95E9-DE115B264ACA"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 270,
+  "instances": 1,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 271,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 1542,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   168,
+   1542
+  ],
+  "skeleton": "S I S I*3 S I*2 S*2 I S B I*2 S I*2 R B I S I*2 S*2 I S B I*2 S I*2 R B I S I*2 S*2 I S B I*2 S I S I R B I S I*2 S*2 R B I*2 S I*2 R I S I*2 S I S I R I S I*2 S I S I R B I S I*2 S*2 R B I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R B I S I*2 S*2 I S B I*2 S I S I R B I S I*2 S*2 I S B I*2 S I S I R B I S I*2 S*2 I S B I*2 S I S I R I S I*2 S I*2 R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 B*75 I S I B*75 I S I B*74 I S I B*60 I S I B*77 I S B*2",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "PersistBrowserRootId",
+   "Ns::Comp::RigidGroupsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 272,
+  "instances": 2,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 103,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   92,
+   103
+  ],
+  "skeleton": "S I*2 S I S I B I*2 S I S I S I R I S*3 B*2",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 274,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 25,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   25,
+   92
+  ],
+  "skeleton": "S B",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "PersistBrowserRootId"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 275,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 276,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I R I*2 R I S I S I*2 S R S*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 277,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 278,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 168,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   92,
+   168
+  ],
+  "skeleton": "S I*2 S I*2 R I S I S I*2 S R S*3",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "Ns::Comp::ConstraintsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 279,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 280,
+  "instances": 1,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 281,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   92,
+   153
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "JointsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 282,
+  "instances": 1,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 1100,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   1100,
+   1100
+  ],
+  "skeleton": "S I S I*3 S I*2 S*2 I S B I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S I S I R I S I*2 S R I R I S I*2 B*75 I S I B*74 I S I B*60 I S I B*75 I S I B*77 I S B*2",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "PersistBrowserRootId"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 283,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 284,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 167,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   167,
+   167
+  ],
+  "skeleton": "S I*2 S I*2 R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "TangentRelationshipsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 285,
+  "instances": 3,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   25,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 0.667,
+  "key_strings": [
+   "PersistBrowserRootId"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 286,
+  "instances": 1,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 287,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   87,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 288,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 87,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   87,
+   87
+  ],
+  "skeleton": "S I*3 S*2 I S R I*2 S*2 I S*3 B*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 289,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 290,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 291,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 292,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 214,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   168,
+   214
+  ],
+  "skeleton": "S I*2 S I S I B I*2 S I S*2 R I S I S R I*2 S*2 I S B I B*75 I B",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "Ns::Comp::ConstraintsBrowserEntry__58f66f02-0c7b-402b-9e72-3f0c51af6fb1_1_12"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 293,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 168,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   168,
+   214
+  ],
+  "skeleton": "S I*2 S I*2 R I S I S I*2 S R S*3",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "Ns::Comp::RigidGroupsBrowserEntry__6851b27a-45a5-4a7c-9b33-5956df9184f8_1_12"
+  ]
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 294,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   92,
+   426
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionBrowserSegmentType1",
+  "type_id": 295,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   92,
+   92
+  ],
+  "skeleton": "S I*2 S I S R I S I S I*2 S R S*3",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 256,
+  "instances": 2092,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 1978,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   21,
+   11781
+  ],
+  "skeleton": "S I S I B",
+  "skeleton_share": 0.943,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 258,
+  "instances": 655,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 15,
+  "payload_len_modal_count": 468,
+  "payload_len_distinct": 10,
+  "payload_len_range": [
+   5,
+   642
+  ],
+  "skeleton": "S R B*3",
+  "skeleton_share": 0.715,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 259,
+  "instances": 1,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 70,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   70,
+   70
+  ],
+  "skeleton": "S I B*20 I R S",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "ComponentInstancesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 260,
+  "instances": 96,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 142,
+  "payload_len_modal_count": 53,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   116,
+   168
+  ],
+  "skeleton": "S I*2 S*2 R S I S*2 I S R I B I*2 S I S B",
+  "skeleton_share": 0.208,
+  "key_strings": [
+   "EntityGenesis",
+   "IntrinsicMetaTypeuint64"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 261,
+  "instances": 144,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 279,
+  "payload_len_modal_count": 139,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   279,
+   356
+  ],
+  "skeleton": "S B I S I*2 B I*18 W I*3 R B I*2 S R S I S B I*2 S I R S R B*3",
+  "skeleton_share": 0.882,
+  "key_strings": [
+   "dae1b80d-5649-470f-b6a1-08cb1ddc9b9b"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 262,
+  "instances": 291,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 15,
+  "payload_len_modal_count": 144,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   5,
+   35
+  ],
+  "skeleton": "S R B*3",
+  "skeleton_share": 0.495,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 263,
+  "instances": 1287,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 1012,
+  "payload_len_distinct": 14,
+  "payload_len_range": [
+   21,
+   2467
+  ],
+  "skeleton": "S I S I B",
+  "skeleton_share": 0.782,
+  "key_strings": [
+   "VisualAnalyses",
+   "WorkingModelPlaceholderRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 264,
+  "instances": 1577,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 63,
+  "payload_len_modal_count": 946,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   5,
+   63
+  ],
+  "skeleton": "S I S R S*2 I S*5 B*3",
+  "skeleton_share": 0.573,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 265,
+  "instances": 1317,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 15,
+  "payload_len_modal_count": 1115,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   5,
+   50
+  ],
+  "skeleton": "S R B*3",
+  "skeleton_share": 0.847,
+  "key_strings": [
+   "SketchesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 266,
+  "instances": 53,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 35,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   35,
+   779
+  ],
+  "skeleton": "S*3 R S R B*3",
+  "skeleton_share": 0.717,
+  "key_strings": [
+   "37F4D96F-FA9A-42A9-B954-B4E6A53A2515",
+   "Aluminum AlSi10Mg",
+   "PrismMaterial-306",
+   "PrismMaterial-306_physmat_aspects:Prism-028"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 267,
+  "instances": 116,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 344,
+  "payload_len_modal_count": 57,
+  "payload_len_distinct": 11,
+  "payload_len_range": [
+   30,
+   18733
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.319,
+  "key_strings": [
+   "IntrinsicMetaTypeuint64",
+   "crv_secondary_id",
+   "crv_primary_id"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 268,
+  "instances": 84,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 9,
+  "payload_len_modal_count": 36,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   9,
+   1044
+  ],
+  "skeleton": "S B I",
+  "skeleton_share": 0.429,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 270,
+  "instances": 2,
+  "projects": [
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 230,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   230,
+   236
+  ],
+  "skeleton": "S*2 R I S I S I S B I S I S I S B*2 F S I S*6 I S R B I S I S*3 I S R I S I*8 B*2",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 271,
+  "instances": 47,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 22,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   22,
+   4290
+  ],
+  "skeleton": "S I S*2 B*2",
+  "skeleton_share": 0.809,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 272,
+  "instances": 151,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 73,
+  "payload_len_modal_count": 28,
+  "payload_len_distinct": 27,
+  "payload_len_range": [
+   23,
+   11723
+  ],
+  "skeleton": "S I*5 B I S*5 B*4",
+  "skeleton_share": 0.185,
+  "key_strings": [
+   "body_recipe_data",
+   "322",
+   "VisualAnalyses",
+   "WorkingModelPlaceholderRoot",
+   "F"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 273,
+  "instances": 85,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 23,
+  "payload_len_modal_count": 53,
+  "payload_len_distinct": 13,
+  "payload_len_range": [
+   4,
+   8057
+  ],
+  "skeleton": "S*3 R B*3",
+  "skeleton_share": 0.624,
+  "key_strings": [
+   "VisualAnalyses",
+   "WorkingModelPlaceholderRoot",
+   "rootInstance"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 274,
+  "instances": 9,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 301,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   21,
+   301
+  ],
+  "skeleton": "S I B I S I S W B I*2 S I S R B I S I S R B I S B I*7 S*4 I S B I F I R B I*2 S B*2",
+  "skeleton_share": 0.778,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 275,
+  "instances": 31,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 283,
+  "payload_len_modal_count": 14,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   16,
+   295
+  ],
+  "skeleton": "S I*4 S I*2 B I*18 W I*2 S I R I S*2 I B F I R B I*2 S I S",
+  "skeleton_share": 0.419,
+  "key_strings": [
+   "736e3421-a6e6-43a0-bc41-691a628a0f14"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 276,
+  "instances": 1115,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 43,
+  "payload_len_modal_count": 373,
+  "payload_len_distinct": 28,
+  "payload_len_range": [
+   18,
+   1899
+  ],
+  "skeleton": "S*4 R B*5 I S B*2",
+  "skeleton_share": 0.329,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 277,
+  "instances": 25,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 37,
+  "payload_len_modal_count": 11,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   37,
+   70076
+  ],
+  "skeleton": "S I*2 S R*2 B",
+  "skeleton_share": 0.44,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 278,
+  "instances": 47,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 202,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   182,
+   605
+  ],
+  "skeleton": "S*2 I S*9 I S I S I S B I*2 S B I*2 S*2 R S I B*3 I R B I*2 S I S",
+  "skeleton_share": 0.17,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 279,
+  "instances": 211,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 109,
+  "payload_len_modal_count": 112,
+  "payload_len_distinct": 26,
+  "payload_len_range": [
+   109,
+   677
+  ],
+  "skeleton": "S I*2 S B I*2 S*2 R S I B*3 I R B I*2 S I S",
+  "skeleton_share": 0.517,
+  "key_strings": [
+   "Appearance",
+   "Geometry",
+   "PhysicalMaterial",
+   "Properties",
+   "StructureChange",
+   "Transform"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 281,
+  "instances": 53,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 109,
+  "payload_len_modal_count": 33,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   16,
+   208
+  ],
+  "skeleton": "S I*2 S B I*2 S*2 R S I B*3 I R B I*2 S I S",
+  "skeleton_share": 0.434,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 282,
+  "instances": 19,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 107,
+  "payload_len_modal_count": 11,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   107,
+   225
+  ],
+  "skeleton": "S R S I S B*2 F S*4 F S I*2 S I*3 R B I S I S I R S I S*2 I B F I R B I*2 S I S",
+  "skeleton_share": 0.211,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 283,
+  "instances": 206,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 267,
+  "payload_len_modal_count": 95,
+  "payload_len_distinct": 13,
+  "payload_len_range": [
+   80,
+   267
+  ],
+  "skeleton": "S I S I*2 B I*18 W I*3 R S I S*2 I B F I R B I*2 S I S",
+  "skeleton_share": 0.248,
+  "key_strings": [
+   "f60a44d6-d305-47d8-818c-e63d6195947b",
+   "3fb8b3ab-fb79-4689-86e0-2a282a1b3459",
+   "68bd8d3f-77af-425f-98b5-5cc155c91458",
+   "eb004d43-b2c7-4a9b-96de-6314dc413975",
+   "6b9e8a7e-7b80-4857-b375-ff80581ea717",
+   "2b839df1-416f-4aab-97f5-fad35fb9afea"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 284,
+  "instances": 19,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 19,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   18,
+   18
+  ],
+  "skeleton": "S I S B*2",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 285,
+  "instances": 404,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 5,
+  "payload_len_modal_count": 245,
+  "payload_len_distinct": 22,
+  "payload_len_range": [
+   5,
+   662
+  ],
+  "skeleton": "S B",
+  "skeleton_share": 0.606,
+  "key_strings": [
+   "FOOTPRINT_URN",
+   "NAME",
+   "PACKAGE3D_TYPE",
+   "PACKAGE3D_URN",
+   "STATUS",
+   "OK"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 286,
+  "instances": 170,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 62,
+  "payload_len_modal_count": 37,
+  "payload_len_distinct": 34,
+  "payload_len_range": [
+   43,
+   723
+  ],
+  "skeleton": "S*2 I R B*7 I R B*5 I S B*2",
+  "skeleton_share": 0.212,
+  "key_strings": [
+   "c7398dfc-12d3-4dc6-b535-07351eadf9af",
+   "d5c8a211-72df-4185-b853-a332274a495a",
+   "InternalPCB v1",
+   "8a065525-e0c9-4694-a4df-d9b8c284ce29",
+   "b9a7c3a1-84fb-48eb-8475-4b107d700268",
+   "Board"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 287,
+  "instances": 1219,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 1184,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   21,
+   213
+  ],
+  "skeleton": "S I S I B",
+  "skeleton_share": 0.966,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 288,
+  "instances": 125,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 109,
+  "payload_len_modal_count": 47,
+  "payload_len_distinct": 15,
+  "payload_len_range": [
+   31,
+   428
+  ],
+  "skeleton": "S I*2 S B I*2 S*2 R S B I B*2 F I R B I*2 S I S",
+  "skeleton_share": 0.2,
+  "key_strings": [
+   "IntrinsicMetaTypeuint64",
+   "crv_secondary_id",
+   "crv_primary_id"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 289,
+  "instances": 77,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 31,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   30,
+   148446
+  ],
+  "skeleton": "S*2 R S R B*3",
+  "skeleton_share": 0.494,
+  "key_strings": [
+   "$",
+   "ed123169-4b1c-43f9-bbc6-0793acc9c935",
+   "260",
+   "dae1b80d-5649-470f-b6a1-08cb1ddc9b9b",
+   "8a065525-e0c9-4694-a4df-d9b8c284ce29",
+   "rcl|334|R0805|23045|23553"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 290,
+  "instances": 135,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 12,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 24,
+  "payload_len_range": [
+   12,
+   215
+  ],
+  "skeleton": "S I",
+  "skeleton_share": 0.289,
+  "key_strings": [
+   "mm",
+   "deg",
+   "d3",
+   "d4",
+   "d10",
+   "d11"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 291,
+  "instances": 49,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 134,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   26,
+   230
+  ],
+  "skeleton": "S I R I*2 S I*24 B*2",
+  "skeleton_share": 0.49,
+  "key_strings": [
+   "DesignConfigurationRuleSerializerTrigger"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 292,
+  "instances": 13,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 30,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   24,
+   35
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.538,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 293,
+  "instances": 34,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 22,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   22,
+   3195
+  ],
+  "skeleton": "S I*2 S B*2",
+  "skeleton_share": 0.471,
+  "key_strings": [
+   "VisualAnalyses",
+   "WorkingModelPlaceholderRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 294,
+  "instances": 926,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 410,
+  "payload_len_modal_count": 636,
+  "payload_len_distinct": 33,
+  "payload_len_range": [
+   4,
+   786
+  ],
+  "skeleton": "S I*99 R B*2",
+  "skeleton_share": 0.661,
+  "key_strings": [
+   "$",
+   "94d84f1c-4e4e-4bd9-b390-496f372e64fb",
+   "highlite-rcl||0806||",
+   "DC_LOAD_AU|220454|PTV09A-X|220473|220530",
+   "rcl|334|C0805|23124|23617",
+   "rcl|334|R0805|23045|23553"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 295,
+  "instances": 148,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 4,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 36,
+  "payload_len_range": [
+   4,
+   39090
+  ],
+  "skeleton": "S",
+  "skeleton_share": 0.162,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 296,
+  "instances": 95,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 982,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 23,
+  "payload_len_range": [
+   12,
+   2658
+  ],
+  "skeleton": "S I",
+  "skeleton_share": 0.095,
+  "key_strings": [
+   "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+   "BA5EE55E-9982-449B-9D66-9F036540E140",
+   "PrismMaterial-002_physmat_aspects:Prism-028",
+   "7[",
+   "PrismOpaque",
+   "Prism-116"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 297,
+  "instances": 1137,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 1066,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   18,
+   223
+  ],
+  "skeleton": "S R S B*2",
+  "skeleton_share": 0.938,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 298,
+  "instances": 454,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 62,
+  "payload_len_modal_count": 137,
+  "payload_len_distinct": 22,
+  "payload_len_range": [
+   43,
+   613
+  ],
+  "skeleton": "S*2 I R B*7 I R B*5 I S B*2",
+  "skeleton_share": 0.289,
+  "key_strings": [
+   "}?5^",
+   "DesignConfigurationTableSerializerTrigger"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 299,
+  "instances": 35,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 118,
+  "payload_len_modal_count": 26,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   118,
+   246
+  ],
+  "skeleton": "S*2 I*3 S I*2 S*7 B*50",
+  "skeleton_share": 0.743,
+  "key_strings": [
+   "198",
+   "768",
+   "1064",
+   "1850",
+   "2163",
+   "3024"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 300,
+  "instances": 30,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 82,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   80,
+   477
+  ],
+  "skeleton": "S*2 B I*2 S*6 B I S*3 I S*2",
+  "skeleton_share": 0.533,
+  "key_strings": [
+   "Extrude",
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 301,
+  "instances": 38,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 106,
+  "payload_len_modal_count": 29,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   106,
+   10706
+  ],
+  "skeleton": "S I*19 B*2 I S I S",
+  "skeleton_share": 0.737,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 302,
+  "instances": 44,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 128,
+  "payload_len_modal_count": 28,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   30,
+   265
+  ],
+  "skeleton": "S I*2 B*11 I B*19 I S W B*4 I*2 B I*4 S B*5",
+  "skeleton_share": 0.273,
+  "key_strings": [
+   "1_197",
+   "1_1329",
+   "1_1351",
+   "1_1410",
+   "1_1676",
+   "1_1691"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 303,
+  "instances": 35,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 56,
+  "payload_len_modal_count": 6,
+  "payload_len_distinct": 17,
+  "payload_len_range": [
+   56,
+   681
+  ],
+  "skeleton": "S*2 B I S I S I S R B*3",
+  "skeleton_share": 0.171,
+  "key_strings": [
+   "Silkscreen",
+   "Pad",
+   "Text",
+   "BodySketch",
+   "TopGapSketch",
+   "TerminalSketch"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 304,
+  "instances": 165,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 190,
+  "payload_len_modal_count": 117,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   21,
+   190
+  ],
+  "skeleton": "S I*2 S B",
+  "skeleton_share": 0.291,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 305,
+  "instances": 111,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 109,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   18,
+   249
+  ],
+  "skeleton": "S R S B*2",
+  "skeleton_share": 0.982,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 306,
+  "instances": 151,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 29,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 14,
+  "payload_len_range": [
+   29,
+   6061
+  ],
+  "skeleton": "S*4 I S B",
+  "skeleton_share": 0.252,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 307,
+  "instances": 41,
+  "projects": [
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 175,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   175,
+   201
+  ],
+  "skeleton": "S I S I*40 B*3",
+  "skeleton_share": 0.756,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 308,
+  "instances": 34,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 217,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   50,
+   217
+  ],
+  "skeleton": "S B*5 I S B F B*3 I S B F R S R S*2 I S*10 I S*4 I S*10 B*2 I S B",
+  "skeleton_share": 0.471,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 309,
+  "instances": 135,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 6,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 16,
+  "payload_len_range": [
+   6,
+   1431
+  ],
+  "skeleton": "S B*2",
+  "skeleton_share": 0.289,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 310,
+  "instances": 55,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 44,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   34,
+   303
+  ],
+  "skeleton": "S B I S I R B I S B*2",
+  "skeleton_share": 0.673,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 311,
+  "instances": 132,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 410,
+  "payload_len_modal_count": 23,
+  "payload_len_distinct": 35,
+  "payload_len_range": [
+   18,
+   1044
+  ],
+  "skeleton": "S I*99 R B*2",
+  "skeleton_share": 0.174,
+  "key_strings": [
+   "$",
+   "ed123169-4b1c-43f9-bbc6-0793acc9c935",
+   "d3b7fdf2-11b1-470d-844e-7c9cd7c34571",
+   "7ad7457b-101c-4d71-836f-2c4eed88602b",
+   "rcl|334|R0805|23045|23553",
+   "rcl|334|C0805|23124|23617"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 312,
+  "instances": 11,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 10,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   4,
+   25
+  ],
+  "skeleton": "S I B*2",
+  "skeleton_share": 0.818,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 313,
+  "instances": 40,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 19,
+  "payload_len_modal_count": 21,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   6,
+   337
+  ],
+  "skeleton": "S I R B*3",
+  "skeleton_share": 0.525,
+  "key_strings": [
+   "ProteinAssetManager",
+   "ProteinAsset.b674a9a3-0ac1-4b08-abbc-a8296ac6c3de.protein"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 314,
+  "instances": 186,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 292,
+  "payload_len_modal_count": 184,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   92,
+   292
+  ],
+  "skeleton": "S I*2 B*12 I B*20 I B I B*14 I B*18 I S B F*2 S*2 F*2 S*2 F*2 S*7 B*2 I S I S I*3 S*2 F S*2 I S",
+  "skeleton_share": 0.129,
+  "key_strings": [
+   "UnitSystems"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 315,
+  "instances": 6,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 368,
+  "payload_len_modal_count": 3,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   10,
+   368
+  ],
+  "skeleton": "S I*2 S I R S*2 F I B*2 I S B I*64 S I R I S I S B",
+  "skeleton_share": 0.333,
+  "key_strings": [
+   "BA5EE55E-9982-449B-9D66-9F036540E140",
+   "PrismOpaque"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 316,
+  "instances": 120,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 283,
+  "payload_len_modal_count": 80,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   279,
+   2308
+  ],
+  "skeleton": "S I*2 B*12 I B*20 I B I B*14 I B*18 I S B F*2 S*7 I*2 S*2 B*4 F S*2 F R S*2 I*3 S*2 B F S*2 I S",
+  "skeleton_share": 0.4,
+  "key_strings": [
+   "736e3421-a6e6-43a0-bc41-691a628a0f14"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 317,
+  "instances": 14,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 668,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 12,
+  "payload_len_range": [
+   6,
+   668
+  ],
+  "skeleton": "S I*2 S B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 S I R I*2 R B I S I*2 B I*2 S I S*2 I*2 S I S B*7 I S I B*8 I S I B*8 I S I S*2 I*2 S R B*7 I S I S*3 R S",
+  "skeleton_share": 0.143,
+  "key_strings": [
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA",
+   "Constraint 16"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 318,
+  "instances": 126,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 178,
+  "payload_len_modal_count": 26,
+  "payload_len_distinct": 12,
+  "payload_len_range": [
+   80,
+   178
+  ],
+  "skeleton": "S I*2 B*11 I B*20 I*2 B I B*12 I B*19 I S*3 I S I S",
+  "skeleton_share": 0.095,
+  "key_strings": [
+   "IntrinsicMetaTypeuint64",
+   "crv_secondary_id",
+   "crv_primary_id"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 319,
+  "instances": 83,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 5,
+  "payload_len_modal_count": 48,
+  "payload_len_distinct": 10,
+  "payload_len_range": [
+   5,
+   1553
+  ],
+  "skeleton": "S B",
+  "skeleton_share": 0.578,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 320,
+  "instances": 62,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 106,
+  "payload_len_modal_count": 49,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   82,
+   345
+  ],
+  "skeleton": "S I*19 B*2 I S I S",
+  "skeleton_share": 0.79,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 321,
+  "instances": 115,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 84,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 17,
+  "payload_len_range": [
+   80,
+   121
+  ],
+  "skeleton": "S I*2 B*9 I B*14 I B*7 I*2 B I*4 S B",
+  "skeleton_share": 0.104,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 322,
+  "instances": 242,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 82,
+  "payload_len_modal_count": 184,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   68,
+   202
+  ],
+  "skeleton": "S R I*3 S*2 I*2 R S I*4 B*2",
+  "skeleton_share": 0.397,
+  "key_strings": [
+   "a"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 323,
+  "instances": 133,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 34,
+  "payload_len_modal_count": 90,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   34,
+   487
+  ],
+  "skeleton": "S I B I S I S B",
+  "skeleton_share": 0.677,
+  "key_strings": [
+   "ST2.9x1.1",
+   "2.9",
+   "Metric Forming Screw Threads",
+   "Thread"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 324,
+  "instances": 134,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 5,
+  "payload_len_modal_count": 113,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   5,
+   1120
+  ],
+  "skeleton": "S B",
+  "skeleton_share": 0.843,
+  "key_strings": [
+   "PrismMaterial-306",
+   "37F4D96F-FA9A-42A9-B954-B4E6A53A2515",
+   "PrismMaterial-306_physmat_aspects:Prism-028",
+   "cb91edf7-66b3-4b3f-a7b6-8b5fa6e9c6ef",
+   "d6e09164-06ef-493d-ac8b-e1c4b0a8d179",
+   "ce4ba638-bfa9-4028-a8fd-be6dcece3c31"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 325,
+  "instances": 162,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 124,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   16,
+   151
+  ],
+  "skeleton": "S*2 R B*2",
+  "skeleton_share": 0.765,
+  "key_strings": [
+   "NamedTrackedEntitySet"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 326,
+  "instances": 95,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 150,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   14,
+   434
+  ],
+  "skeleton": "S I*2 B*11 I B*18 I S*7 B*3 I*3 S R S*2 I*2 S B I S B",
+  "skeleton_share": 0.4,
+  "key_strings": [
+   "RemoveBody-Organic1",
+   "RemoveBody-Organic2",
+   "RemoveBody-Organic3",
+   "RemoveBody-Organic4",
+   "RemoveBody-Organic5",
+   "RemoveBody-Organic6"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 327,
+  "instances": 242,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 66,
+  "payload_len_modal_count": 200,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   66,
+   313
+  ],
+  "skeleton": "S R I*3 S*2 I*2 R S*3 B*2",
+  "skeleton_share": 0.43,
+  "key_strings": [
+   "arrangementsContainer"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 328,
+  "instances": 345,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 540,
+  "payload_len_modal_count": 18,
+  "payload_len_distinct": 85,
+  "payload_len_range": [
+   73,
+   2933
+  ],
+  "skeleton": "S I*6 S I B I*3 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*2 S I B I*3 S I S B I B*22 I S I*46 B*4",
+  "skeleton_share": 0.035,
+  "key_strings": [
+   "b",
+   "A",
+   ">",
+   "327",
+   "346",
+   "1"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 329,
+  "instances": 93,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 394,
+  "payload_len_modal_count": 14,
+  "payload_len_distinct": 25,
+  "payload_len_range": [
+   128,
+   574
+  ],
+  "skeleton": "S I*2 S I R I F*2 S*2 F*2 S*2 F*2 S*2 F S*4 B F*3 S*2 B F S I S*7 I S*3 R*2 I S I*4 W F*2 S*2 I S*3 I*2 R B I*2 S I S B",
+  "skeleton_share": 0.086,
+  "key_strings": [
+   "adsk_nomdia",
+   "adsk_headdia",
+   "adsk_phildia * 1.2",
+   "adsk_nomdia_1",
+   "adsk_headdia_1",
+   "adsk_phildia_1 * 1.2"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 330,
+  "instances": 15,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 210,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 12,
+  "payload_len_range": [
+   67,
+   1512
+  ],
+  "skeleton": "S R I*2 S*3 I*2 S R B I S I S R B I S I S R B I S I S R B I S I S R S I S B*2",
+  "skeleton_share": 0.133,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 331,
+  "instances": 225,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 44,
+  "payload_len_modal_count": 136,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   44,
+   314
+  ],
+  "skeleton": "S R S*4 I*2 S",
+  "skeleton_share": 0.604,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 332,
+  "instances": 79,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   21,
+   375
+  ],
+  "skeleton": "S I S*2 B",
+  "skeleton_share": 0.481,
+  "key_strings": [
+   "10 deg"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 333,
+  "instances": 390,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 43,
+  "payload_len_modal_count": 213,
+  "payload_len_distinct": 10,
+  "payload_len_range": [
+   43,
+   1259
+  ],
+  "skeleton": "S*4 R B*5 I S B*2",
+  "skeleton_share": 0.49,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 334,
+  "instances": 63,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 26,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   26,
+   26276
+  ],
+  "skeleton": "S*2 B I S*2 B",
+  "skeleton_share": 0.603,
+  "key_strings": [
+   "dae1b80d-5649-470f-b6a1-08cb1ddc9b9b"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 335,
+  "instances": 15,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 138,
+  "payload_len_modal_count": 4,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   10,
+   138
+  ],
+  "skeleton": "S*2 B*2",
+  "skeleton_share": 0.267,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 336,
+  "instances": 42,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 37,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   28,
+   970
+  ],
+  "skeleton": "S I*2 S R*2 B",
+  "skeleton_share": 0.571,
+  "key_strings": [
+   "BodiesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 337,
+  "instances": 145,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 98,
+  "payload_len_distinct": 12,
+  "payload_len_range": [
+   18,
+   379
+  ],
+  "skeleton": "S*2 R B*2",
+  "skeleton_share": 0.676,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 338,
+  "instances": 43,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 22,
+  "payload_len_modal_count": 26,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   22,
+   85
+  ],
+  "skeleton": "S*2 B I S B",
+  "skeleton_share": 0.605,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 339,
+  "instances": 5,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 210,
+  "payload_len_modal_count": 3,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   210,
+   1961
+  ],
+  "skeleton": "S I*121 S I*31 S I*114 S I S B",
+  "skeleton_share": 0.2,
+  "key_strings": [
+   "pt_tag",
+   "IntrinsicMetaTypeuint64",
+   "SketchesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 340,
+  "instances": 74,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 147,
+  "payload_len_modal_count": 19,
+  "payload_len_distinct": 13,
+  "payload_len_range": [
+   83,
+   1072
+  ],
+  "skeleton": "S I*2 S I*2 B*18 I S*4 R B I S I S R B I S I S R B*3",
+  "skeleton_share": 0.257,
+  "key_strings": [
+   "DcPlaceComponentInstanceMetaType",
+   "DcCreateComponentMetaType",
+   "DcPCBHoleMetaType",
+   "DcPCBNPTHMetaType",
+   "DcPlacePCBInstanceMetaType",
+   "DcJointAsBuiltFeatureMetaType"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 341,
+  "instances": 64,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 10,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 11,
+  "payload_len_range": [
+   10,
+   692
+  ],
+  "skeleton": "S I B*2",
+  "skeleton_share": 0.609,
+  "key_strings": [
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA",
+   "Face",
+   "Plane"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 342,
+  "instances": 197,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 44,
+  "payload_len_modal_count": 72,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   6,
+   581
+  ],
+  "skeleton": "S I*2 S I S I S",
+  "skeleton_share": 0.345,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 343,
+  "instances": 92,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 25,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   22,
+   300
+  ],
+  "skeleton": "S*3 I S B",
+  "skeleton_share": 0.413,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 344,
+  "instances": 11,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 527,
+  "payload_len_modal_count": 4,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   275,
+   7069
+  ],
+  "skeleton": "S I*2 S*2 I R B I*2 B*9 I S R S*6 I*2 S I S*8 I S*8 I S*8 I R I S*3 R S*2 B*3 F S*3 I S*2 I S*4 B*4 F S*7 I R I S B*6 I S I S*3 R S",
+  "skeleton_share": 0.364,
+  "key_strings": [
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA",
+   "Combine",
+   "00000000-0000-0000-0000-000000000000",
+   "ProteinAssetManager",
+   "3359802B-1ECD-41C6-8144-8B57AD5BB5AC",
+   "3D55C7D2-DADB-441A-9602-817E250D6832_Post2015_Post2015_Post2015_Post2015_Post2015_Post2015"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 345,
+  "instances": 262,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 210,
+  "payload_len_modal_count": 260,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   106,
+   218
+  ],
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S R S*2 B*3 F*2 S*4 I S*2 B F I*2 S*2 R B*3",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "pt_tag",
+   "IntrinsicMetaTypeuint64",
+   "Slide7"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 346,
+  "instances": 11,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 85,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   34,
+   331
+  ],
+  "skeleton": "S I S I*2 S I F I R B I*2 S I S",
+  "skeleton_share": 0.727,
+  "key_strings": [
+   "Silkscreen Top",
+   "Silkscreen Bottom"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 347,
+  "instances": 347,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 9,
+  "payload_len_modal_count": 199,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   9,
+   257
+  ],
+  "skeleton": "S B I",
+  "skeleton_share": 0.573,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 348,
+  "instances": 51,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 36,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   18,
+   4490
+  ],
+  "skeleton": "S I S B*2",
+  "skeleton_share": 0.706,
+  "key_strings": [
+   "DcCircularPatternMetaType",
+   "DcDraftFeatureMetaType",
+   "DcExtrudeFeatureMetaType",
+   "DcFilletEdgeFeatureMetaType",
+   "DcJointOriginFeatureMetaType",
+   "DcRevolveFeatureMetaType"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 349,
+  "instances": 6,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 43,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   35,
+   246
+  ],
+  "skeleton": "S B I*4 R I S B*2",
+  "skeleton_share": 0.333,
+  "key_strings": [
+   "ComponentInstancesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 350,
+  "instances": 3,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   21,
+   30
+  ],
+  "skeleton": "S I*2 S B",
+  "skeleton_share": 0.667,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 351,
+  "instances": 40,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 104,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   104,
+   209
+  ],
+  "skeleton": "S*2 I R B I S I S R B I S I S R S B I S B",
+  "skeleton_share": 0.875,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 352,
+  "instances": 17,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 279,
+  "payload_len_modal_count": 14,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   25,
+   10181
+  ],
+  "skeleton": "S B I S I*2 B I*18 W I*3 R B I*2 S R S I B*3 I R B I*2 S I S",
+  "skeleton_share": 0.471,
+  "key_strings": [
+   "8a065525-e0c9-4694-a4df-d9b8c284ce29"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 353,
+  "instances": 11,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 11,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   11,
+   34
+  ],
+  "skeleton": "S I B*3",
+  "skeleton_share": 0.818,
+  "key_strings": [
+   "NamedTrackedEntitySet"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 354,
+  "instances": 15,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 31,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   31,
+   628
+  ],
+  "skeleton": "S*5 R B*3",
+  "skeleton_share": 0.6,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 355,
+  "instances": 15,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 31,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   31,
+   283
+  ],
+  "skeleton": "S*2 R S R B*3",
+  "skeleton_share": 0.6,
+  "key_strings": [
+   "8a065525-e0c9-4694-a4df-d9b8c284ce29",
+   "07b7150a-4623-4f97-896f-99e49e7df35c",
+   "33e478a4-47e7-472c-8bea-97612300e1ad"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 356,
+  "instances": 33,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 80,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 14,
+  "payload_len_range": [
+   80,
+   2111
+  ],
+  "skeleton": "S*7 B*3 F*6 B",
+  "skeleton_share": 0.242,
+  "key_strings": [
+   "4",
+   "6",
+   "-9",
+   "5",
+   "3",
+   "1"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 357,
+  "instances": 32,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 59,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   10,
+   79
+  ],
+  "skeleton": "S B*2 F*3 S*2 F S*2 B I",
+  "skeleton_share": 0.094,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 358,
+  "instances": 48,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 30,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   30,
+   200
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.771,
+  "key_strings": [
+   "mm",
+   "deg",
+   "BodiesRoot",
+   "d1",
+   "d2",
+   "d6"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 359,
+  "instances": 40,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 28,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   28,
+   140
+  ],
+  "skeleton": "S*4 I S",
+  "skeleton_share": 0.925,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 360,
+  "instances": 45,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 31,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   10,
+   102
+  ],
+  "skeleton": "S*2 R S R B*3",
+  "skeleton_share": 0.867,
+  "key_strings": [
+   "WorkingModelPlaceholderRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 361,
+  "instances": 42,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 30,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   6,
+   59
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.881,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 362,
+  "instances": 47,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 6,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   6,
+   117
+  ],
+  "skeleton": "S B*2",
+  "skeleton_share": 0.83,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 363,
+  "instances": 9,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 237,
+  "payload_len_modal_count": 3,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   65,
+   237
+  ],
+  "skeleton": "S I S I*2 S I F I R B I*2 S I S",
+  "skeleton_share": 0.333,
+  "key_strings": [
+   "DesignConfigurationRuleSerializerTrigger",
+   "VisualAnalyses"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 364,
+  "instances": 20,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 257,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   37,
+   29253
+  ],
+  "skeleton": "S*13 R S*6 I S*8 I S F S*5 I S*8 B*4 F*6 B",
+  "skeleton_share": 0.4,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 365,
+  "instances": 41,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 181,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   85,
+   5826
+  ],
+  "skeleton": "S*4 I S I S*7 R S*2 I S I S R S*2 R I B I*2 R I S*2 F S*2 I S",
+  "skeleton_share": 0.195,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 366,
+  "instances": 244,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 627,
+  "payload_len_modal_count": 97,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   11,
+   999
+  ],
+  "skeleton": "S I*2 B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 B*8 I S I*2 S I B*2 F*2 B*8 F*9 S*7 I R B I B*9 I S I B*8 I S I B*8 I S I S*2 R B*3",
+  "skeleton_share": 0.328,
+  "key_strings": [
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA",
+   "E03784ED-5E19-4E14-B9F2-3B07017018CD"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 367,
+  "instances": 2,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 213,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   213,
+   12575
+  ],
+  "skeleton": "S R I R I S I S I S*2 R I S I S I*2 S*2 I R B I*2 S I*2 S*2 I R B I*2 S I*2 S*2 I R B*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 368,
+  "instances": 11,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 12,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   12,
+   585
+  ],
+  "skeleton": "S*2 B*4",
+  "skeleton_share": 0.818,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 369,
+  "instances": 32,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 34,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   21,
+   5293
+  ],
+  "skeleton": "S I*6 B I*5 B I*5 B I*4 B*17 I*2 R I*8 B I*5 B I*5 B I*4 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*14 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*16 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R I*2 B*16 I*2 R I*2 B*16 I*2 R I*2 B*15 I*2 R S I B*20 I B I B*4 I S I*7 S I*7 B*8 I S I*7 S I*7 B*8 I S I*8 S I*5 S I*7 S I*7 B*8 I*10 S I*12 S B*8 I*9 S I*5 S B*8 I*9 S I*5 S B*8 I*9 S I*5 S B*8 I*9 S I*6 S I*5 S I B*8 I S I*8 S I*5 S I*7 S I*7 B*8 I*10 S I*13 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*8 I S I*7 S I*5 S I B*4",
+  "skeleton_share": 0.25,
+  "key_strings": [
+   "body_recipe_data"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 370,
+  "instances": 231,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 219,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   10,
+   506
+  ],
+  "skeleton": "S R S B*2",
+  "skeleton_share": 0.948,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 371,
+  "instances": 309,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 54,
+  "payload_len_modal_count": 57,
+  "payload_len_distinct": 30,
+  "payload_len_range": [
+   10,
+   1614
+  ],
+  "skeleton": "S*2 I*2 S*3 I S*3 I S B*2",
+  "skeleton_share": 0.087,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 372,
+  "instances": 12,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 30,
+  "payload_len_modal_count": 10,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   30,
+   62
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.583,
+  "key_strings": [
+   "ComponentsRoot",
+   "VisualAnalyses"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 373,
+  "instances": 51,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 31,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   6,
+   8274
+  ],
+  "skeleton": "S I S*3 I B*3",
+  "skeleton_share": 0.725,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 374,
+  "instances": 56,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 29,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   6,
+   1271
+  ],
+  "skeleton": "S I*2 S*3 B",
+  "skeleton_share": 0.661,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 375,
+  "instances": 10,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 7,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   7,
+   480
+  ],
+  "skeleton": "S B*3",
+  "skeleton_share": 0.9,
+  "key_strings": [
+   "ComponentsRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 376,
+  "instances": 72,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 43,
+  "payload_len_modal_count": 62,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   30,
+   150
+  ],
+  "skeleton": "S I S I R S R B*3",
+  "skeleton_share": 0.861,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 377,
+  "instances": 138,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 9,
+  "payload_len_modal_count": 90,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   9,
+   2689
+  ],
+  "skeleton": "S B I",
+  "skeleton_share": 0.652,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 378,
+  "instances": 134,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 22,
+  "payload_len_modal_count": 104,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   19,
+   372
+  ],
+  "skeleton": "S B I*2 S B",
+  "skeleton_share": 0.776,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000",
+   "Revolve",
+   "DesignConfigurationTableSerializerTrigger"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 379,
+  "instances": 49,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 12,
+  "payload_len_modal_count": 40,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   12,
+   312
+  ],
+  "skeleton": "S*2 B*4",
+  "skeleton_share": 0.816,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000",
+   "ComponentsRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 380,
+  "instances": 41,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 30,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   12,
+   160
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.902,
+  "key_strings": [
+   "1_6550"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 381,
+  "instances": 58,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 30,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   10,
+   1706
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.638,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 382,
+  "instances": 80,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 91,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   6,
+   91
+  ],
+  "skeleton": "S*2 B*2",
+  "skeleton_share": 0.487,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 383,
+  "instances": 40,
+  "projects": [
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 46,
+  "payload_len_modal_count": 38,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   46,
+   956
+  ],
+  "skeleton": "S*3 B I S*3 I S B",
+  "skeleton_share": 0.925,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 384,
+  "instances": 57,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 31,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 11,
+  "payload_len_range": [
+   6,
+   3061
+  ],
+  "skeleton": "S*5 R B*3",
+  "skeleton_share": 0.684,
+  "key_strings": [
+   "11",
+   "10",
+   "5",
+   "6",
+   "7",
+   "8"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 385,
+  "instances": 416,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 144,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 45,
+  "payload_len_range": [
+   56,
+   336
+  ],
+  "skeleton": "S I S I R B I*5 S*2 I B I*6 S W*2 S*2 I S*2",
+  "skeleton_share": 0.077,
+  "key_strings": [
+   "mm",
+   "deg",
+   "d1",
+   "d4",
+   "d5",
+   "d6"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 386,
+  "instances": 21,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 283,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   119,
+   283
+  ],
+  "skeleton": "S I*4 S I*2 B I*18 W I*2 S I R I S*2 I B F I R B I*2 S I S",
+  "skeleton_share": 0.762,
+  "key_strings": [
+   "f60a44d6-d305-47d8-818c-e63d6195947b",
+   "3fb8b3ab-fb79-4689-86e0-2a282a1b3459",
+   "68bd8d3f-77af-425f-98b5-5cc155c91458",
+   "eb004d43-b2c7-4a9b-96de-6314dc413975",
+   "6b9e8a7e-7b80-4857-b375-ff80581ea717",
+   "2b839df1-416f-4aab-97f5-fad35fb9afea"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 387,
+  "instances": 110,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 328,
+  "payload_len_modal_count": 67,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   30,
+   394
+  ],
+  "skeleton": "S B I S I*2 B I*18 W I*3 R B I*2 B*9 I S I B*7 I F I R B I*2 S I S",
+  "skeleton_share": 0.218,
+  "key_strings": [
+   "D26351F0-5940-4D23-AA20-2C35475A6D9E",
+   "6e779f36-5f54-4aab-a37d-953305a95c7f",
+   "2233490f-3edb-42ea-8818-38fb4aafd06d",
+   "c8893c17-47d3-489a-93b8-138fcbd5c1f8",
+   "d4160f8c-6b74-43de-9afe-8ee86f42b97b",
+   "DC_LOAD_AU|220454|PTV09A-X|220473|220530"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 388,
+  "instances": 24,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 11,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   11,
+   385
+  ],
+  "skeleton": "S I B*3",
+  "skeleton_share": 0.375,
+  "key_strings": [
+   "txt_tag",
+   "IntrinsicMetaTypeuint64",
+   "Arial"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 389,
+  "instances": 28,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 9,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   21,
+   434
+  ],
+  "skeleton": "S I S*2 B",
+  "skeleton_share": 0.321,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 390,
+  "instances": 576,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 86,
+  "payload_len_modal_count": 408,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   6,
+   245
+  ],
+  "skeleton": "S I*2 S I R S*2 R I B I*2 S I S B",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 391,
+  "instances": 136,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 81,
+  "payload_len_modal_count": 101,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   9,
+   168
+  ],
+  "skeleton": "S I R S*6 I S B I S I S*3",
+  "skeleton_share": 0.287,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 392,
+  "instances": 24,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 335,
+  "payload_len_modal_count": 12,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   138,
+   355
+  ],
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S*5 F I*2 S*6 I*2 S*2 I*2 S F R S*2 I*3 S*2 B F S*2 I S",
+  "skeleton_share": 0.167,
+  "key_strings": [
+   "IntrinsicMetaTypeuint64",
+   "crv_primary_id",
+   "crv_secondary_id"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 393,
+  "instances": 45,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 244,
+  "payload_len_modal_count": 14,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   6,
+   361
+  ],
+  "skeleton": "S I*4 B*9 I S I B*9 I S I B*9 I S*2 I S I S I S*2 B",
+  "skeleton_share": 0.133,
+  "key_strings": [
+   "239CEEDA-7044-4EFB-9014-D8C643BC0E9B",
+   "Loft"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 394,
+  "instances": 376,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 654,
+  "payload_len_modal_count": 111,
+  "payload_len_distinct": 32,
+  "payload_len_range": [
+   12,
+   834
+  ],
+  "skeleton": "S*3 I*2 S I B*8 I S I B*8 I S I B*8 I S I B*8 I S I B*8 I S I B*8 I S I S*2 I*3 S R B*10 F*10 S*7 B*2 I R S I B I B*7 F*10 S*7 B*2 I R S F B*8 F*10 S*7 B*4",
+  "skeleton_share": 0.074,
+  "key_strings": [
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA",
+   "%"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 395,
+  "instances": 248,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 22,
+  "payload_len_modal_count": 224,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   11,
+   345
+  ],
+  "skeleton": "S I*2 S B*2",
+  "skeleton_share": 0.895,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 396,
+  "instances": 65,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 11,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   5,
+   354
+  ],
+  "skeleton": "S I B*3",
+  "skeleton_share": 0.6,
+  "key_strings": [
+   "rootInstance"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 397,
+  "instances": 95,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 22,
+  "payload_len_modal_count": 40,
+  "payload_len_distinct": 10,
+  "payload_len_range": [
+   18,
+   162
+  ],
+  "skeleton": "S I*2 S B*2",
+  "skeleton_share": 0.421,
+  "key_strings": [
+   "cb04586f-ec09-4a3d-a395-fba8d2c7e2cb",
+   "8e8e0488-b805-443a-be8b-d28819ea6e82",
+   "e440c7f0-c80b-443c-99d1-1b6200bb0228",
+   "1a4624f0-ab8a-4585-a0b9-28a748d518b6"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 398,
+  "instances": 60,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 25,
+  "payload_len_modal_count": 47,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   25,
+   2068
+  ],
+  "skeleton": "S*3 I S B",
+  "skeleton_share": 0.783,
+  "key_strings": [
+   "581344dd-9664-4298-9229-43b4a566b414"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 399,
+  "instances": 27,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 392,
+  "payload_len_modal_count": 7,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   31,
+   394
+  ],
+  "skeleton": "S I*2 S*2 I S*11 I*2 S*3 B F S*2 F S*6 F*2 S*2 B F B F S I S*7 I S*7 I S I*4 W F*2 S*2 R*2 B I*2 S B*2",
+  "skeleton_share": 0.296,
+  "key_strings": [
+   "adsk_phildia * 0.78",
+   "adsk_phildia * 0.985",
+   "adsk_phildia",
+   "adsk_phildia_1 * 0.78",
+   "adsk_phildia_1 * 0.985",
+   "adsk_phildia_1"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 400,
+  "instances": 101,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 335,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   134,
+   759
+  ],
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S*5 F*2 S*7 I*2 S*2 B*4 F S*2 F R S*2 B I*3 S*2 F S*2 I S",
+  "skeleton_share": 0.099,
+  "key_strings": [
+   "IntrinsicMetaTypeuint64",
+   "crv_primary_id",
+   "crv_secondary_id",
+   "DcChamferFeatureMetaType",
+   "DcCombineFeatureMetaType",
+   "DcDeleteBodyMetaType"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 401,
+  "instances": 155,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 175,
+  "payload_len_modal_count": 127,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   21,
+   407
+  ],
+  "skeleton": "S I*41 B*3",
+  "skeleton_share": 0.819,
+  "key_strings": [
+   "Pressed Steel Basket",
+   "Part Number",
+   "SM-P-A01-00040"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 402,
+  "instances": 59,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 22,
+  "payload_len_modal_count": 40,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   6,
+   629
+  ],
+  "skeleton": "S I*2 S B*2",
+  "skeleton_share": 0.407,
+  "key_strings": [
+   "dae1b80d-5649-470f-b6a1-08cb1ddc9b9b",
+   "6d618fc2-8fd8-4ece-92e0-7621ff9d0121",
+   "Basket - Part v4",
+   "WorkingModelPlaceholderRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 403,
+  "instances": 504,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 158,
+  "payload_len_modal_count": 496,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   59,
+   162
+  ],
+  "skeleton": "S I*2 B*4 I B*20 I B I S*2 I B F*2 S*4 I S*2 B F I*2 S*2 R B*3",
+  "skeleton_share": 0.427,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 404,
+  "instances": 19,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 11,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   11,
+   44891
+  ],
+  "skeleton": "S I B*3",
+  "skeleton_share": 0.421,
+  "key_strings": [
+   "ComponentInstancesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 405,
+  "instances": 5,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 66,
+  "payload_len_modal_count": 3,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   66,
+   101
+  ],
+  "skeleton": "S R I*2 R S*2 I*2 R S*3 B*2",
+  "skeleton_share": 0.4,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 406,
+  "instances": 17,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 109,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   109,
+   1364
+  ],
+  "skeleton": "S I*2 S B*2 F I R B I S I B F I R B I*2 S I S",
+  "skeleton_share": 0.765,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 407,
+  "instances": 12,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 29,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   29,
+   18181
+  ],
+  "skeleton": "S I*2 S*3 B",
+  "skeleton_share": 0.667,
+  "key_strings": [
+   "ComponentInstancesRoot",
+   "VisualAnalyses"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 408,
+  "instances": 12,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   21,
+   1473
+  ],
+  "skeleton": "S I S*2 B",
+  "skeleton_share": 0.667,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 409,
+  "instances": 9,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 115,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   109,
+   115
+  ],
+  "skeleton": "S I*2 S I*2 S I R B I S I B F I R B I*2 S I S",
+  "skeleton_share": 0.889,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 410,
+  "instances": 11,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 86,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   86,
+   576
+  ],
+  "skeleton": "S I*2 S*2 I*2 S R I S B I S I S B",
+  "skeleton_share": 0.727,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000",
+   "Chamfer",
+   "DcBaseFeatureMetaType",
+   "DcChamferFeatureMetaType",
+   "DcDeleteBodyMetaType",
+   "DcExtrudeFeatureMetaType"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 411,
+  "instances": 20,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 14,
+  "payload_len_modal_count": 19,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   14,
+   292
+  ],
+  "skeleton": "S I B*2",
+  "skeleton_share": 0.95,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 412,
+  "instances": 57,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 104,
+  "payload_len_modal_count": 29,
+  "payload_len_distinct": 12,
+  "payload_len_range": [
+   92,
+   727
+  ],
+  "skeleton": "S I*2 B*12 I B*19 I S*3 I S*3 I S B",
+  "skeleton_share": 0.509,
+  "key_strings": [
+   "E03784ED-5E19-4E14-B9F2-3B07017018CD",
+   "d68d32af-1984-4b64-b558-00d72f0b8e2a",
+   "rootInstance",
+   "5885b61f-e7db-4de9-8bf5-381729e01d14",
+   "94fbb62a-ae63-49ac-a40d-7937996cd090",
+   "f4ac021a-efaa-468e-8a00-9388e295acd0"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 413,
+  "instances": 7,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 138,
+  "payload_len_modal_count": 4,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   101,
+   259
+  ],
+  "skeleton": "S I*2 S I R I*2 F*2 S I R I S I S B",
+  "skeleton_share": 0.286,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 414,
+  "instances": 56,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 71,
+  "payload_len_modal_count": 22,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   68,
+   781
+  ],
+  "skeleton": "S*3 I S*6 I R S R B*3",
+  "skeleton_share": 0.393,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 415,
+  "instances": 112,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 80,
+  "payload_len_modal_count": 83,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   80,
+   2110
+  ],
+  "skeleton": "S*7 B*3 F*6 B",
+  "skeleton_share": 0.429,
+  "key_strings": [
+   "RemoveBody-Body1",
+   "RemoveBody-Body2"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 416,
+  "instances": 498,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 33,
+  "payload_len_modal_count": 344,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   22,
+   438
+  ],
+  "skeleton": "S I*2 S I S B",
+  "skeleton_share": 0.685,
+  "key_strings": [
+   "93 deg",
+   "EntityGenesis",
+   "IntrinsicMetaTypeuint64"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 417,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   21,
+   314
+  ],
+  "skeleton": "S*2 R S B",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 418,
+  "instances": 151,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 118,
+  "payload_len_modal_count": 83,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   18,
+   246
+  ],
+  "skeleton": "S*2 I*3 S I*2 S*7 B F*6 B",
+  "skeleton_share": 0.318,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 419,
+  "instances": 52,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 55,
+  "payload_len_modal_count": 39,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   18,
+   5563
+  ],
+  "skeleton": "S*5 B*2 I S*3 I S B",
+  "skeleton_share": 0.712,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 420,
+  "instances": 57,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 30,
+  "payload_len_modal_count": 12,
+  "payload_len_distinct": 10,
+  "payload_len_range": [
+   10,
+   205
+  ],
+  "skeleton": "S I B*2",
+  "skeleton_share": 0.158,
+  "key_strings": [
+   "mm",
+   "deg",
+   "d1",
+   "d2",
+   "d4",
+   "d5"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 421,
+  "instances": 53,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 314,
+  "payload_len_modal_count": 25,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   6,
+   538
+  ],
+  "skeleton": "S*11 I S*10 I S*4 I S*10 I S*7 I B I*2 S B I*2 S*2 R S I B*3 I R B I*2 S I S",
+  "skeleton_share": 0.189,
+  "key_strings": [
+   "AssetSettings"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 422,
+  "instances": 285,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 44,
+  "payload_len_modal_count": 128,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   22,
+   495
+  ],
+  "skeleton": "S I*2 S I S I S",
+  "skeleton_share": 0.435,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 423,
+  "instances": 19,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 558,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   30,
+   558
+  ],
+  "skeleton": "S I*2 B*8 I*19 S W S W S W S W S W",
+  "skeleton_share": 0.842,
+  "key_strings": [
+   "Geometry",
+   "PhysicalMaterial",
+   "Properties",
+   "StructureChange",
+   "Transform",
+   "a181fc5b-fc5a-4f8c-b976-9da32f9b3017"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 424,
+  "instances": 3,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 11,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   11,
+   759
+  ],
+  "skeleton": "S I B*3",
+  "skeleton_share": 0.333,
+  "key_strings": [
+   "PrismOpaque",
+   "00b0aaa2-d13d-42b2-8323-27414758f01c",
+   "Extrude"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 425,
+  "instances": 2,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 31,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   30,
+   31
+  ],
+  "skeleton": "S*2 R S R B*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 426,
+  "instances": 6,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 372,
+  "payload_len_modal_count": 3,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   28,
+   1021
+  ],
+  "skeleton": "S I S I B I*27 R B I S*5 I B I*18 B I*2 S I S I W I S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "PCBHole"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 427,
+  "instances": 4,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 429,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   21,
+   429
+  ],
+  "skeleton": "S I R S I R B I B I*2 B*11 I B*20 I S B*7 F S*7 B*4 F*2 S*2 F S*2 F B*8 F S*2 F*2 S*2 B F B F S I B*6 F S*3 I S*6 I S W*2 F*2 S*2 R*2 B I*2 S B*2",
+  "skeleton_share": 0.25,
+  "key_strings": [
+   "R",
+   "560.655 mm",
+   "553.056 mm",
+   "BodiesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 428,
+  "instances": 14,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 259,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   7,
+   259
+  ],
+  "skeleton": "S I*2 B*2 I S I S I B I*18 B I*2 S I S R B*3 I*6 S*4 I S B I F I R B I*2 S B*2",
+  "skeleton_share": 0.571,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 429,
+  "instances": 17,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 939,
+  "payload_len_modal_count": 12,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   18,
+   939
+  ],
+  "skeleton": "S I*6 S*4 I S*7 I S*11 I*20 S*3 I*2 B*3 I*2 S I S I S I S I*2 S*2 W R B I*49 R S R S*5 I S B I*33 W S W S I R S",
+  "skeleton_share": 0.706,
+  "key_strings": [
+   "C1EEA57C-3F56-45FC-B8CB-A9EC46A9994C",
+   "PrismMaterial-018_physmat_aspects:Prism-256",
+   "c6759fb1-6bf1-440d-bb34-5c4fc6d155bd",
+   "0507394b-8575-4714-ad2d-2f6f0dab5bcc",
+   "695f3016-bfbf-4f08-9ef3-19172f2a661d",
+   "7657b0f5-40f2-4879-a5eb-e84e2d6e4c17"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 430,
+  "instances": 72,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 107,
+  "payload_len_modal_count": 34,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   107,
+   620
+  ],
+  "skeleton": "S I*2 S*2 R S I S I*2 S I S*2 I*2 S*3 W B I*2 S I*2 B I*7 S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "skeleton_share": 0.236,
+  "key_strings": [
+   "581344dd-9664-4298-9229-43b4a566b414"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 431,
+  "instances": 20,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93"
+  ],
+  "payload_len_modal": 91,
+  "payload_len_modal_count": 10,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   44,
+   9301
+  ],
+  "skeleton": "S*3 I*39 S B",
+  "skeleton_share": 0.4,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 432,
+  "instances": 88,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 344,
+  "payload_len_modal_count": 85,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   147,
+   640
+  ],
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S*5 F*2 S*4 F S*5 I S*6 B*2 I S I S*3 I*2 S*2 F S*2 I S",
+  "skeleton_share": 0.182,
+  "key_strings": [
+   "IntrinsicMetaTypeuint64",
+   "crv_secondary_id",
+   "crv_primary_id"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 433,
+  "instances": 66,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 355,
+  "payload_len_modal_count": 48,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   37,
+   355
+  ],
+  "skeleton": "S I S I R S R B*3",
+  "skeleton_share": 0.242,
+  "key_strings": [
+   "IntrinsicMetaTypeuint64",
+   "crv_primary_id",
+   "crv_secondary_id"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 434,
+  "instances": 29,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 147,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   92,
+   498
+  ],
+  "skeleton": "S*3 R S*10 R S*4 I S*11 I R B*3",
+  "skeleton_share": 0.552,
+  "key_strings": [
+   "UnitSystems"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 435,
+  "instances": 15,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 26,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   10,
+   446
+  ],
+  "skeleton": "S*3 B I S B",
+  "skeleton_share": 0.467,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 436,
+  "instances": 4,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 33,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   31,
+   701
+  ],
+  "skeleton": "S B*2",
+  "skeleton_share": 0.25,
+  "key_strings": [
+   "PrismOpaque",
+   "WorkingModelPlaceholderRoot",
+   "17_top_copper",
+   "16_smd_copper",
+   "00b0aaa2-d13d-42b2-8323-27414758f01c"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 437,
+  "instances": 12,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_Generative Bottom Shaft Clamp.af698dcd-f82d-4ecd-8630-f994cbb20f93",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 10,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 5,
+  "payload_len_range": [
+   7,
+   315
+  ],
+  "skeleton": "S*2 B*2",
+  "skeleton_share": 0.667,
+  "key_strings": [
+   "SketchesRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 438,
+  "instances": 45,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 437,
+  "payload_len_modal_count": 10,
+  "payload_len_distinct": 15,
+  "payload_len_range": [
+   30,
+   4012
+  ],
+  "skeleton": "S*4 B I S B",
+  "skeleton_share": 0.156,
+  "key_strings": [
+   "275 mm",
+   "200 mm",
+   "85 mm",
+   "5 mm",
+   "1.2 mm",
+   "3 mm"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 439,
+  "instances": 636,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 72,
+  "payload_len_modal_count": 302,
+  "payload_len_distinct": 7,
+  "payload_len_range": [
+   18,
+   495
+  ],
+  "skeleton": "S*7 B I S B I S I S I B*2",
+  "skeleton_share": 0.349,
+  "key_strings": [
+   "PCBHole",
+   "5cb67b24-865e-496e-a189-0bc783f9dce4",
+   "258f5f45-7be8-4217-aeda-913f8a6e4f08"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 440,
+  "instances": 163,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 91,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   18,
+   251
+  ],
+  "skeleton": "S I S B*2",
+  "skeleton_share": 0.552,
+  "key_strings": [
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA",
+   "E03784ED-5E19-4E14-B9F2-3B07017018CD"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 441,
+  "instances": 26,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 145,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   6,
+   145
+  ],
+  "skeleton": "S I S I B I*18 S I*2 S*5 I S I B*3",
+  "skeleton_share": 0.308,
+  "key_strings": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 442,
+  "instances": 14,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 121,
+  "payload_len_modal_count": 3,
+  "payload_len_distinct": 8,
+  "payload_len_range": [
+   6,
+   121
+  ],
+  "skeleton": "S I B*12 I B*12 I B*14 I B*7 I*2 B I*5 R B*3",
+  "skeleton_share": 0.214,
+  "key_strings": [
+   "WorkingModelPlaceholderRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 443,
+  "instances": 3,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 65,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   65,
+   262
+  ],
+  "skeleton": "S R S*4 I S I B*3",
+  "skeleton_share": 0.333,
+  "key_strings": [
+   "VisualAnalyses",
+   "197"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 444,
+  "instances": 6,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 138,
+  "payload_len_modal_count": 4,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   10,
+   267
+  ],
+  "skeleton": "S R*2 S B*4 F*2 I B*2 F S*6 I S I*3 S*2 I S",
+  "skeleton_share": 0.167,
+  "key_strings": [
+   "c7398dfc-12d3-4dc6-b535-07351eadf9af"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 445,
+  "instances": 26,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 284,
+  "payload_len_modal_count": 11,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   34,
+   419
+  ],
+  "skeleton": "S I*2 S I R B I*2 S I*2 S I R S*2 B*5 I*2 B*4 F I B*16 I*3 B*9 F I S*7 B I*2 S I S R B I S R S R B*3",
+  "skeleton_share": 0.423,
+  "key_strings": [
+   "EntityGenesis",
+   "IntrinsicMetaTypeuint64"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 446,
+  "instances": 3,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a",
+   "_InternalPCB.04fc6ce1-65cd-49b9-a36b-46bee1e7a6e7"
+  ],
+  "payload_len_modal": 59,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   7,
+   4972
+  ],
+  "skeleton": "S I*2 S I S*2 R I S*2 B*3",
+  "skeleton_share": 0.333,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 447,
+  "instances": 14,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 315,
+  "payload_len_modal_count": 2,
+  "payload_len_distinct": 11,
+  "payload_len_range": [
+   33,
+   513
+  ],
+  "skeleton": "S*3",
+  "skeleton_share": 0.071,
+  "key_strings": [
+   "NamedTrackedEntitySet",
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 448,
+  "instances": 163,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 210,
+  "payload_len_modal_count": 147,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   42,
+   210
+  ],
+  "skeleton": "S I*2 B*11 I B*19 I S*3 I S R S B I B*2 F*2 S*4 I S*2 B F I*2 S*2 R B*3",
+  "skeleton_share": 0.172,
+  "key_strings": [
+   "pt_tag",
+   "IntrinsicMetaTypeuint64"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 449,
+  "instances": 397,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 44,
+  "payload_len_modal_count": 171,
+  "payload_len_distinct": 9,
+  "payload_len_range": [
+   22,
+   595
+  ],
+  "skeleton": "S B I*2 S I S R B*3",
+  "skeleton_share": 0.428,
+  "key_strings": [
+   "Fillet"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 450,
+  "instances": 5,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 52,
+  "payload_len_modal_count": 4,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   52,
+   106
+  ],
+  "skeleton": "S*8 I S*3",
+  "skeleton_share": 0.8,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 451,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 92,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   92,
+   3143
+  ],
+  "skeleton": "S I*2 S I S*2 R I S I S I S*3 B",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "UnitSystems"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 452,
+  "instances": 6,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 32,
+  "payload_len_modal_count": 3,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   21,
+   150
+  ],
+  "skeleton": "S I*2 S I S",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "ComponentsRoot"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 453,
+  "instances": 31,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 280,
+  "payload_len_modal_count": 16,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   186,
+   325
+  ],
+  "skeleton": "S I*3 S*2 R S I R B I*22 S R B I S I S I W I S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "skeleton_share": 0.452,
+  "key_strings": [
+   "Fillet"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 454,
+  "instances": 159,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 18,
+  "payload_len_modal_count": 119,
+  "payload_len_distinct": 10,
+  "payload_len_range": [
+   18,
+   1987
+  ],
+  "skeleton": "S I S B*2",
+  "skeleton_share": 0.742,
+  "key_strings": [
+   "EdgeStartVertexProgenitor",
+   "StrongRefMetaType"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 455,
+  "instances": 9,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 995,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   187,
+   995
+  ],
+  "skeleton": "S I*7 S*3 I S*6 I S*11 W S*3 I*2 B I R I S I S I S I*2 S*2 W R B I*49 R S R S*5 I S B I*89 S I*2 S",
+  "skeleton_share": 0.889,
+  "key_strings": [
+   "39e95cb7-ab18-4d98-af18-7c0c855cc46d",
+   "a6f56d25-4f7c-4186-aec7-8fd623b74c46",
+   "06b902c0-50bb-4887-8156-e038dee51e64",
+   "64d5d09a-d370-492a-8551-1bf6e4df7be5",
+   "028cb26e-dc5e-4737-898e-44e63fb55a83",
+   "df472ad5-d752-4ec1-acd1-00a4e9e14abd"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 456,
+  "instances": 42,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 34,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   30,
+   255
+  ],
+  "skeleton": "S R S I*2 B*2",
+  "skeleton_share": 0.571,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 457,
+  "instances": 112,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 225,
+  "payload_len_modal_count": 62,
+  "payload_len_distinct": 6,
+  "payload_len_range": [
+   101,
+   473
+  ],
+  "skeleton": "S I*2 S*2 I*2 S B*7 I S R S*7 B I B I*2 S I S*2 I S B*7 I S I S B",
+  "skeleton_share": 0.25,
+  "key_strings": [
+   "7F5A0426-1D2A-4DC4-9F06-58631F69D2F5",
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 458,
+  "instances": 4,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 10,
+  "payload_len_modal_count": 4,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   10,
+   10
+  ],
+  "skeleton": "S*2 B*2",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 459,
+  "instances": 43,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 369,
+  "payload_len_modal_count": 10,
+  "payload_len_distinct": 11,
+  "payload_len_range": [
+   89,
+   508
+  ],
+  "skeleton": "S I*2 B*8 I S I*3 B*9 I S I B*9 I S I B*9 I S*3 I R I S I B*9 I S I S B",
+  "skeleton_share": 0.186,
+  "key_strings": [
+   "239CEEDA-7044-4EFB-9014-D8C643BC0E9B",
+   "B28DF3D0-D15C-42DE-A8BF-5D41200CDC00",
+   "CE2913AA-CFE0-4F04-9102-24424ED3BCFA"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 460,
+  "instances": 25,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 109,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   109,
+   475
+  ],
+  "skeleton": "S*2 I S B*2 F I R B I S I B F I R B I*2 S I S",
+  "skeleton_share": 0.88,
+  "key_strings": [
+   "AssetSettings"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 461,
+  "instances": 8,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 226,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   226,
+   226
+  ],
+  "skeleton": "S I S I B I*18 S B*3 I*9 S*4 I S B I F I R B I*2 S R S",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 462,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 236,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   21,
+   236
+  ],
+  "skeleton": "S I*2 S I S I B I*18 B I*2 S I S I*5 S*3 B I S B*2 I F I R B I*2 S B*2",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 463,
+  "instances": 160,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 14,
+  "payload_len_modal_count": 159,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   7,
+   14
+  ],
+  "skeleton": "S I B*2",
+  "skeleton_share": 0.9,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 464,
+  "instances": 175,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 194,
+  "payload_len_modal_count": 40,
+  "payload_len_distinct": 45,
+  "payload_len_range": [
+   7,
+   16242
+  ],
+  "skeleton": "S I*8 S I S*2 I*2 S*3 B*4 I S I*7 S I*7 B*4",
+  "skeleton_share": 0.103,
+  "key_strings": [
+   "edge_recipe_data",
+   "11",
+   "3",
+   "body_recipe_data",
+   "G",
+   "21"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 465,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 507,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   6,
+   507
+  ],
+  "skeleton": "S I*121",
+  "skeleton_share": 0.5,
+  "key_strings": [
+   "ProteinAssetManager"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 466,
+  "instances": 25,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 1955,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 4,
+  "payload_len_range": [
+   154,
+   1955
+  ],
+  "skeleton": "S I S I*5 S*3 I*2 R S I*2 S*3 I*2 R S I*2 S*4 I R S I*2 S*3 I*2 R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*3 I*2 R S I*2 S*3 I*2 R S I*2 S*3 I*2 R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*4 I R S I*2 S*4 I R S I*5 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*3 I R S B I*4 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*3 I*2 S*2 I*2 S*3 I*2 S*2 B I*4 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*2 I*2 R S B I*4 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*2 I*3 S*2 I*2 S*3 I*2 S*2 I*2 S*2 I*3 S*2 I*2 S*2 I*2 R S I*2 S*2 I*3 S*2 I*2 S*3 I R S I*2 S*3 I*2 S*2 B*3",
+  "skeleton_share": 0.32,
+  "key_strings": [
+   "ProteinAssetManager",
+   "CBF2EEAB-CCA6-4999-AD13-F8FBB175C80D_Post2015_Post2015",
+   "ProteinAsset.7af1e7bb-966d-4ff0-bf46-1057b0a897c4.protein"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 467,
+  "instances": 10,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 21,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   21,
+   6093
+  ],
+  "skeleton": "S*2 I S B",
+  "skeleton_share": 0.8,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 468,
+  "instances": 2,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 7,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   7,
+   30
+  ],
+  "skeleton": "S B*3",
+  "skeleton_share": 0.5,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 469,
+  "instances": 11,
+  "projects": [
+   "_AirFryer - Primary Assembly",
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 129,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   129,
+   343
+  ],
+  "skeleton": "S*13 R S*4 B*4 F*6 B",
+  "skeleton_share": 0.727,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 470,
+  "instances": 1,
+  "projects": [
+   "_Basket - Part.c54e007a-c71d-4126-8c7d-f3d7b26b8a6a"
+  ],
+  "payload_len_modal": 302,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   302,
+   302
+  ],
+  "skeleton": "S I S I S*5 W B I*2 S I S R B I S I S R B I S I*2 B I*4 S*3 B I S I*2 B*2 F I R B I*2 S B*2",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "00000000-0000-0000-0000-000000000000"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 472,
+  "instances": 8,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 118,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   118,
+   118
+  ],
+  "skeleton": "S*2 I*3 S I*2 S*7 B F*6 B",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 473,
+  "instances": 9,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 2224,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   435,
+   2224
+  ],
+  "skeleton": "S I*2 B*9 I B*18 I S*2 I B*184 F B*1397 I*5 B I S I S R B I S I S R B I S I S I S I W*4 I S R B I S I S I W R B I S I S I S I S I B*2",
+  "skeleton_share": 0.889,
+  "key_strings": [
+   "Part Number",
+   "componentData",
+   "IntrinsicMetaTypeHString",
+   "Description",
+   "Tapping Screw BS EN ISO 14585 - ST2.9 x 19 - C",
+   "BS EN ISO 14585 ST2.9x19 - C Steel (ISO 2702) Plain"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 474,
+  "instances": 9,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 739,
+  "payload_len_modal_count": 7,
+  "payload_len_distinct": 3,
+  "payload_len_range": [
+   657,
+   739
+  ],
+  "skeleton": "S R B I S*2 I*3 B*3 I S I S R B I S I S R B I S I S I S R B I S I B F*2 R B I*50 S W R S W*2 B*2",
+  "skeleton_share": 0.556,
+  "key_strings": [
+   "2cdcb3c5-17e1-4a8e-a0e7-439509eedda7",
+   "2b1f01d3-5845-4862-b456-d23d96525552",
+   "AirFryer - Primary Assembly v3",
+   "f60a44d6-d305-47d8-818c-e63d6195947b",
+   "e67ae5f2-6bd0-411e-a99f-4c29e0305e5b",
+   "Tapping Screw BS EN ISO 14585 - ST2.9 x 19 - C Steel (ISO 2702) Plain v2"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 476,
+  "instances": 314,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 89,
+  "payload_len_modal_count": 314,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   89,
+   89
+  ],
+  "skeleton": "S I*2 S I B F R I B I S I R S R B*3",
+  "skeleton_share": 0.439,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 477,
+  "instances": 24,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 205,
+  "payload_len_modal_count": 24,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   205,
+   205
+  ],
+  "skeleton": "S I S I*2 B I*18 W I*3 R S I S*2 I B F I R B I*2 S I S",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "10340",
+   "10290",
+   "10435",
+   "11282",
+   "11232",
+   "11377"
+  ]
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 478,
+  "instances": 9,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 215,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 2,
+  "payload_len_range": [
+   104,
+   215
+  ],
+  "skeleton": "S I*2 B*12 I B*20 I B I*2 S I S R B I B*2 I S I*2 S I S R B I*2 S I*2 S I R B I*2 S B",
+  "skeleton_share": 0.778,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 479,
+  "instances": 8,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 104,
+  "payload_len_modal_count": 8,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   104,
+   104
+  ],
+  "skeleton": "S I*2 S*2 R B I*2 S*2 B I S I*2 S R I S B*2",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 480,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 429,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   429,
+   429
+  ],
+  "skeleton": "S I R S*8 I B F S B I R S*8 R S*4 I B*2 I B*4 I S*3 R I S*5 I S*11 I S*9 I S R S*4 R S*2 R S*8 R S*8 I*2 B",
+  "skeleton_share": 1.0,
+  "key_strings": []
+ },
+ {
+  "segment": "FusionDesignSegmentType1",
+  "type_id": 482,
+  "instances": 1,
+  "projects": [
+   "_AirFryer - Primary Assembly"
+  ],
+  "payload_len_modal": 485,
+  "payload_len_modal_count": 1,
+  "payload_len_distinct": 1,
+  "payload_len_range": [
+   485,
+   485
+  ],
+  "skeleton": "S*2 I S R F B*2 F*4 I S*11 I F*5 I S*11 I S*2 I S*6 B I B F S*10 B*2 I R S R I S*7 B*2 F*3 S*5 I S*6 B*2 I S B*2",
+  "skeleton_share": 1.0,
+  "key_strings": [
+   "AssetSettings"
+  ]
+ }
+]
